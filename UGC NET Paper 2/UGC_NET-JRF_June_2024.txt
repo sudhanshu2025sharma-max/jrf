@@ -1,0 +1,1106 @@
+UGC NET-JRF June 2024 — Complete Combined Question Paper (106 Questions)
+========================================================================
+
+Q.1 Match the List —l with List- 11
+List —I (Concept/Method)	List —11 (Explanation)
+A. TQM Tools	l. Book repair and binding, Digitalization lab, Cafeteria
+B. Far end of the library	11. Direct — Purchase of Periodicals
+C. The agency method	Ill. Newark charging system
+D. John Cotton Dana	IV. Pareto Analysis charts
+Choose the correct answer from the options given below
+  (1) A- 11, B- Ill C- IV, D- I
+  (2) A- l, B- IV, c-lll, D- 11
+  (3) A-IV, B-l, C- 11, D- Ill
+  (4) A- 11, B- l, C- Ill, D- IV
+  Answer: Option (3)
+
+Q.2 Probability distribution of all the possible means of random samples of a given sample size refers
+to:
+  (1) Sampling distribution of mean
+  (2) Distribution of sample
+  (3) Distribution of population
+  (4) Probability distribution of sample
+  Answer: Option (1)
+
+Q.3 Two- way interaction
+C.f	Ill.	Role definer
+IV. Author attributed action
+Choose the correct answer from the options given below:
+  (1) A-I, B- 11, C- IV, D- Ill
+  (2) A- Ill, B- IV, c-l, D-ll
+  (3) A-1, B-lll, c-l, D- IV
+  (4) A- IV, 8-1, c-lll, D-ll
+  Answer: Option (2)
+
+Q.4 Belkin is associated with:
+  (1) Cataloguing
+  (2) Classification
+  (3) Documentation
+  (4) Information theory
+  Answer: Option (4)
+
+Q.5 CERL stands for:
+  (1) Consortium of European Research Libraries
+  (2) Community for European Research Libraries
+  (3) Consortium for East Asia Research Libraries
+  (4) Collection of European Research Libraries
+  Answer: Option (1)
+  Explanation: The Consortium of European Research Libraries (CERL) is the international focal point for the engagement with the historic printed books and manuscripts, the written heritage of Europe, represented by the collections of our members and beyond.
+
+Q.6 In which year, Delhi Public Library had introduced the mobile service for readers?
+  (1) 1951 AD
+  (2) 1953 AD
+  (3) 1972 AD
+  (4) 1996 AD
+  Answer: Option (2)
+  Explanation: The Mobile Library service was started in the year 1953 to cater the needs of the people living in the rural areas and new colonies of Delhi due to expansion of the city. Library is providing library services at the doorsteps of the readers through mobile vans.
+
+Q.7 Which of the following are true for Resource Description Framework (RDF)?
+A. RDF is a standard model for data interchange on the web
+B. XML syntax is allowed for RDF data model
+C. RDF cannot merge data
+D. RDF allows structured data only
+E. RDF extends the linking structure of the web to use URI
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only.
+  (3) A, C and D only
+  (4) A, B and E only
+  Answer: Option (4)
+
+Q.8 Tags in eXtensible Markup Language are sensitive because:
+  (1) these tags are fixed by the W3C
+  (2) these tags are pre-defined
+  (3) these tags are standardized already
+  (4) these tags are user-defined
+  Answer: Option (4)
+
+Q.9 SHERNI of Information and Library Network is the expert profile network system that:
+  (1) Connects the knowledge, skills and expertise of women across the field of Science, Humanities, Engineering only
+  (2) Connects the knowledge, skills and expertise of women across the field of Library and Information Science only
+  (3) Connects the knowledge, skills and expertise of women across the various field of studies only
+  (4) Connects the knowledge, skills and expertise of women across the Social Science and Engineering only
+  Answer: Option (3)
+  Explanation: She Research Network in India (SheRNl) is the expert profile network system that connects and leverages the knowledge, skills, and expertise of women across various fields in India. This system aims to empower women by providing opportunities for collaboration, mentorship, and knowledge-sharing. ﻿Reference: https://sherni.infIibnet.ac.in/#:N:text=She%20Research%20Network%20in%201ndia%20(SheRN I)%20is%20the%20expert%20profiIe,mentorship%2C%20and%20knowIedge%2Dsharing.
+
+Q.10 Which of the following is an analytical information source?
+  (1) Dictionary
+  (2) Almanac
+  (3) Directory
+  (4) Monograph
+  Answer: Option (4)
+
+Q.11 An estimate of loss of a few stacks of a library that is made on the basis of thorough checking is
+known as
+  (1) Stock taking by shelf register
+  (2) Sample stock-verification
+  (3) Stock taking by master record
+  (4) Stock taking by Duplicate set of Book cards
+  Answer: Option (2)
+
+Q.12 Match the List- I with List —11
+List- I	List- 11
+Library Association	years of establishment
+A. Gujarat Pustakalays Mandal	l. 1925
+B. Maharashtra Library Association	11. 1926
+C. Baroda State Library Association	Ill. 1921
+D. Bengal Library Association	lv. 1923
+Choose the correct answer from the options given below:
+  (1) A- l, B-ll, c-IV, D- Ill
+  (2) A- IV; B-lll, C- 11, D-l
+  (3) A- Ill, B-l, C- IV, D- 11
+  (4) A-lil, B-lV, c-ll, D-l
+  Answer: Option (2)
+
+Q.13 In early 1980s, the IJCG established National Information Centres and Inter-University Centers to
+render	reference	and	documentation	services	for	promoting	research	in	existing
+Institutes/Universities. Which of the following Universities had got inter university centre?
+  (1) Indian Institute of Science, Bangalore
+  (2) Maharaja Sayajirao University, Baroda
+  (3) SNDT Women's University, Bombay
+  (4) Jawaharlal Nehru University, New Delhi
+  Answer: Option (4)
+
+Q.14 Which of the following is not a principle of library expenditure?
+  (1) Principle of Economy
+  (2) Principle of Maximum aggregate benefit
+  (3) Principle of Advance Planning
+  (4) Principle of Demand and Supply
+  Answer: Option (4)
+
+Q.15 Which of the following are metadata harvesting service providers?
+A. Udacity (http://www.udacity.com)
+B. Google Scholar (http://scholar/google.com)
+C. NCSTRL (http://www.ncstrl.org)
+D. NPTEL (http://www.nptl.iitm.ac.in)
+E. Search Digital Libraries (http://drtc.isibang.ac.in/sde)
+Choose the correct answer from the options given below:
+  (1) A, C and E only
+  (2) A, B and C only
+  (3) B, C and E only
+  (4) B, D and E only
+  Answer: Option (3)
+
+Q.16 Which of the following are true of Information?
+A. Information is a property of data
+B. Product of human brain
+C. Information may be abstract or concrete
+D. Information cannot be creative
+E. Information is personal knowledge
+Choose the correct answer from the options given below:
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) A, C and D only
+  (4) B, C and E only
+  Answer: Option (2)
+
+Q.17 Who is the author of Basic Reference Sources?
+  (1) S.R. Ranganathan
+  (2) Louis Shores
+  (3) Dennis Grogan
+  (4) Margaret Hutchins
+  Answer: Option (2)
+
+Q.18 Which of the following are true of Nalanda University?
+A. Nalanda University was established in 4th century B.C.
+B. Area of library was called Dharma Ganja
+C. Library was housed in three grand buildings
+D. The buildings were named as Ratna-Sagar, Ratna Pithika and Ratna Ranjaka
+E. Ratna Ranjaka was a nine storied building
+Choose the correct answer from the on given below:
+  (1) A, C and D only
+  (2) B, C and D only
+  (3) A, B and E only
+  (4) B, C and E only
+  Answer: Option (4)
+
+Q.19 Which of the following is a neo-conventional source of information?
+  (1) Atlas
+  (2) Patent
+  (3) Audio-visual
+  (4) Microform
+  Answer: Option (2)
+
+Q.20 Each surviving term of an Expressive Title is denoted by:
+  (1) Supportive Term
+  (2) Apparatus Term
+  (3) Kernel Term
+  (4) Fanciful Term
+  Answer: Option (3)
+
+Q.21 Match the List-I with List-ll:
+List-I (Departments of Industries)	List-II (Purpose)
+A. Small	Industries	Development	l.	Receiving	application	for	major
+Organisation (SIDO)	assistance, examining technical feasibility
+and economic viability
+B. Small Industries Service Institute (SISI)	11. Coordinating overall policy, planning and
+rendering assistance and advisory services
+C. National Small Industries Corporation	Ill.	Providing techno- economic services,
+(Nisc)	management	and	technical	training
+programs
+D. Small Entrepreneurs	IV.	Infrastructure	development	and
+assistance in implementation of programs
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A-lil, B-lV, C- l, D- 11
+  (3) A-1, B-lll, c-IV, D-l
+  (4) A-IV, B-l, c-ll, D-lll
+  Answer: Option (3)
+
+Q.22 The statistical test used to investigate the differences among the means of all the populations
+simultaneously is
+  (1) T-test0
+  (2) ANOVA
+  (3) Correlation analysis
+  (4) Chi- Square Test
+  Answer: Option (2)
+
+Q.23 The first ever library school in the world was started by?
+  (1) Charles Ammi Cutter
+  (2) A.D. Dickinson
+  (3) Melvil Dewey
+  (4) James Kaiser
+  Answer: Option (3)
+  Explanation: The first-ever library school in the world was started by Melvil Dewey in 1887 at Columbia College (now Columbia University), New York.
+
+Q.24 Who was not a member of UCG panel on Library and Information Science for the Curriculum
+Development Committee 2001 headed by Prof. C.R. Karisiddappa.
+  (1) Prof Harsha Parekh, SNDT Women's University
+  (2) ProfT Vishwanathan, INSDOC
+  (3) Prof PS G Kumar, RTM Nagpur University
+  (4) Prof MKR Naidu, MS University
+  Answer: Option (3)
+
+Q.25 Match the List-I with List-ll
+List-I (Languages)	List-II (Examples)
+A. Logic Programming Language	l. Prolog
+B. Front end programming language	11.
+C. Back end programming Language	Ill. C"SS
+D. Scripting Programming Language	IV. Bash
+Choose the correct answer from the options given below:
+  (1) A- l, B- IV, C- Ill, D-ll
+  (2) A- l, B-lll, c-ll, D-lV
+  (3) A-ll, B-lV, c-lll, D-l
+  (4) A-ill, B-l, c-ll, D-lV
+  Answer: Option (2)
+
+Q.26 Which of the following are advantages of Mobile Library apps?
+A. Storage and display
+B. Quality assurance
+C. Allow users to set preferences
+D. Compatibility
+E. Load contents faster
+Choose the correct answer from the options given below:
+  (1) A, B, C only
+  (2) B, C, D only
+  (3) C, D, E only
+  (4) A, D, E only
+  Answer: Option (3)
+
+Q.27 Which of the technology drives are not part of SMAC system?
+  (1) Social Media
+  (2) Mobile Computing
+  (3) Data Analytics
+  (4) CMS
+  Answer: Option (4)
+  Explanation: SMAC stands for Social, Mobile, Analytics, and Cloud—four interrelated technologies that are transforming the way businesses operate and innovate. The convergence of these technologies is driving a significant shift in how organizations interact with customers, manage data, and optimize their processes.
+
+Q.28 Who coined the term "Infoshere"?
+  (1) Delphi
+  (2) Likert
+  (3) Luciano Floridi
+  (4) Brophy
+  Answer: Option (3)
+
+Q.29 Which of the following are true of Librarianship as a profession?
+A. Needs a specialized knowledge
+B. Requires set of principles of professional ethics
+C. Information work is distinct from librarianship says Farradane
+D. Mainly an activity involving service against fee or fees
+E. The term information specialist does not include library professional
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) C, D and E only
+  (4) B, D and E only
+  Answer: Option (1)
+
+Q.30 Laney described the characteristics of	data that cannot be processed by traditional data
+management tools.
+  (1) Geospatial Data
+  (2) Linked Data
+  (3) Qualitative Data
+  (4) Big Data
+  Answer: Option (4)
+
+Q.31 Which of the following data collection tool is concerned with broad underlying feelings of
+individual's life experience?
+  (1) Focused Interview
+  (2) Non-directive Interview
+  (3) Clinical Interview
+  (4) Telephonic Interview
+  Answer: Option (3)
+
+Q.32 Which of the following is not a digital library initiative?
+  (1) Google Books Library Project
+  (2) Digital Library Federation (DLF)
+  (3) Web Library Project
+  (4) Million Book Project
+  Answer: Option (3)
+
+Q.33 The first library act was enacted by
+  (1) Congress of the United States
+  (2) British Parliament
+  (3) Germany Parliament
+  (4) Russian Governing Council
+  Answer: Option (2)
+
+Q.34 Webcasting is an example of
+  (1) Internet Technology
+  (2) Web Technology
+  (3) Push Technology
+  (4) Communication Technology
+  Answer: Option (3)
+
+Q.35 The sources of information for the case study method includes:
+A. Confessions
+B. Observations
+C. Life histories
+D. Opinion polling
+E. Interview of individuals
+Choose the correct answer from the options given below:
+  (1) B, C, D and E only
+  (2) A, C, D and E only
+  (3) A, B, C and D only
+  (4) A, B, C and E only
+  Answer: Option (4)
+
+Q.36 Match the List-I with List-ll
+List-I (E-Resource)	List-II (types)
+A. Samarth	l. Subject gateway
+B. LIS- FORUM	11. Web portal
+C. Intute	Ill. Bulletin Board
+D. CBBS	IV. Discussion group
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lV, c-l, D-lll
+  (2) A-ill, B-l, c-ll, D-lV
+  (3) A-1, B-lV, c-lll, D-l
+  (4) A-IV, B-lll, c-l, D-ll
+  Answer: Option (1)
+
+Q.37 Which of the following are true of institutional source of information?
+A. No exclusive referral centre has been operating in India
+B. Clearing house cannot be considered as an institutional source of information
+C. A major part of information needed by social science researcher can he provided by
+institutional source
+D. A significant number of journals are published by leamed societies
+E Institutional sources may also be called an informal source
+Choose the most appropriate answer from the options given below:
+  (1) A, D and E only
+  (2) B, C and D only
+  (3) C, D and E only
+  (4) A, C and D only
+  Answer: Option (4)
+
+Q.38 MARC-21 record communication format comprises of:
+A. Leader
+B. Directory
+C. Title
+D. Data Context
+E. Main Entry
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, B and D only
+  (3) A, C and D only
+  (4) A, B and E only
+  Answer: Option (2)
+
+Q.39 Which of the following are true of multimedia?
+A. There are six basic elements in multimedia
+B. A mobile user may use multimedia through SMS
+C. CAD/CAM can be used for designing engineering application
+D. Photoshops can be used for network development
+E. Common file types for audio include MP3, WAV and WMA
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) C, D and E only
+  (3) B, C and E only
+  (4) A, C and E only
+  Answer: Option (2)
+
+Q.40 Match the List- I with List-ll
+List-I (Source)	List-II (Editors)
+A. MC Graw Hill Dictionary of scientific and technical Terms, 1964	l. James Hastings
+B. ALA Glossary of Library and Information Science , 1963	11. David R Sills
+C. Encyclopedia of Religion and Ethics 1908-27	Ill. Cybil P Parker
+D. International Encyclopedia of Social Science, 1967	IV. Heartstill Young
+Choose the correct answer from the options given below:
+  (1) A- IV, B-lll, c-ll, D-l
+  (2) A-IV, B-l, c-lll, D-ll
+  (3) A-ill, B-l, c-IV, D-ll
+  (4) A-lil, B-lV, c-l, D-ll
+  Answer: Option (4)
+
+Q.41 Match the List-ll with List-ll
+List-I (Information Package service)	List —11 (contents)
+A. Product Information Brochure	l.	Is a study of the salient features of
+products processes of competitors
+B. Comparative product profile	11.	Provides the	salient features	of the
+products relevant to the industries
+C. Patent Information service	Ill. Brings to the notice of the engineers the
+latest inventions of products formally
+D. Product focus	IV,	Provides	exhaustive	information	on
+newly developed products of interest to the
+industry organisation
+Choose the correct answer from the options given below:
+  (1) A- IV, B-l, c-lll, D-ll
+  (2) A-I, B-ll, c-lll, D-lV
+  (3) A-ll, B-l, c-lll, D-lV
+  (4) A-ill, B-ll, c-IV, D- I
+  Answer: Option (1)
+
+Q.42 Which of the following is not a limitation of chain indexing?
+  (1) Chain indexing depends only on class number
+  (2) Only last link is specific
+  (3) False or Unsought link
+  (4) It provides alternative approach to the classified file through reverse rendering
+  Answer: Option (4)
+
+Q.43 A cyclic recurrence of fundamental categories in the facet analysis of a subject is called:
+  (1) Levels
+  (2) Rounds
+  (3) Devices
+  (4) Isolates
+  Answer: Option (2)
+
+Q.44 Who coined the term "Invisible college"?
+  (1) B.C. Brooks
+  (2) Peter Drucker
+  (3) J.H. Shera
+  (4) Diana Crane
+  Answer: Option (4)
+
+Q.45 Which of the following are true in connection with the Agricultural Network Information Centre
+(Ag NIC)
+A. AgNIC was started in 1973
+B. National Agricultural Library of USA was involved as an alliance partner
+C. AgNlC has been renamed as AGRINDEX
+D. AgNlC has a web gateway providing immediate access to a cross-section of evaluated
+agriculture resources
+E. C B Pest database of occurrence and distribution of pesticides is available through AgNlC
+Choose the correct answer from the options given below:
+  (1) A, B and D only
+  (2) B. Cand D only
+  (3) A, B and C only
+  (4) B. D and E only
+  Answer: Option (4)
+  Explanation: Conceived in 1993 by George Strawn (National Science Foundation), Nancy L. Eaton (Iowa State University), and Pamela Andre (National Agricultural Library), AgNlC started as an idea for how libraries and other organizations could use the emerging Internet to share information across the broad agricultural community. Further developments in web services, institutional repositories, and portal technologies enabled deployment of the AgNlC Search, an innovative effort that was retired in 2013.
+
+Q.46 Match the List-I with List-ll.
+List-I (Citing indications)	List-II (Description)
+A. Ibid.	l. Refers to the reference listed earlier by the same author
+B. Op. cit.	11. Refers to citation of sources with multiple authors
+C. Loc. Cit.	Ill. Refers to the same author and service in the immediately
+preceding reference
+D. Et.al.	IV. Refers to foot note term used to repeat the title and
+page number for a given work
+Choose the correct answer from the option given below:
+  (1) A- l, B- IV, c-lll, D-ll
+  (2) A-lil, B-l, c-IV, D- 11
+  (3) A-1, B-lll, c-l, D-lV
+  (4) A-IV, B-ll, C- Ill, D- I
+  Answer: Option (2)
+
+Q.47 Which of the following are types of MIS in an organization?
+A. Executive support systems
+B. Management support systems
+C. Personnel support systems
+D. Software support systems
+E. Decision support systems
+Choose the correct answer from the options given below:
+  (1) A, B and E only
+  (2) A, C and E only
+  (3) B, C and D only
+  (4) C, D and E only
+  Answer: Option (1)
+
+Q.48 Match the List-I with List-ll:
+List-I (Metrics)	List-ll ( Term coined by)
+A. Bibliometrics	l. Vassiy and Mulchenko
+B. H-lndex	11. Almind and Ingwersen
+C. Webometrics	Ill. Pritchard
+D. Scientometrics	IV. J.E. Hirsh
+Choose the correct answer from the options given below:
+  (1) A- l, B- 11, c-IV, D-lll
+  (2) A-ll, B-lll, c-l, D-lV
+  (3) A-IV, B-l, c-lll, D-ll
+  (4) A-lil, B-lV, c-ll, D-l
+  Answer: Option (4)
+
+Q.49 Which of the following is an implication of the first law of library science?
+  (1) Compact shelving
+  (2) Library extension service
+  (3) Location of the library
+  (4) Implementation of library act
+  Answer: Option (3)
+
+Q.50 A single schedule that lists all of the simple and compound subjects together with their ready-
+made class number is called?
+  (1) Faceted Classification
+  (2) Analytico Synthetic Classification
+  (3) Knowledge Classification
+  (4) Enumerative Classification
+  Answer: Option (4)
+
+Q.51 Which of the following hold good with databases?
+A. CAS Registry is a factual database
+B. CAS react is a bibliographic database
+C. PubMed is a full text database
+D. ERIC is a numeric database
+E. SCOPUS is a citation database
+Choose the correct answer from the options given below:
+  (1) B, C and D only
+  (2) A, C and E only
+  (3) C, D and E only
+  (4) A, B and D only
+  Answer: Option (2)
+
+Q.52 The preliminary part of the research report may not include:
+  (1) Table of Contents
+  (2) List of tables
+  (3) Preface
+  (4) Importance of the problem under investigation
+  Answer: Option (4)
+
+Q.53 The term 'Reprography' was first introduced in:
+  (1) India
+  (2) Italy
+  (3) Turkey
+  (4) Germany
+  Answer: Option (4)
+  Explanation: The term reprography was coined and introduced as "office printing" at the First International Congress on Reprography (1963) in Cologne, Germany.
+
+Q.54 Which of the following are promotional methods of marketing?
+A. Mailshots
+B. Personal visits
+C. Newsletters
+D. Capacity Building
+E. Rehabilitation
+Choose the correct answer from the options given below:
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) A, B and D only
+  (4) C, D and E only
+  Answer: Option (2)
+
+Q.55 Which of the following is a computer program used to search website content and index, over
+the internet?
+  (1) Search Engine
+  (2) Web Browser
+  (3) Web Crawler
+  (4) Meta Search Engine
+  Answer: Option (3)
+
+Q.56 If all the non-critical activities start as early as possible, the spare time is the:
+  (1) Latest Finishing Time
+  (2) Free Float
+  (3) Total Float
+  (4) Independent Float
+  Answer: Option (2)
+
+Q.57 Which of the following are related to INIS?
+A. Membership is open only to inter-governmental organizations that deal with Nuclear research
+B. has its own International Nuclear Library Network
+C. INIS is multi-lingual in nature
+D. INIS was established in 1964
+E. NUCLEUS is IAEA's information resource portal
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and E only
+  (3) C, D, and E only
+  (4) A, D and E only
+  Answer: Option (2)
+
+Q.58 Library pilgrimages are an example of:
+  (1) Saraswati Pooja during Navaratri
+  (2) Adult education program
+  (3) Library cooperation
+  (4) Library extension service
+  Answer: Option (4)
+
+Q.59 Match the List-I with List-ll. Match the following sections of RTI act, 2015 with the description
+List-I	List-II
+l. Third party Inspection
+B. 11	11. Protection of action taken in good faith
+c. 15	Ill. Obligation of authority
+D. 21	IV. Constitution of state Information Commission
+Choose the correct answer from the options given below:
+  (1) A- l, B- 11, c-lll, D-lV
+  (2) A-1, B-lll, c-IV, D- I
+  (3) A- Ill, B-l, C- IV, D-ll
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (3)
+
+Q.60 Which of the following are described as penalty for researchers in UGC (Promotion of Academic
+Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations 2018.
+A. Researchers shall be asked to submit a revised script
+B. Researchers be asked to pay a penalty of Rs.5000/-
+C. Researchers shall be debarred from submitting a revised script
+D. Researchers registration for the research degree shall be cancelled
+E. After there unsatisfactory plagiarism reports bailable arrest warrant will be issued.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A. C and E only
+  (3) A, Cand D only
+  (4) B, C and E only
+  Answer: Option (3)
+
+Q.61 Match the List —l with List-ll:
+List-I (Technology)	List-Il (Function)
+A. Barcode Technology	l. Is implemented through a federation of registration
+agencies to uniquely identify an object
+B. RFID	11. Includes tolerance of mis- orientation and obscuration
+C. Flickering	Ill. Is allowing users to read information on the screen but
+not capture it by screen dumping
+D. DOI	IV. Is used for identification, location and tracking of items
+Choose the correct answer from the options given below:
+  (1) A- IV, 8-11, c-lll, D-l
+  (2) A-ll, B-lll, c-IV, D-l
+  (3) A-I, B-lV, c-lll, D-ll
+  (4) A-IV, B-ll, c-l, D-lll
+  Answer: Option (1)
+
+Q.62 'Readers Digest' is an example for:
+  (1) Scholarly journal
+  (2) Trade journal
+  (3) Popular/General interest periodical
+  (4) Current source of information
+  Answer: Option (3)
+
+Q.63 Who coined the term "Infosphere"?
+  (1) Delphi
+  (2) Likert
+  (3) Luciano Floridi
+  (4) Brophy <p id="
+  Answer: Option (3)
+
+Q.64 The word "Data" was originated from the word:
+  (1) Greek
+  (2) Latin
+  (3) Spanish
+  (4) Persian <p id="
+  Answer: Option (2)
+
+Q.65 Reader's Digest is an example of:
+  (1) Scholarly journal
+  (2) Trade journal
+  (3) Popular/General interest periodical
+  (4) Current source of information <p id="
+  Answer: Option (3)
+
+Q.66 The surviving term of an Expressive Title is denoted by:
+  (1) Supportive Term
+  (2) Apparatus Term
+  (3) Kernel Term
+  (4) Fanciful Term <p id="
+  Answer: Option (3)
+
+Q.67 Which of the following is a Social Networking Service primarily used for non-social interpersonal communication?
+  (1) Instagram
+  (2) Reddit
+  (3) LinkedIn
+  (4) Twitter! X <p id="
+  Answer: Option (3)
+
+Q.68 In [job evaluation], actual incidents relevant to the work situation are taken into account, and each employee is made to answer each incident to his supervisor.
+  (1) Informal Plan Method
+  (2) Self Rating Method
+  (3) Mutual Rating Method
+  (4) Critical Plan Method <p id="
+  Answer: Option (4)
+
+Q.69 One nibble equals to how many bits?
+  (1) 6
+  (2) 4
+  (3) 8
+  (4) 2 <p id="
+  Answer: Option (2)
+
+Q.70 A bidirectional wireless system that transmits data via LED or infrared light is:
+  (1) Wi-Fi
+  (2) Li-Fi
+  (3) Mobile communication
+  (4) V-SAT <p id="
+  Answer: Option (2)
+
+Q.71 What is the full form of ROMEO in Sherpa ROMEO?
+  (1) Record of Master file for Open Archiving
+  (2) Rights of Master Metadata file for Open Archiving
+  (3) Record Metadata for Open Archiving
+  (4) Rights Metadata for Open Archiving <p id="
+  Answer: Option (4)
+
+Q.72 Sequence the following Acts enacted by the Government of India logically from the date of their first enactment:
+A. The Geographical Indications of Goods (Registration and Protection) Act
+B. The Patents Act
+C. The Designs Act
+D. The Trade and Merchandise Act
+  (1) A, B, C, D
+  (2) B, C, D, A
+  (3) B, D, A, C
+  (4) C, D, A, B <p id="
+  Answer: Option (1)
+
+Q.73 In what sequence should one consult the following information sources to understand about "Referral Service" with its increasing extension and intention:
+A. Library Science with a Slant to Documentation
+B. Reference Service by S.R. Ranganathan
+C. Harrod's Librarian's Glossary and Reference Book
+D. Encyclopedia of Library and Information Science
+  (1) A, C, D, B
+  (2) B, C, D, A
+  (3) C, D, B, A
+  (4) D, B, A, C <p id="
+  Answer: Option (1)
+
+Q.74 Arrange the following steps of the information literacy scope and sequence model in the logical sequence of their operation:
+A. Find
+B. Assess
+C. Create
+D. Question
+E. Gather
+  (1) A, B, C, D, E
+  (2) D, A, E,C, B
+  (3) D, E, A, B, C
+  (4) B, D, A, C, E <p id="
+  Answer: Option (2)
+
+Q.75 Arrange the following Year Books and Directories in ascending order from oldest to latest of their first publication:
+A. Europa World Yearbook
+B. Demographic Yearbook
+C. World of Learning
+D. Commonwealth Universities Yearbook
+  (1) A, B, C, D
+  (2) D, C, B, A
+  (3) B, C, A, D
+  (4) A, D, C, B <p id="
+  Answer: Option (3)
+
+Q.76 Information communication processes can be classified broadly into the following four categories in terms of its level. Arrange them in decreasing level of involvement of the number of people in the process:
+A. Interpersonal Communication
+B. Intrapersonal Communication
+C. Group Communication
+D. Mass Communication
+  (1) A, B, C, D
+  (2) D, C, A, B
+  (3) D, C, A, B
+  (4) B, A, C, D <p id="
+  Answer: Option (1)
+
+Q.77 With specific reference to the establishment year, arrange the following consortia in ascending order:
+A. INDEST
+B. FORSA
+C. National Knowledge Research Consortium (NERC)
+D. NGC-DAE Consortium
+  (1) A, B, C, D
+  (2) B, C, D, A
+  (3) B, D, A, C
+  (4) D, B, A, C <p id="
+  Answer: Option (2)
+
+Q.78 Arrange the steps used in POPSI in the logical sequence:
+A. Content Analysis
+B. Alphabetisation
+C. Modulation
+D. Preparation of entries
+E. Formalisation
+  (1) A, E, C, D, B
+  (2) E, A, D, C, B
+  (3) B, A, D, C, E
+  (4) A, B, C, D, E <p id="
+  Answer: Option (4)
+
+Q.79 Treatment for cancer in India arrange the concepts of this title using facet sequence formula of Dr. S.R Ranganathan
+A. Treatment
+B. Medicine
+C. India
+D. Disease
+E. Cancer
+  (1) A, B, D, E, C
+  (2) D, A, E, C, В
+  (3) E, C, D, B, A
+  (4) B, D, E, A, C <p id="
+  Answer: Option (3)
+
+Q.80 Arrange the steps of performance appraisal in proper sequence.
+A. Performance improvement planning
+B. Compensation and rewarding good performance
+C. Performance feedback and evaluation D. Potential appraisal
+E. Performance reviewing or progress review
+  (1) A, B, D, C, E
+  (2) E, C, B, D, A
+  (3) D, C, A, B, E
+  (4) B, C, A, D, E <p id="
+  Answer: Option (2)
+
+Q.81 Arrange the steps of PERT/CPM tn chronological order.
+A. Determine the earliest and latest feasible event times
+B. Identify the precedence relationships among the activities
+C. Identify activities required by the project D. Determine the expected time requirement for each activity
+D. Develop a network diagram of activities and events or nodes showing precedence relationships
+  (1) E, B, D, A, C
+  (2) C, B, D, E, A
+  (3) B, C, E, D, A
+  (4) D, A, E, B, C <p id="
+  Answer: Option (3)
+
+Q.82 Arrange the following Web browsers based on their year of invention
+A. Netscape Navigator
+B. Mozilla Firefox
+C. Mosaic
+D. Google Chrome
+  (1) C, A, B, D
+  (2) A, B, D, C
+  (3) B, A, C, D
+  (4) A, B, C, D <p id="
+  Answer: Option (1)
+
+Q.83 Arrange the layers of Semantic Web Architecture in proper sequence from lower to higher
+A. RIF and SWRL
+B. UNICODE and URI
+C. OWL
+D. XML
+E. RDF
+  (1) C, B, A, D, E
+  (2) A, D, B, E, C
+  (3) B, D, E, C, A
+  (4) D, B, A, E, C <p id="
+  Answer: Option (3)
+
+Q.84 Arrange the sample size of population (N=100) according to degree of accuracy with 0.05, 0.035, 0.025, 0.01 and 0.00 respectively.
+A. 80
+B. 94
+C, 89
+D. 100
+E. 99
+  (1) B. D, E, A, C
+  (2) D, B, A, C, E
+  (3) C, A, E, B, D
+  (4) A, C, B, E, D <p id="
+  Answer: Option (4)
+
+Q.85 Arrange the typical sections of a research paper in logical order
+A. Brief summary
+B. Statistical analysis
+C. Areas for future research
+D. Research procedure
+E. Objective of the study
+  (1) E, B, D, A, C
+  (2) C, A, B, E, D
+  (3) A, E, D, B, C
+  (4) B, C, A, D, E <p id="
+  Answer: Option (3)
+
+Q.86 The following have major initiatives in enhancing education and academic library system in India. Arrange them in reverse chronological order of their foundation
+A. All India Council for Technical Education (AICTE)
+B. National Council of Educational Research and Training (NCERT)
+C. National Institute of Educational Planning and Administration (NIEPA)
+D. State Council of Educational Research and Training (SCERT Delht) E. University Grants Commission (UGC)
+  (1) A, B, C, D, E
+  (2) D, C, B, E, A
+  (3) A, E, B, C, D
+  (4) D, B, A, C, E <p id="
+  Answer: Option (2)
+
+Q.87 Which of the following relations are found in subject headings?
+A. Subject relations
+B. Equivalence relations
+C. Hierarchical relations
+D. Phase relations
+E. Associative relations
+  (1) A, B, C only
+  (2) C, D, E only
+  (3) B, C, E only
+  (4) B, C, D only <p id="
+  Answer: Option (3)
+
+Q.88 Which of the following are types of MIS is an organisation?
+A. Executive support systems
+B. Management support systems
+C. Personnel support systems
+D. Software support systems
+E. Decision support systems
+  (1) A, B and E only
+  (2) A, C and E only
+  (3) B, C and D only
+  (4) C, D and E only <p id="
+  Answer: Option (1)
+
+Q.89 The data security measures include:
+A. Book marking
+B. Antivirus protection
+C. Data encryption
+D. Firewall
+E. Data diddling
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) A, C and D only
+  (4) C, D and E only <p id="
+  Answer: Option (1)
+
+Q.90 The SPSS has three views namely
+A. Help view
+B. Data view
+C. Output view
+D. Variable view
+E. Input view
+  (1) A, B and E only
+  (2) B, D and E only
+  (3) B, C and D only
+  (4) A, B and C only <p id="
+  Answer: Option (3)
+
+Q.91 Which of the following are true in the context of Development Science Information System (DEVSIS)
+A. DEVSIS is related to the field of Science and Technology
+B. Devindex is the principal published product of the DEVSIS
+C. DEVSIS publishes periodic compendia under the title Devprofile
+D. INFOPLAN, a Latin American Planning Information Network has founded some regional DEVSIS centre
+E. DEVSIS is a global decentralised mission-oriented information system
+  (1) A, B, C and D only
+  (2) B, C, D and E only
+  (3) A, C, D and E only
+  (4) A, B, D and E only <p id="
+  Answer: Option (2)
+
+Q.92 Match the List-I with List-II
+Match the following use and user studies with their investigations.
+LIST 1	LIST 11
+A. Information metrics and user studies	Crawford
+Infonnation Needs and uses	IL
+Organizational behavior and infonnation seeking IIL Carol Tenopir
+The infonnation uses and needs of social scientists	Auster Eithal
+Choose the correct answer from the options given below:
+  (1) A-11, B-1, c-IV, D-111
+  (2) A-111, B-lV, C-1, D-11
+  (3) A-1, B-11, C-111, D-lV
+  (4) A-111, B-1, c-IV, D-11
+  Answer: Option (4)
+
+Q.93 Match the List-I with List-II
+In respect of PRECIS, match the following role operators with respective descriptions.
+LIST 1	LIST 11
+ole operato	Description
+Bound co-ordinate concept
+11. Two- way interaction
+Ill. Role definer
+Author- attributed action
+Choose the correct answer from the options given below:
+  (1) A-1, B-11, c-IV, D-111
+  (2) A-111, B-lV, C-1, D-11
+  (3) A-11, B-111, C-1, D-lV
+  (4) A-IV, B-1, C-111, D-11
+  Answer: Option (2)
+
+Q.94 Match the List-I with List-II
+LIST 1	LIST 11
+Features of Information	Information service
+Inter disciplinary nature of	1. Indexing classification and storage systems: reference
+information scatter	s er€lce
+B _ Multiplicity of Languages	IL Information and data analysis and evaluation
+Wide variation in quality and
+c.	Ill _ Translation service
+reliability
+Cumulation of infonnation Into	Indexing techniques to interlink subjects: Information
+vast quantities	analysis and enquiry service
+Choose the correct answer from the options given below:
+  (1) A-1, B-11, C-111, D-lV
+  (2) A-11, B-111, c-IV, D-l
+  (3) A-Ili, B-lV, C-1, D-11
+  (4) A-IV, B-111, C-11, D-l
+  Answer: Option (4)
+
+Q.95 Match the List-I with List-II
+LISTI	LIST 11
+odes of Formation of Subjects	Description
+A. Dissection	Construction by overlaying fact on facet
+Lammation	11_ Connecting together two or more Isolate Ideas of same category
+D enudation	Ill _ Cutting a universe of entitles into parts of co-ordinate status
+Super Imposition	IV_ Progressive decrease of the extension and increase of the intension
+Choose the correct answer from the options given below:
+  (1) A-lil, B-1, c-IV, D-11
+  (2) A-1, B-11, C-111, D-lV
+  (3) A-11, B-111, C-1, D-lV
+  (4) A-IV, B-1, C-111, D-11
+  Answer: Option (1)
+
+Q.96 Match the List-I with List-II
+In case of corporate library', match the information Package Services with contents
+LIST 1
+LIST 11
+Information Package	Contents
+Services
+Product Information
+Brochure	is a study ofthe salient features of products!processes of competitors
+Comparative Product IL Provides the salient features of the products relevant to the industries
+Profile
+c. P atent Infonnation	111. Brings to the notice of the engmeers the latest Inventions of products
+Services	formal ly
+D. Product Focus	Provides exhaustive information on newly developed products of
+Interest to the Industry organisation
+Choose the correct answer from the options given below:
+  (1) A-IV, B-1, C-111, D-11
+  (2) A-1, B-11, C-111, D-lV
+  (3) A-11, B-1, C-111, D-lV
+  (4) A-111, B-11, c-IV, D-l
+  Answer: Option (1)
+
+[PASSAGE]
+Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.
+All authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.
+Measurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.
+Each readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.
+Some of the commonly used readability formulas are:
+Dale-Chall Readability Formula (1948)
+PSK Readability Formula (1958)
+Gunning’s FOG Index (1964)
+FK Grade Level Formula (1975)
+McAlpine EFLAW Formula (2006)
+Word processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.
+Readability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.
+While efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.
+
+Q.97 What indicator of difficulty is used as parameter in readability measurement formulas?
+  (1) Difficulties in mechanical way of phonetics
+  (2) Difficulties in text printing with clarity
+  (3) Number of repeated editors of the written text
+  (4) Length of word and sentences in the written text <p id="
+  Answer: Option (4)
+
+Q.98 Which of the following is correct when readability formulas are arranged in reverse chronological order of their formation
+  (1) Dale-Chall Readability formula, PSK Readability Formula, FK Grade Level Formula, McApine EFLAN Formula.
+  (2) McApine EFLAN Formula, PSK Readability Formula, FK Grade Level Formula, Dale- Chall Readability Formulas
+  (3) McApine EFLAN Formula, FK Grade Level Formula, PSK Readability Formula, Dale- Chall Readability formula
+  (4) McApine EFLAN Formula, Dale-Chall Readability formula, FK Grade Level Formula, PSK Readability Formula, <p id="
+  Answer: Option (3)
+
+Q.99 Which of the following is not true in relation to the readability of written text?
+  (1) Most literacy works of very high quality pass the readability test
+  (2) One of the main aspects of readability is easy flow of reading
+  (3) Readability formulas aim to present an analysis of a particular text scientifically.
+  (4) Readability formulas are relevant for textbooks <p id="
+  Answer: Option (1)
+
+Q.100 What does the readability signify for a written text?
+  (1) Readability of a written text signifies the style of printing
+  (2) Readability signifies the ease in reading with which a reader can understand a written text
+  (3) Readability signifies that all authors have equal capabilities to write or produce readable books
+  (4) Readability signifies transforming an illegible text to legible text <p id="
+  Answer: Option (2)
+
+Q.101 What are the factors to be considered for the future success of readability to produce more readable books?
+  (1) Using mathematical calculations more and more mechanically towards bringing oversimplification in readability formulas
+  (2) Making authors more alert to take pre-publication readability tests for their creations and improving accordingly
+  (3) Publishing the criticism of the textbooks
+  (4) Reading rapidly more and more books <p id="
+  Answer: Option (2)
+
+Q.102 Before the printing press, books were incredibly scarce and precious. No technique of mass production being available, each book had to be carefully copied by hand, a process that took thousands of skilled man-hours in transcribing texts, handcrafting ornate covers, and illuminating colorful pages.
+Thus, in publicly accessible libraries, books were often shelved with chains for safeguarding the library’s valuable collection from potential thieves while allowing the public to read simultaneously. The chains were fitted to the corner or cover of the books through ringlets and were long enough to allow the books to be taken from their shelves and read. The books were typically shelved with their fore-edges facing the reader, rather than their spines. Although this made finding the right book more challenging, it allowed books to be lifted and opened without needing to be turned around.
+With the introduction of the printing press, when duplicates became more readily available and significantly affordable, the practice of chaining books to shelves died out. In England, the Francis Trigge Chained Library, established in Grantham in 1598, is claimed to be the first English public library. Wimborne Minster houses the second-largest chained library, founded in 1686 with a donation from Rev. William Stone.
+Worldwide, only a few chained libraries have survived with their original furniture, chains, and books. This includes the library built in the Church of Saint Walpurga in 1564, located in the small town of Zutphen in the Netherlands. The library is now part of a museum that allows visitors to tour and view the library’s original books, furniture, and chains.
+Another chained library, the Biblioteca Malatestiana in Cesena, Italy, founded in 1454, is significant for being the first civil library in Europe open to the general public. In Ireland, Marsh’s Library in Dublin, built in 1701, is a non-institutional library still housed in its original building. Interestingly, in this case, it was not the books that were chained, but rather the readers were locked into cages to prevent rare volumes from ‘wandering’.
+The oldest chained book, written in the eighth century, is the Hereford Gospels, found in the Mappa Mundi and Chained Library Museum located in Hereford, England. However, the largest surviving example of a chained library is Hereford Cathedral Library in the UK, established in 1611. It is now open to the public as a tourist attraction and museum with its chains and books intact.
+Which of the following library 1s the oldest chained book of the eighth century is available?
+  (1) Mappa Mundiand Chained Library Museum, Hereford
+  (2) Hereford Cathedral Library, UK
+  (3) Chruch of Saint Walpurga Library, Zutphen
+  (4) Francis Trigge Chained Library Grantham <p id="
+  Answer: Option (1)
+
+Q.103 Which of the following is correct when chained libraries are arranged according to the reverse chronological order of their foundations
+  (1) Mash's Library, Hereford Cathedral Library, Church of Saint Walpurga Library, Francis Trigga Chained Library, Biblioteca Malatestiana Chained Library.
+  (2) Biblioteca Malatestiana Chained Library, Church of Saint Walpurga Library, Francis Trigga Chained Library, Hereford Cathedral Library,Mash's Library.
+  (3) Mash's Library, Hereford Cathedral Library, Francis Trigga Chained Library, Church of Saint Walpurga Library, Biblioteca Malatestiana Chained Library
+  (4) Biblioteca Malatestiana Chained Library, Church of Saint Walpurga Library, Hereford Cathedral Library, Francis Trigga Chained Library, Mash's Library, <p id="
+  Answer: Option (3)
+
+Q.104 Which of the following Chained Library is considered as the first English Public Library
+  (1) Mappa Mundiand Chained Library Museum, Hereford
+  (2) Francis Trigge Chained Library, Grantham
+  (3) Mash's Library, Dublin
+  (4) Hereford Cathedral Library, UK <p id="
+  Answer: Option (2)
+
+Q.105 Which one of the following is the oldest chained library in Europe ?
+  (1) Biblioteca Malatestiana, Casena
+  (2) Francis Trigge Chained Library, Grantham
+  (3) Church Saint Zutphen Walpurga
+  (4) Marsh's Library, Dublin <p id="
+  Answer: Option (1)
+
+Q.106 Books, in a chained library, are shelved with chains because
+  (1) The owner of the library denied readers from reading books
+  (2) 2, The books are arranged with their spines facing the readers.
+  (3) With the introduction of printing press, books cost were high due to beautifully printed or hate covers
+  (4) Readers were allowed reading valuable collection safeguarding from potential thieves <p id="
+  Answer: Option (3)
+

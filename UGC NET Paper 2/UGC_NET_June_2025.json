@@ -1,0 +1,1849 @@
+{
+  "paper_id": "p2_volume_7_ugc_net_june_2025",
+  "title": "UGC NET June 2025",
+  "cycle": "UGC NET Official",
+  "exam_date": "2025-01-01",
+  "total_questions": 115,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Arrange the following occurrences in chronological ascending order (In year):",
+      "options": [
+        "Dr. S.R. Ranganathan was appointed as National Research Professor of Library Science.",
+        "First time ILA became the member of IFLA.",
+        "ASLIB was acquired by MCB group, the holding company for emerald group publishing.",
+        "International Institute of Documentation changed to International Federation of Documentation. (E) Online Europa Year Book started. Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Chronological order of events (D, B, A, E, C) The dates are: IID+FID in 1937, ILA joins IFLA in 1957, Ranganathan as National Research Professor in 1965, Online Europa Year Book in 1985, ASLIB acquired by MCB in 2010.",
+      "source_url": null
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which Z39.50 protocol component ensures the searching and retrieval of bibliographic records?",
+      "options": [
+        "BER (Basic Encoding Rules)",
+        "BIB-I Attribute set",
+        "MARC 21 Format",
+        "PURL (Persistent Uniform Resource Locator)"
+      ],
+      "correct_option": null,
+      "explanation": "The attributes of Attribute Set bib-I are used to indicate the characteristics of a search term in a Type-I query when the query is of the form AttributeList+term (as described in section 3.7.1 of Z39.50-1995). There are six types of attributes: Use, Relation, Position, Structure, Truncation, and Completeness.",
+      "source_url": "https://www.Ioc.gov/z3950/agency/bib1.htmI"
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are the necessary elements of an information society?",
+      "options": [
+        "Confidentiality",
+        "Vulnerability",
+        "Integrity",
+        "Availability (E) Dishonesty Choose the correct answer from the options given below: (a) (B), (C) and (D) Only Scanned with OKEN Scanner (b) (A), (D) and (E) Only (c) (B), (C) and (E) Only (d) (A), (C) and (D) Only"
+      ],
+      "correct_option": null,
+      "explanation": "Necessary elements of an information society: Confidentiality, Integrity, Availability",
+      "source_url": null
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Name the similarity measure in which similarity of a document is adjusted such that the similarity\nof a document to itself is 1.",
+      "options": [
+        "Cosine measure",
+        "Distance measure",
+        "Swet's measure",
+        "Normalised similarity measure"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match ancient Library (List l) with its country (List 11):\nList I (Ancient Library)\tList 11 (Country)",
+      "options": [
+        "Bibliotheca Alexandria (i) Rome",
+        "Library of Ashurbanipal (ii) Turkey",
+        "The Library of Pergamum (iii) Iraq",
+        "Bibliotheca Ulpia (iv) Egypt Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Alexandria—Egypt, Ashurbanipal—Iraq, Pergamum—Turkey, Ulpia—Rome",
+      "source_url": null
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following databases are commonly used in Health Science academic libraries?\n(A) PubMed\n(B) CINAHL\n(D) (C) HeinOnline ASME Journals\tcC1iÜL\n(E) Scopus\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B), (C) & (D) only",
+        "(A), (C) & (D) only",
+        "(A), (B) & (E) only",
+        "(A), (D) & (E) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following Acts in chronological order:",
+      "options": [
+        "Public Records Act",
+        "Antiquities and Art Treasures Act",
+        "Right to Information Act (RTI)",
+        "Indian Treasure Trove Act (E) Ancient Monuments and Archaeological Sites and Remains Act Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Indian Treasure Trove Act 1878, Ancient Monuments and Archaeological Sites and Remains Act 1958, Antiquities and Art Treasures Act 1972, Public Records Act 1993, RTI Act 2005.",
+      "source_url": null
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Arrange the correct order in which the following commissions were set up:",
+      "options": [
+        "K. Kasturirangan Committee",
+        "Yashpal Committee",
+        "Kothari Commission",
+        "Acharya Ramamurti Committee (E) Hari Gautam Committee Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following are functions of the National Knowledge Commission (NKC)?\n(A) Promote Open Access across the Nation\n(B) Library promotion in knowledge society\n(C) Generate revenue through paid memberships\n(D) Advise the Government on matters related to higher education\n(E) Develop a nationwide digital library infrastructure\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) and (B) Only",
+        "(C) and (E) Only",
+        "(B), (C) & (D) only",
+        "(A), (B) & (D) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the MARC format data (List l) with corresponding MARC TAG (List 11):\nList I (Format Data)\tList 11 (MARC Tag)",
+      "options": [
+        "Physical Description Fixed Field (i) 887",
+        "Patent Control Information (ii) 013",
+        "Creation/Reference Note (iii) 007",
+        "Non-MARC Information Field (iv) 510 Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 11,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Select the correct combinations:\n(A) Wikipedia\tEncyclopedia\n(B) Library Philosophy and Practice\te-journal\n(C) E-Granthalaya\te-book\n(D) E-PG Pathshala\tAcademic Source\n(E) SheRNl\tSoftware\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (D) Only",
+        "(A), (B) and (E) only",
+        "(B), (C) and (D) Only",
+        "(B), (D) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 12,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Identify the principles for the implementation of the Canon of Helpful Sequence:\n(A) Principle of Spatial Contiguity\n(B) Principle of Increasing Literary Warrant\n(C) Principle of Modulation\n(D) Principle of Enumeration\n(E) Principle of Management\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B) and (D) Only",
+        "(C) and (E) Only",
+        "(A) and (D) Only",
+        "(A) and (B) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 13,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Arrange the steps of the 8 W's Literacy Model in correct order as given by Annettee Lamb",
+      "options": [
+        "Waving",
+        "Weaving",
+        "Watching",
+        "Webbing (E) Wiggling Choose the correct order as given by Annettee Lamb"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 14,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Identify Indian Patent databases from the list:",
+      "options": [
+        "Patentscope",
+        "inPASS",
+        "Patestate",
+        "KIPO (E) The Lens Choose the correct answer from the options given below: Scanned with OKEN Scanner (a) (A) and (B) Only (b) (C) and (D) Only (c) (D) and (E) Only (d) (B) and (C) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 15,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "In Goa Public Library Act, in the form of library cess, Rs. 0.50/- is levied as surcharge on:",
+      "options": [
+        "Per bulk liter of heer",
+        "Per proof liter of beer",
+        "Per bulk liter of India made foreign liquor",
+        "Per over proof liter of India made foreign liquor"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 16,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "is an Al-powered app by Google that assists users with low or no vision by identifying\nfood labels, images, text, and currency etc.",
+      "options": [
+        "JAWS",
+        "Lookout",
+        "AVA",
+        "Voice Access"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 17,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "When the user requires almost all relevant literature on a subject such approach is called:",
+      "options": [
+        "Catching up approach",
+        "Exhaustive approach",
+        "Everyday approach",
+        "Current approach"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 18,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Sayers 'Canons of Classification' are simplified in\tprinciples",
+      "options": [
+        "28",
+        "24",
+        "26",
+        "29"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 19,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which is the fourth stage of Kuhlthau's model for information search process?",
+      "options": [
+        "Exploration",
+        "Formulation",
+        "Collection",
+        "Closure"
+      ],
+      "correct_option": null,
+      "explanation": "Six stages of Kuhlthau's Information Search Process (ISP) Model: Initiation, Selection, Exploration, Formulation, Collection, Closure. Scanned with OKEN Scanner ﻿22. What is the annual subscription amount of Journal of India Library Association (JILA) for its individual online subscription? (a) 1,000 (b) 2,000 (c) 2,500 (d) 3,000",
+      "source_url": null
+    },
+    {
+      "q_number": 20,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match Milestone in the history of Open Source Software (List l) with the year (List 11):\nList I (OSS Milestone)\tList 11 (Year)",
+      "options": [
+        "Richard Stallman formed GNU Project (i) 1998",
+        "Creation of Free Software Foundation (ii) 1991",
+        "Development of Linux Kernel by Linus Torvalds (iii) 1985",
+        "Open Source Initiative formed by Eric Raymond (iv) 1983 Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 21,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following Open Access Initiative / Policy Statements according to the year of their\nadoption / declaration at international level:",
+      "options": [
+        "The Coalition of Open Access Policy Institutions",
+        "The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities",
+        "The Budapest Open Access Initiatives",
+        "Scholarly Publishing and Academic Resources Coalition (E) Scottish Open Education Declaration Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Scholarly Publishing and Academic Resources Coalition — 1998; The Budapest Open Access Initiatives — 2002; The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities — 2003; The Coalition of Open Access Policy Institutions - 2011; Scottish Open Education Declaration — 2013 (The Scottish Open Education Declaration is a deliverable the Open Scotland Summit held in Edinburgh in June 2013. This declaration builds on the UNESCO 2012 Paris OER Declaration but the scope has been widened to focus on open education more generally, rather than OER specifically).",
+      "source_url": "https://openscot.net/declaration/ Scanned with OKEN Scanner ﻿25.\tArrange the Directors of National Library, Kolkata in ascending order of their posting: (A) Sudhendu Mandal (B) A.R. Bandyopadhyay (C) D.N. Banerjee (D) Harjit Singh (E) S.K. Chakravarti Choose the correct answer from the options given below:"
+    },
+    {
+      "q_number": 22,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Mr. John Macfarlane\t1901-1906\n2.\tMr. Hari Nath De\t1907-1911\n3.\tMr. J. A. Chapman\t1911-1930\n4.\tMr. K.M. Asadulla\t1930- 1947\n5.\tMr. B.S. Kesavan\t1948-1963, 1970-1971\n6.\tMr. Y M. Mulay\t1963-1967\n7.\tMr. D.R. Kalia\t1967-1970\n8.\tProf.T.K.Srinivasa Iyangar\t1980-1980\n9.\tSmt. Kalpana Dasgupta\t1983-1995\n10.\t.Mr. TA.V. Murthy\t1986-1987\n11.\tDr. R. Ramachandran\t2001- 2014\n12.\tShri H.P. Gedam\t2006-2012\n13.\tShri Siva Prasad Senapathi\t2021 June -\nDirector's",
+      "options": [
+        "Dr.R.K.Dasgupta 1977-1980",
+        "Prof.Ashin Dasgupta 1984- 1990",
+        "Dr. D.N.Banerjee 1992-1997",
+        "Dr.Ramanuj Bhattacharjee 1998 5. Mr.Harjit Singh 1998 6. Mr.A.R.Bandyopadhyay 1998-2000 7. Dr.ShyamalkantiChakravarti 2001-2003 8. Dr.Ramanuj Bhattacharjee 2003-2004 9. Sri.K.K. Banerjee 2004 10. Prof.Sudhendu Mandal 2004-2007 11. Dr.R. Ramachandran 2007-2008 12. Sri.K.K. Banerjee 2008-2010 13. Prof.Swapan Chakravorty 2010 Reference: https://www.nationallibrary.gov.in/home/history 26. The process of surrogating, repackaging and compaction of the primary literature that results in creation of secondary journals, is: Scanned with OKEN Scanner (a) Newsletter (b) House Journals (c) Electronic Journals (d) Abstracting and Indexing Periodical"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 23,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "While using incoming server in SSL/TLS encryption, what is the part for setting up Gmail with MS\nOutlook Express?",
+      "options": [
+        "993",
+        "635",
+        "587",
+        "349"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 24,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match RSS feed components (List l) with their respective functions (List 11):\nList I (RSS Component)\tList 11 (Function)",
+      "options": [
+        "Channel (i) Multimedia file (audio/video) attachment",
+        "Item (ii) Unique ID for each entry",
+        "Enclosure (iii) Container of overall feed metadata",
+        "GUID (iv) Individual entry/article in a feed Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 25,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Which of the following are review type services?",
+      "options": [
+        "Current Awareness",
+        "Trend Reports",
+        "News Clippings",
+        "Geographical Sources (E) Subject Bibliographies Choose the correct answer from the options given below: (a) (C) and (D) Only (b) (A) and (E) Only Scanned with OKEN Scanner (c) (B) and (E) Only (d) (A), (B) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 26,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Select the correct combinations:",
+      "options": [
+        "Facts on File News Digest",
+        "World of Learning Directory",
+        "Concordance Abstract",
+        "Willing's Press Guide Periodical Directory (E) Books in Print Index"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 27,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are Metadata Harvesting tools?\n(A) ON-PMH\n(B) Apache Solr\n(c) Z39.50\n(D) SRU/SRW\n(E) ON-ORE\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C) & (E) only",
+        "(B), (C) & (D) only",
+        "(C) & (D) only",
+        "(A), (D) & (E) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 28,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "'Poole's Index to periodical Literature' was brought out by:",
+      "options": [
+        "H.P. Luhn",
+        "William Frederick",
+        "F.W. Lancaster",
+        "Van Rijsbergen"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 29,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "An online search in which all aspects of the records in natural language may be used as sought\nterm is:",
+      "options": [
+        "Multi aspect search",
+        "Free text searching",
+        "Streaming search",
+        "Alphabetical collateral search"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 30,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match the Canons of Classification (List l) with the number of associated (List 11):\nList I (Name of Canon)\tList 11 (No. of Canons)",
+      "options": [
+        "Canon of Idea Plane",
+        "Canons of Verbal Plane",
+        "Canons of Notation Plane (iii) 15",
+        "Canons of Book Classification (iv) 24"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 31,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "How many enhancements and bugfixes are Koha 23.05.03?",
+      "options": [
+        "3 enhancements and 44 bugfixes",
+        "3 enhancements and 41 bugfixes",
+        "4 enhancements and 44 bugfixes",
+        "4 enhancements and 43 bugfixes"
+      ],
+      "correct_option": null,
+      "explanation": "Koha 23.05.03 is a bugfix/maintenance release and includes 4 enhancements, 43 bugfixes.",
+      "source_url": null
+    },
+    {
+      "q_number": 32,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The 'Cranefield Test' associated with evaluation of information retrieval system was carried\nunder the direction of:",
+      "options": [
+        "C.W. Cleverdon",
+        "B.C. Vickery",
+        "D. Cattlan & M.E. Maron",
+        "Brookes"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 33,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match the Knowledge Management Model (List-I) with its respective approach (List-11):\nList I (KM Model)\tList 11 (Approach)",
+      "options": [
+        "Von Krogh and Roos (i) Sense-Making",
+        "WIIG (iP Synchronize",
+        "Nonaka and Takeuchi (iii) Organizational Epistemology",
+        "Choo (iv) Socialization Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 34,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Arrange the following bibliographic utilities/institutions according to their year of origin:",
+      "options": [
+        "Resource Description and Access",
+        "Research Libraries Group",
+        "Ohio College Library Centre",
+        "Western Library Network (E) Library of Congress Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Library of Congress 1800; Ohio College Library Centre 1967; Western Library Network 1972; Research Libraries Group - 1974; Resource Description and Access - 2010.",
+      "source_url": null
+    },
+    {
+      "q_number": 35,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Controlled vocabularies fall broadly into following categories:\n(A) Subject Heading Lists\n(B) Thesauri\n(C) Folksonomies\n(D) Ontologies\n(E) Information Society\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C) and (D) Only",
+        "(A), (B) and (D) Only",
+        "(B), (D) and (E) only",
+        "(C), (D) and (E) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 36,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Which of the following organisations has introduced the concepts of \"Sister Libraries\" for children\nand younger adults reading?",
+      "options": [
+        "UNESCO",
+        "Library of Congress",
+        "IFLA",
+        "ILA"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 37,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The Global Open Access Portal (GOAP) is an initiative of:\n(A) UNESCO\nScanned with OKEN Scanner\n(B) IFLA-PAC\n(C) Indian Statistical Institute\n(D) Redalyc\n(E) WIPO\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) & (D) only",
+        "(A), (C) & (D) only",
+        "(B), (D) & (E) only",
+        "(C), (D) & (E) only"
+      ],
+      "correct_option": null,
+      "explanation": "The Global Open Access Portal (GOAP) offers worldwide access to open access resources, featuring country-wise OA profiles, publishing workflows for non-commercial journals, and curated content on emerging domains. It also provides OER-based OA learning resources for researchers and librarians. GOAP 2.0 is a joint initiative of UNESCO, Redalyc, Indian Statistical Institute, and AmeliCA.",
+      "source_url": "https://www.goap.info/about-goap"
+    },
+    {
+      "q_number": 38,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "An academic librarian is tasked with implementing Al-driven services in a university library. Which\nof the following tools or technologies should they prioritize?\n(A) Machine Learning models for circulation forecasting\n(B) Al-enabled virtual reference assistants\n(C) Facial recognition for access control of stacks\n(D) Auto-tagging of digital resources using NLP\n(E) Manual classification schemes like DDC\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) & (D) only",
+        "(B), (C) & (D) only",
+        "(C), (D) & (E) only",
+        "(A), (C) & (E) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 39,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "In Colon Classification P (Personality) facet of the Main Class 'J\tAgriculture' is made of the\nfollowing components:",
+      "options": [
+        "Part Array",
+        "Geographical Device",
+        "Genus/ Species Number",
+        "Utility (E) Least Choose the correct answer from the options given below: (a) (D), (A) & (C) only (b) (A), (D) & (C) only (c) (B), (A) & (C) only Scanned with OKEN Scanner (d) (E), (D) & (C) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 40,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "How many core questions are provided in LibQUAL survey?",
+      "options": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 41,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "As per Annexure of Colon Classification, 6th Revision Edition, in which Main Classes the concept\nof Telescoped Facet was introduced?",
+      "options": [
+        "J-Agriculture and KX - Animal Husbandry",
+        "D-Engineering and L- Medicine",
+        "T-Education and V - History",
+        "D - Engineering and S - Psychology"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 42,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "What is the principal purpose of ISO 25964-2?",
+      "options": [
+        "To define MARC fields for multilingual thesauri",
+        "To improve the internal structure of monolingual thesauri",
+        "To support interoperability by mapping between heterogeneous vocabularies",
+        "To translate thesauri into XML format for digital libraries"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 43,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Select the correct combinations:\n(A) William Martin — Information Society\n(B) Alvin Toffler — The Third Wave\n(C) S.C. Bradford — Classification\n(D) Karl Pearson — Webometrics\n(E) A.J. Walford — Guide to Reference Material\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (B) and (E) Only",
+        "(A), (B) and (D) Only",
+        "(C), (D) and (E) Only",
+        "(B), (D) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 44,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "'Entropy' is a measure of:",
+      "options": [
+        "Degree of relationship of Information",
+        "Quantity of relevant Information",
+        "Degree of relevance of Information",
+        "Degree of Uncertainty in Information"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 45,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following elements are mandatory in a MARC 21 bibliographic record?\n(A) Leader\n(B) Central Field (008)\n(C) ISBN (020)\n(D) Title Statement (245)\n(E) Publisher Statement (260/264)\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A) and (B) Only",
+        "(A), (B) and (D) Only",
+        "(C) and (D) Only",
+        "(A), (B) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 46,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "53.\ninitiative as presented by the Library of Congress?",
+      "options": [
+        "To simplify cataloguing by reducing the number of MARC fields,",
+        "To integrate RDA driven changes and enabling modelling linked data.",
+        "To replace MARC completely with the BIBFRAME format",
+        "To phase out electronic records in favor of printed only catalogue."
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 47,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "In Chain Procedure the link which does not represent a subject with definite name is known as:",
+      "options": [
+        "Missing",
+        "Unsought",
+        "False",
+        "Sought"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 48,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Identify the intellectual property related elements in Dublin Core Metadata.\n(A) Creator\n(B) Coverage\n(C) Publisher\n(D) Rights\n(E) Place\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C) and (D) Only",
+        "(A), (C) and (E) Only",
+        "(B), (C) and (D) Only",
+        "(B), (D) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 49,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "In modern library environments, CAS is increasingly integrated with:",
+      "options": [
+        "Linked Open Data and RSS feeds",
+        "Traditional cataloging systems",
+        "AACR2 descriptive cataloguing rules",
+        "MARC21 bibliographic format"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 50,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "According to OCLC research report 'Know your community and its needs' is the rephrasing of\nwhich law of Ranganathan?",
+      "options": [
+        "First Law",
+        "Second Law",
+        "Third Law",
+        "Fourth Law"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 51,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "A characteristic in which information tends to leak and the more it leaks, the more we have, is",
+      "options": [
+        "Synergetic characteristics",
+        "Diffusive characteristics",
+        "Compressible characteristics",
+        "Shareable characteristics"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 52,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following are non-parametric tests?",
+      "options": [
+        "Anova test",
+        "Spearman correlation coefficient",
+        "Z test",
+        "Chi-square test (E) Kruskal-Wallis test Choose the correct answer from the options given below: (a) (A), (B) and (C) are correct (b) (B), (C) and (D) are correct Scanned with OKEN Scanner (c) (A), (D) and (E) are correct (d) (B), (D) and (E) are correct"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 53,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "In the financial year 2023-24, under which scheme Ministry of Finance, Government of India has\nallocated Rs. 5000 crores for development and strengthening of libraries at ward and village\npanchayat level?",
+      "options": [
+        "National Mission of Library (NML)",
+        "Prashan Mantri Asarsh Gram Yojna (PMAGY)",
+        "CAPEX",
+        "Gramodya Vikas Yojana"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 54,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the section of RTI Act (List l) with its Provision in (List 11):\nList I (Section of Act)\tList 11 (Provision)",
+      "options": [
+        "Section 4 (i) Exemptions from Disclosure",
+        "Section 6 (ii) Penalties for non-compliance",
+        "Section 8 (iii) Procedure for requesting information",
+        "Section 10 (iv) Obligation of public authorities Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 55,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Approximately how many institutions (Indian both) are presently connected through DELNET?",
+      "options": [
+        "Less than 2,000",
+        "Between 2,000 and 5,000",
+        "Between 5,001 and 9,000",
+        "More than 9,001"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 56,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "\"Technology Focus' is a periodic publication of:",
+      "options": [
+        "BARC",
+        "ISRO",
+        "NIScPR",
+        "DRDO"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 57,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are the component pillars of 'Knowledge Society as reflected in UNESCO's\nBuilding Knowledge Societies?\n(A) Freedom of expression\n(B) Internet Governance\n(C) Quality Education for All\nScanned with OKEN Scanner\n(D) Respect for cultural and linguistic diversity\n(E) Information Society\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B), (C) and (E) Only",
+        "(A), (B) and (D) Only",
+        "(A), (C) and (D) Only",
+        "(B), (D) and (E) Only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 58,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Under the UGC Plagiarism Regulations, what is the penalty for Level 2 plagiarism (40%-60%)?",
+      "options": [
+        "Rejection of the thesis or dissertation",
+        "Debarring the student from submitting a revised",
+        "Cancellation of the student's registration year",
+        "No penalty"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 59,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following communication models in chronological order of their introduction",
+      "options": [
+        "Schramm's Interactive Model",
+        "Berlo's SMCR Model",
+        "Riley and Riley",
+        "Jakobsen's Model (E) Shannon and Weaver Model Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Shannon—Weaver (1949), Schramm (1954), Jakobson (1958), Riley & Riley (1959), Berlo (1960).",
+      "source_url": null
+    },
+    {
+      "q_number": 60,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "In the context of corporate libraries, what does the term 'Taxonomy' refer to?",
+      "options": [
+        "The classification of employees based on their roles",
+        "A system for organizing and categorizing information and content",
+        "The financial structure of the organization",
+        "A method for calculating taxes"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 61,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "According to Edward Evans, which of the following are work analysis techniques?\n(A) PERT\n(B) GANTT Chart\n(C) Operation Research\n(D) Cost Effectiveness\n(E) Cost Benefit Analysis\nScanned with OKEN Scanner\nChoose the correct answer from the options given below:",
+      "options": [
+        "(B) and (D) are correct",
+        "(B) and (C) are correct",
+        "(A) and (C) are correct",
+        "(A) and (E) are correct"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 62,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The project under which DSpace-CRlS was originally developed, was funded by?",
+      "options": [
+        "University of Illinois Urbana Champaign",
+        "Harvard University",
+        "Hong Kong University",
+        "Singapore University"
+      ],
+      "correct_option": null,
+      "explanation": "Three DSpace Committers, Andrea Bollini (4Science) , Luigi Andrea Pascarelli (4Science) and Giuseppe Digilio (4Science), are also actively involved in the development and maintenance of DSpace-CRlS (originally developed at Cilea/Cineca as a project funded by the Hong Kong University).",
+      "source_url": "https://wiki.Iyrasis.org/dispIay/DSPACECRIS/"
+    },
+    {
+      "q_number": 63,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match National Library of different countries (List l) with its year of establishment (List 11):\nList I (National Library)\tList 11 (Year of Establishment)",
+      "options": [
+        "Library of Congress (i) 1912",
+        "National Diet Library (ii) 1948",
+        "National Library of Germany (iii) 1800",
+        "National Library of Australia (iv) 1960 Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "LC 1800, National Diet (Japan) 1948, National Library of Germany 1912, Australia 1960.",
+      "source_url": null
+    },
+    {
+      "q_number": 64,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the description of research (List l) with its corresponding research methodology term (List\nList I (Description)\tList 11 (Research Terms)",
+      "options": [
+        "In-depth exploration of a specific case or phenomenon (i) Quantitative Research",
+        "Systematic investigation to establish relationships between (ii) Survey Research variables",
+        "Gathering information from a population through (iii) Qualitative Research Scanned with OKEN Scanner questionnaires or interviews",
+        "Using numerical data and statistical analysis to draw (iv) Case Study conclusions Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 65,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "According to S.R. Ranganathan \"Wherever of array is done, the canon of hierarchy is violated.\nThis is deliberately done to satisfy.",
+      "options": [
+        "Law of Symmetry",
+        "Law of Osmosis",
+        "Law of Parsimony",
+        "Law of Impartiality"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 66,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "What is the primary purpose of the KBART recommended e by NISO?",
+      "options": [
+        "To standardize library cataloguing procedures",
+        "To automate interlibrary loan requests",
+        "To facilitate the transfer of holdings metadata suppliers and libraries tent providers to knowledge base",
+        "To develop digital right management system for libraries"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 67,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following names are associated with post-co-ordinate indexing?\n(A) Mortimer Taube\n(B) Eugene Garfield\n(C) Calvin Mooers\n(D) W.E. Batten\n(E) Jorge E. Hirsch\nChoose the correct answer from the options given below:",
+      "options": [
+        "(A), (C) and (E) Only",
+        "(B), (C) and (D) Only",
+        "(A), (C) and (D) Only",
+        "(B), (D) and (E) only"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 68,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the following Protocols chronologically in order of their origin:",
+      "options": [
+        "TCP/IP",
+        "IPv6",
+        "HTTP",
+        "FTP Scanned with OKEN Scanner (E) HTTPS Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "FTP - 1971, TCP/IP 1974, HTTP - 1991, HTTPS - 1994, The IETF recognized that IPv4 could not support the rapid growth of the Internet, leading to the formation of the IPng working group. Among various proposals, Simple Internet Protocol Plus (SIPP) was selected, later renamed IPng, and finalized as RFC 1883 in December 1995.",
+      "source_url": "https://www.ibm.com/docs/en/aix/7.2.O?topic=protocoIs-internet-protocoI-ip-version-6"
+    },
+    {
+      "q_number": 69,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the following e-governance initiative (List 11) made in promotion, development and\ndelivery of information services in different sectors (List l):\nList I (Area)\tList 11 (Initiative)",
+      "options": [
+        "Education (i) Compact",
+        "Transport (ii) e-Choupal",
+        "Agriculture (iii) Sarige",
+        "Taxation & Revenue (iv) Gyandoot Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 70,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the MARC 21 elements (List l) with corresponding tags (List 11):\nList I (Element)\tList 11 (Tag)",
+      "options": [
+        "Personal Main Entry (i) 700",
+        "Personal Subject Heading (ii) 245",
+        "Personal Added Entry (iii) 100",
+        "Bibliographic Title (iv) 600 Choose the correct answer from the options given below: (c) (A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)"
+      ],
+      "correct_option": null,
+      "explanation": "100 (personal main entry), 600 (personal subject), 700 (personal added entry), 245 (title).",
+      "source_url": null
+    },
+    {
+      "q_number": 71,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Library (List l) with its University/lnstitution of establishment (List 11):\nList I (Library)\tList 11 (University/lnstitute)",
+      "options": [
+        "Saraswati Bhawan Library (i) Tata Institute of Social Science",
+        "Sir Dorabji Tata Memorial Library (ii) University of Hyderabad",
+        "Ratan Tata Library (iii) Sampoornanand Sanskrit University",
+        "Indira Gandhi Memorial Library (iv) University of Delhi Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Saraswati Bhawan—Sampoornanand Sanskrit University, Sir Dorabji Tata—TISS, Ratan Tata—University of Delhi, Indira Gandhi Memorial—Hyderabad",
+      "source_url": null
+    },
+    {
+      "q_number": 72,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following steps in application of POPSI in logical Order:",
+      "options": [
+        "Standardization",
+        "Formalisation",
+        "Preparation of EOC",
+        "Analysis (E) Modulation Scanned with OKEN Scanner Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 73,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "In an organization, where a local network uses a non TCP/IP protocol, what is the primary\nfunction of a gateway in interfacing with a TCP/IP network?",
+      "options": [
+        "To simply forward traffic without modifying any data",
+        "To act as an interface between both the protocols",
+        "To serve as a passive bridge, linking two networks without any data processing",
+        "To provide additional network security by isolating segments without alerting protocols"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 74,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the following technologies (List l) with their propounder (List 11):\nList-I (Technology)\tList-II (Propounder)",
+      "options": [
+        "Bar Code Technology (i) Ray Theories Ray Tag",
+        "RFID Technology (ii) Sir William Herschel",
+        "QR Code (iii) Normen Joseph, Woodland and Bernard Silver",
+        "Biometric Technology (iv) Denson Wave Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": "Bar code— Normen Joseph, Woodland and Bernard Silver; RFID—Ray Tag, QR code— Denso Wave, biometrics—Sir William Herschel.",
+      "source_url": null
+    },
+    {
+      "q_number": 75,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Math the List I with List 11 in the context of Information Retrieval System:\nList-I\tList-II",
+      "options": [
+        "Semantic Search Engine (i) Latent Semantic Indexing",
+        "Boolean Operators (ii) Cognitive Model",
+        "Knowledge Retrieval Systems (iii) Digital Logic",
+        "Algebraic IR Model (iv) Wolfram/Alpha Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 76,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange the following in chronological order of occurrence year:",
+      "options": [
+        "Introduction of Zero-Base Budgeting system",
+        "MARC project completed",
+        "Publication of DDC 23rd edition",
+        "Typological study towards mode of formation of subjects (E) Starting of Browne charging system Choose the correct answer from the options given below:"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 77,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following network architectures is associated with IBM?",
+      "options": [
+        "TCP/IP",
+        "Digital Network Architecture (DNA)",
+        "System Network Architecture (SNA)",
+        "Xerox Network System (XNS)"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 78,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which Section of AACR-II (R) deals with serial publications?",
+      "options": [
+        "Part-A, Section-12",
+        "Part-B, Section - 12",
+        "Part-A, Section - 3",
+        "Part-B, Section-3"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 79,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which visualization feature in Web of Science helps identify relationship between citing and cited\narticles?",
+      "options": [
+        "Citation Network Graph",
+        "Citation Report",
+        "Research Impact Score",
+        "Journal Metrics Map"
+      ],
+      "correct_option": null,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 80,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "In a client-server digital library architecture, what is a key function of the server?",
+      "options": [
+        "Controlling access to information, retrieving it, and sending it to the client.",
+        "Analyse and Display the information retrieved from the client.",
+        "Requesting and receiving information from the client.",
+        "All data processing on the client's local machine."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 81,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "The process of surrogating, repackaging and compaction of the primary literature that results in creation of secondary journals, is",
+      "options": [
+        "Newsletter",
+        "House Journals",
+        "Electronic journals",
+        "Abstracting and Indexing Periodical <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-1-10.html"
+    },
+    {
+      "q_number": 82,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "18.What is the primary purpose of the ALTO XML schema, which was used with the Library of Congress' Metadata Encoding and Transmission Schema (METS)?",
+      "options": [
+        "To encode audio metadata for digital libraries",
+        "To manage video content in multimedia archives.",
+        "To standardize bibliographic records in library catalogue.",
+        "To describe the layout and content of physical text resources, such as pages of a book or newspaper. <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-11-20.html"
+    },
+    {
+      "q_number": 83,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "21. Which of the following is an example of a Platform as a Service (PaaS)?",
+      "options": [
+        "Amazon Web Service (AWS)",
+        "Google App Engine",
+        "GoGrid",
+        "3 Tera <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-21-30.html"
+    },
+    {
+      "q_number": 84,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "24. For implementing Single Pair Ethernet (SPE) in modern digital libraries for IoT devices, which IEEE 802.3 project would most appropriately be referenced?",
+      "options": [
+        "IEEE P802.3da",
+        "IEEE P802.3dk",
+        "IEEE P802.3dm",
+        "IEEE 802.2a <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-21-30.html"
+    },
+    {
+      "q_number": 85,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "31. What is the annual subscription amount of Journal of Indian Library Association (JILA) for its individual online subscription?",
+      "options": [
+        "1,000/-",
+        "2,000/-",
+        "2,500/-",
+        "3,000/- <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-31-40.html"
+    },
+    {
+      "q_number": 86,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "37.As per the Annexure of Colon Classification, 6th Revised Edition, in the Main Class 'V' (History), an Isolate whose number ends with '19' is designated as a Host Class. In the Facet Formula of Host Class 'V:19', '[P], [P2]' represent:",
+      "options": [
+        "[P] - Enumeration & (SD), [P2] - (GD)",
+        "[P] - (GD), [P2] - Enumeration & (SD)",
+        "[P] (CD), [P2] - (GD)",
+        "[P] (CD), [P2] - Enumeration & (GD) <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-31-40.html"
+    },
+    {
+      "q_number": 87,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "43. Arrange the following areas of access points in their proper sequence as given in ISBD:\nA. Edition\nB. Notes\nC. Title\nD. Publication\nE. Material specific details\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, D, A, C, E",
+        "D, A, B, E, C",
+        "A, C, E, B, D",
+        "C, A, E, D, B <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-41-50.html"
+    },
+    {
+      "q_number": 88,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "44. Arrange the following open Access Initiatives / Policy Statements according to the year of their adoption / declaration at international level:\nA. The Coalition of Open Access Policy Institutions\nB. The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities\nC. The Budapest Open Access Initiatives\nD. Scholarly Publishing and Academic Resources Coalition\nE. Scottish Open Education Declaration\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, D, C, E, B",
+        "D, C, B, A, E",
+        "C, A, D, E, B",
+        "C, D, E, B, A <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-41-50.html"
+    },
+    {
+      "q_number": 89,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "45. Arrange the following phases of disaster planning in appropriate sequence according to guidelines/principles of IFLA\nA. Preparedness\nB. Recovery\nC. Mitigation\nD. Prevention\nE. Response\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C, E, D, B",
+        "D, C, A, E, B",
+        "C, D, E, B, A",
+        "B, C, D, A, E <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-41-50.html"
+    },
+    {
+      "q_number": 90,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "47. Arrange the Directors of National Library, Kolkata in ascending order of their posting:\nA. Sudhendu Mandal\nB. A. R. Bandyopadhyay\nC. D. N. Banerjee\nD. Harjit Singh\nE. S. K. Chakravarti\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, D, A, E",
+        "D, A, C, E, B",
+        "C, D, B, E, A",
+        "B, C, A, D, E <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-41-50.html"
+    },
+    {
+      "q_number": 91,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "49. Arrange the following facets of Colon Classification as per the sequence in Facet Formula of any Main Class:\nA. [P]\nB. Special\nC. [2E] [3P]\nD. System\nE. [E] [2P]\nChoose the correct answer from the options given below:",
+      "options": [
+        "E, B, D, A, C",
+        "C, D, B, E, A",
+        "D, B, A, E, C",
+        "D, E, A, C, B <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-41-50.html"
+    },
+    {
+      "q_number": 92,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "52. Sequence the actions for implementing a virtual reference service in a special library:\nA. Train the staff\nB. Launch service portal\nC. Identify user needs\nD. Monitor and improve service\nE. Select virtual reference software\nChoose the correct answer from the options given below:",
+      "options": [
+        "C, E, A, B, D",
+        "A, C, E, B, D",
+        "A, C, B, E, D",
+        "D, A, C, E, B <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-51-60.html"
+    },
+    {
+      "q_number": 93,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "76. Match ancient Library (List I) with its country (List II):\nList I (Ancient Library) List II (Country)\nA. Bibliotheca Alexandria I. Rome\nB. Library of Ashurbanipal II. Turkey\nC. The Library of Pergamun III. Iraq\nD. Bibliotheca Ulpia IV. Egypt\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-IV, D-II <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-71-80.html"
+    },
+    {
+      "q_number": 94,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "77. Match the Library (List I) with its University/Institution of establishment (List II):\nList I (Library) List II (University/Institution)\nA. Saraswati Bhawan Library I. Tata Institute of Social Science\nB. Sir Dorabji Tata Memorial Library II. University of Hyderabad\nC. Ratan Tata Library III. Sampoornanand Sanskrit University\nD. Indira Gandhi Memorial Library IV. University of Delhi\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-IV, C-III, D-I",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-II, C-I, D-III",
+        "A-II, B-III, C-I, D-IV <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-71-80.html"
+    },
+    {
+      "q_number": 95,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "78. Match National Library of different countries (List I) with its year of establishment (List II):\nList I (National Library) List II (Year of Establishment)\nA. Library of Congress I. 1912\nB. National Diet Library II. 1948\nC. National Library of Germany III. 1800\nD. National Library of Australia IV. 1960\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-I, C-IV, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-II, C-I, D-IV",
+        "A-I, B-IV, C-III, D-II <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-71-80.html"
+    },
+    {
+      "q_number": 96,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "79. Match the List I with List II in the context of Information Retrieval System:\nList I List II\nA. Semantic Search Engine I. Latent Semantic Indexing\nB. Boolean Operators II. Cognitive Model\nC. Knowledge Retrieval Systems III. Digital Logic\nD. Algebraic IR Model IV. Wolfram/Alpha\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-III, B-IV, C-II, D-I",
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-III, D-I <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-71-80.html"
+    },
+    {
+      "q_number": 97,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "80. Match the following e-governance initiatives (List-II) made in promotion, development and delivery of information services in different sectors (List-I):\nList I (Area) List II (Initiative)\nA. Education I. Compact\nB. Transport II. e-Choupal\nC. Agriculture III. Sarige\nD. Taxation and Revenue IV. Gyandoot\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-I, D-II",
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-I, C-IV, D-III <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-71-80.html"
+    },
+    {
+      "q_number": 98,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the MARC 21 elements (List-I) with corresponding tags (List-II):\nList I (Element) List II (Tag)\nA. Personal Main Entry I. 700\nB. Personal subject Heading II. 245\nC. Personal Added Entry III. 100\nD. Bibliographic Title IV. 600\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-IV, C-II, D-III",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-IV, C-I, D-II",
+        "A-IV, B-II, C-III, D-I <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 99,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the Information Seeking Behaviour Model (List-I) with corresponding theories (List-II):\nList I (Model) List II (Theories)\nA. Wilson Model of ISB I. Tailored to Electronic Environment-the process consists of eight sub-processes\nB. Derrin's Model of ISB II. Association of feelings, thoughts and actions but not cognitive\nC. Kuhlthous Model of ISB III. Sense making approach-based on situation, gap and outcome-three key elements\nD. Marchioninis Model of ISB IV. Three fold view on information seeking context, system and information sources\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-II, C-I, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-IV, C-III, D-I <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 100,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the Section of RTI Act (List I) with its Provision in (List II):\nList I (Section of Act) List II (Provision)\nA. Section 4 I. Exemptions from Disclosure\nB. Section 6 II. Penalties for non-compliance\nC. Section 8 III. Procedure for requesting information\nD. Section 10 IV. Obligation of public authorities\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-III, C-I, D-II",
+        "A-III, B-II, C-IV, D-I",
+        "A-I, B-III, C-II, D-IV",
+        "A-II, B-IV, C-I, D-III <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 101,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match RSS feed components (List I) with their respective functions (List II):\nList I (RSS Component) List II (Function)\nA. Channel I. Multimedia file (audio/video) attachment\nB. Item II. Unique ID for each entry\nC. Enclosure III. Container of overall feed metadata\nD. GUID IV. Individual entry/article in a feed\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-II, C-IV, D-III",
+        "A-III, B-I, C-II, D-IV",
+        "A-III, B-IV, C-I, D-II",
+        "A-II, B-III, C-IV, D-I <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 102,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match the Canons of Classification (List I) with the number of associated Canons (List II):\nList I (Name of Canon) List II (No. of Canons)\nA. Canons of Idea Plane I. 4\nB. Canons of Verbal Plane II. 3\nC. Canons of Notational Plane III. 15\nD. Canons of Book Classification IV. 24\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-II, C-III, D-I",
+        "A-III, B-IV, C-II, D-I <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 103,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the following technologies (List I) with their propounder (List II):\nList I (Technology) List II (Propounder)\nA. Bar Code Technology I. Ray Theories Ray Tag\nB. RFID Technology II. Sir William Herschel\nC. Q.R. Code III. Normen Joseph, Woodland and Bernard Silver\nD. Biometric Technology IV. Denson Wave\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-III, C-I, D-II",
+        "A-IV, B-I, C-II, D-III <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 104,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the MARC format data (List I) with corresponding MARC TAG (List II):\nList I (Format Data) List II (MARC Tag)\nA. Physical Description Fixed Field I. 887\nB. Patent Control Information II. 013\nC. Creation/Reference Note III. 007\nD. Non- MARC Information Field IV. 510\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-III, B-I, C-II, D-IV",
+        "A-III, B-II, C-I, D-IV",
+        "A-III, B-II, C-IV, D-I",
+        "A-IV, B-II, C-III, D-I <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 105,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the description of research (List I) with its corresponding research methodology Term (List II):\nList I (Description) List II (Research Term)\nA. In-depth exploration of a specific case or phenomenon. I. Quantitative Research\nB. Systematic investigation to establish relationships between variables II. Survey Research\nC. Gathering information from a population through questionnaires or interviews. III. Qualitative Research\nD. Using numerical data and statistical analysis to draw conclusions IV. Case Study\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-IV, C-III, D-I",
+        "A-IV, B-II, C-I, D-III <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-281-90.html"
+    },
+    {
+      "q_number": 106,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "91.What primary characteristic differentiated early libraries in the presidency towns from modern public libraries?",
+      "options": [
+        "They were funded by private donations.",
+        "They were subscription based rather than free.",
+        "They exclusively served Europeans.",
+        "They were exclusively located in the hinterland. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 107,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u4",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "92. What factor significantly contributed to the spread of libraries in the last two decades of the 19th century?",
+      "options": [
+        "Increased government funding for literature.",
+        "Expansion beyond metropolitan areas.",
+        "Decrease in illiteracy rates",
+        "Direct imitation of western library models. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 108,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u5",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "93. How did the early libraries in the presidency towns primarily serve the population according to the passage?",
+      "options": [
+        "They were open to all socio-economic classes without charges.",
+        "They were accessible to a broad section of the society with subscription fee.",
+        "They primarily catered to a narrower upper layer of society.",
+        "They were managed by a local government and free of use. <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 109,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u5",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "94. According to the passage, what was a significant limitation faced by libraries in the provincial, suburban and 'mofussil' areas?",
+      "options": [
+        "They lacked government support.",
+        "They were unable to attract European patrons.",
+        "They mirrored the shortcomings of metropolitan libraries.",
+        "They had an overabundance of library materials. <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 110,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u4",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "95.Which of the following statement is implied but not directly stated in the passage regarding public libraries in the 19th century?",
+      "options": [
+        "They were initially designed to cater to all social classes equally.",
+        "The libraries in the Princely States were more advanced than those in metropolitan areas.",
+        "The early libraries often struggled due to the prevailing apathy and illiteracy among the populace.",
+        "Library usage increased significantly in the early years due to government intervention. <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 111,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "Integration of technology facilitates access to information and ideas by incorporating new digital technologies into the library environment. The public library today provides unprecedented community access to a wide variety of digital media, computer technology, and online services for reading, reference, research, entertainment, and communication.\nHistorically, the technological development of traditional print media to meet an ever increasing market demand correlated directly with the problem of growing library collections, and how best to house them. The evolution of reading materials from scroll to codex to book, papyrus to vellum to paper, and manuscript to print, gave rise to the parallel development of the library facility itself, from carrel to lectern to alcove to hall, and beyond. Quantitatively, increases in the capacity of libraries over time were dramatic, with volumes in large collections numbering in the hundreds in medieval times, the tens of thousands in the Renaissance era, and millions today. In the late twentieth century, the introduction of new digital media continued to expand this capacity, while offering the potential of reducing the physical size of collections and, subsequently, the library facility itself.\nToday, the public library provides access to a combination of traditional print and new digital media, which are complementary of one another, rather than mutually exclusive. In addition to books, magazines, and newspapers, the library offers a wide selection of digital media available on disk or for downloading, including e-books, books on tape, CDs, and DVDs. For Internet access, personal computers are available to the public at dedicated stations, which are centrally located in open, common areas of the library. Wi-Fi services for laptop computers and other portable electronic devices provide additional remote access to the Internet in other non-dedicated areas of the library.\n96. Which of the following best describes the correlation between the evolution of reading materials and library facilities?",
+      "options": [
+        "The transition from scroll to codex led to the development of digital libraries.",
+        "The shift from papyrus to vellum to paper influenced the design of carrels, lecterns, alcoves and halls.",
+        "The advancement of manuscript to print media necessitated smaller library space.",
+        "The increase in library volumes from hundreds to millions directly led to digital media usages. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 112,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "97. What inference can be made about the relationship between traditional print media and digital media in modern libraries?",
+      "options": [
+        "Digital media has completely replaced traditional print media.",
+        "Traditional media and digital media are considered complementary resources.",
+        "Libraries have phased out traditional print media in favor of digital media.",
+        "Digital media has reduced the importance of traditional print collection. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 113,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u5",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "98. Considering the historic context provided, why might libraries have developed from smaller to larger facilities over time?",
+      "options": [
+        "The technological advancement in print media required more space for storage.",
+        "The introduction of digital media led to the need for larger physical spaces.",
+        "The increase in market demand for books decreased the need for larger facilities.",
+        "The physical space required for scroll was significantly more than for books. <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 114,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "99.Why might the combination of WiFi services and dedicated computer stations be significant for modern library users?",
+      "options": [
+        "It ensures that only patrons with portable devices can access the internet.",
+        "It allows users to access the internet from various locations within the library.",
+        "It restricts internet access to specific area, ensuring quitter study zone.",
+        "It replaces the need for any physical media collection within the library. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    },
+    {
+      "q_number": 115,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Read the following passage and answer the question 91-95:\nThe first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the \"Funds for the Encouragement of Literature\". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their \"public libraries\", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast \"hinterland\" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.\nBy the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their \"public libraries\". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and \"mofussil\" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.",
+      "question_stem": "100. Based on passage, what might be a reason for the introduction of new digital media in libraries in the late twentieth century?",
+      "options": [
+        "To reduce the financial costs associated with maintaining large physical collections.",
+        "To decrease the physical size of collections while expanding library capacity.",
+        "To replace all traditional print media with digital alternatives.",
+        "To limit public access to reading and research materials. <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/07/ugc-net-june-2025-paper-2-91-100.html"
+    }
+  ]
+}

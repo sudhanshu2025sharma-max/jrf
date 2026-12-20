@@ -1,0 +1,10 @@
+{
+  "name": "NETForge 200+ — UGC NET Mock & PYQ Platform",
+  "short_name": "NETForge 200+",
+  "description": "Personalized UGC NET Paper 1 & Paper 2 (LIS) PYQ Mock Test Platform targeting 200+ marks",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#10b981",
+  "icons": []
+}

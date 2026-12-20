@@ -1,0 +1,16 @@
+node_modules
+dist
+.vercel
+.env
+.env.local
+.env.*.local
+raw_data
+raw_cache
+raw_samples
+UGC NET Answer Keys
+db/*.sql
+db/*.db-shm
+db/*.db-wal
+tsconfig.tsbuildinfo
+tes5t.txt
+*.log

@@ -1,0 +1,1705 @@
+{
+  "paper_id": "p2_volume_7_ugc_net_december_2025",
+  "title": "UGC NET December 2025",
+  "cycle": "UGC NET Official",
+  "exam_date": "2025-01-01",
+  "total_questions": 106,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "List-I (OSI Layer)\tList-II (Protocol / Technology)\nA. Physical Layer\tl. DNS (Domain Name System)\nB. Network Layer\t11. PPTP (Point-to-Point Tunneling Protocol)\nC. Session Layer\tIll. Fibre Optics\nD. Application Layer\tIV. ICMP (Internet Control Message Protocol)\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lll, c-l, D-lV",
+        "A-lil, B-lV, c-ll, D-l",
+        "A-IV, B-ll, c-lll, D-l",
+        "A-IV, B-lll, c-ll, D-l"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Which of the following are considered 'Soft' elements in the In McKinsey 7S model?\nA. Shared Values\nB. Skills\nC. Systems\nD. Staff\nE. Strategy\nOptions:",
+      "options": [
+        "C, D, E only",
+        "A, D, E only",
+        "B, C, D only",
+        "A, B, D Only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following statements correctly describe features of Geographical Indications (GIs)?\nA. GIs are owned by individual inventor\nB. GIs identify goods originating from a specific territory.\nC. GIs protect technological innovation and invention.\nD. GI are linked to qualities/characteristics due to geographical origin.\nE. GI can be renewed indefinitely after registration.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C, D only",
+        "B, C, E only",
+        "B, D, E only",
+        "C, D, E Only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following statements are true for Control Fields (OOX) in MARC?\nA. They are fixed-length fields.\nB. They use indicators to provide Field-specific Meaning.\nC. They contain coded data elements.\nD. They are always repeatable.\nE. They do not contain subfield codes.\nScanned with OKEN Scanner\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, E only",
+        "A, D, E only",
+        "B, C, D only",
+        "A, C, E Only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which section of the Information Technology Act provides conditional safe-harbour immunity to\nintermediaries?",
+      "options": [
+        "Section 43A",
+        "Section 66",
+        "Section 79",
+        "Section 85"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Select the correct combinations:\nA. Central tendency - Mean\nB. Regression curve - Hypothesis\nC. Refinement of judgement - Delphi method\nD. Absolute zero point - Likert Scale\nE. Descriptive statistics - Median\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, D only",
+        "D, E only",
+        "A, C only",
+        "A, B Only Options:"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Fac-Back-OPAC was developed by?",
+      "options": [
+        "Casey Durfee",
+        "Nagendra Aneja",
+        "Paul Andrew Roth",
+        "Edward Ross"
+      ],
+      "correct_option": 1,
+      "explanation": "It developed by Casey Durfee in February 2007.",
+      "source_url": null
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The Charter Act, which is considered as an important landmark in the context of academic\nlibraries was published in?",
+      "options": [
+        "1815",
+        "1813",
+        "1817",
+        "1838"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R\nAssertion A: During the network communication, when an attacker is eavesdropping, it is\nreferred to as sniffing, or spoofing. This kind of eavesdropping is the biggest security problem\nthat administrators face while managing the network.\nReason R: Eavesdropping can be avoided by using strong encryption services that are based on\ncryptography.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Web Technology (List-I) with its Purpose (List-11):\nList-I (Web Technology)\tList-Il (Purpose)\nA. RDF\tl. Ontology Definition Language\nB. RDFS\t11. Resource Description Framework\nC. OWL\tIll. Query Language for RDF\nD. SPARQL\tIV. Schema Definition for RDF\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lV, c-l, D-lll",
+        "A-I, B-ll, c-IV, D-lll",
+        "A-lil, B-l, c-ll, D-lV",
+        "A-IV, B-lll, c-ll, D-l"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 11,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Who among the following blamed Web 2.0 for creating digital forest of mediocrity, embarrassing\nmusic and unreadable poems, essays and novels?",
+      "options": [
+        "Andrew Keen",
+        "John Flintoff",
+        "Laura Turner",
+        "John Robb"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 12,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Poole's Index to Periodical Literature was brought out by:",
+      "options": [
+        "H.P. Luhn",
+        "F.W. Lancaster",
+        "C.J. van Rijsbergen",
+        "William Frederick"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 13,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The research approach of Max Weber, to understand how people create meanings in natural\nsettings, is identified as:",
+      "options": [
+        "Positive paradigm",
+        "Critical paradigm",
+        "Contextual paradigm",
+        "Interpretive paradigm"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 14,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "As per the Indian Computer Emergency Response Team (CERT-ln) guidelines on Information\nSecurity practices for government entities, within how many hours must a cybersecurity incident\nbe reported to CERT-ln?",
+      "options": [
+        "12 hours",
+        "6 hours",
+        "24 hours",
+        "48 hours"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 15,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Digital Library Projects (List-I) with their Initiators (List-11):\nList-I (Digital Library Project)\tList-II (Initiator)\nA. Citebase\tl. DARPA and NSF\nB. e-Scholarship Repository\t11. National Center for Biotechnology Information\nC. PubMed\tIll. California Digital Library\nD.\tNetworked\tComputer\tScience\tIV. University of Southampton\nTechnical Reference Library (NCSTRL)\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lll, c-l, D-lV",
+        "A-lil, B-l, c-IV, D-ll",
+        "A-IV, B-lll, c-ll, D-l",
+        "A-lil, B-lV, c-ll, D-l"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 16,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following is a disadvantage specific to Pre-Coordinate systems, compared to of Post-\ncoordinate systems?",
+      "options": [
+        "High cognitive load on the user during retrieval",
+        "Limited flexibility in combining new concepts",
+        "Lack of need for controlled vocabulary",
+        "Unsuitability for printed indexes"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 17,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other as Reason R.\nAssertion A: A cross-break is a numerical tabular presentation of data usually in frequency\nor percentage, in which variables are cross-partitioned to study relationships between\nthem.\nReason R: The Categories are set up according to the research hypothesis.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 18,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "AIFF (aif, aiff, aifc) file format is mainly used for",
+      "options": [
+        "Text, Audio and Video compressed format",
+        "Audio and Video files",
+        "Compressed Video files",
+        "Audio files"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 19,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the Sources/Databases (List-I) with their Publishers (List-11):\nList-I (Database)\tList-ll (Publisher)\nA. The Serials Directory\tl. EBSCO\nB. Ebrary\t11. Clarivate\nC. ScienceDirect\tIll. Elsevier\nD. Current Contents Connect\tIV. ProQuest\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-l, c-lll, D-lV",
+        "A-ill; B-lV, c-ll, D-l",
+        "A-I, B-lll, c-IV, D-ll",
+        "A¯l, B¯IV, c¯lll, D¯ll"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 20,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following is the time limit for providing information under the RTI Act 2005, when it\nconcerns the life or liberty of a person?",
+      "options": [
+        "24 hours",
+        "48 hours",
+        "15 days",
+        "30 days"
+      ],
+      "correct_option": 2,
+      "explanation": "If request for information is received throughfthe CAPIO, the information may be provided within 35 days of receipt of application by the CAPIO in normal course and 48 hours plus 5 days in case the information sought concerns the life or liberty of a person.",
+      "source_url": "https://mod.gov.in/dod/sites/defauIt/fiIes/Annexture 2 Pro Active Dis.pdf"
+    },
+    {
+      "q_number": 21,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The three components of Victor Vroom's Expectancy Theory of motivation are:",
+      "options": [
+        "Expectancy, Instrumentality, Valence",
+        "Effort, Satisfaction, Motivation",
+        "Needs, Drive, Reinforcement",
+        "Equity, Instrumentality, Efficiency"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 22,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Normal Probability Curve should be:",
+      "options": [
+        "Positively skewed",
+        "Negatively skewed",
+        "Leptokurtic skewed",
+        "Nutrality skewed"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 23,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Which part/section of Colon Classification, 6th Revised Edition, is enumerative?",
+      "options": [
+        "Annexure",
+        "Rules",
+        "Schedules of Classification",
+        "Schedules of Classics and Sacred Books"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 24,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A: Data must be authentic before it can be of any value in historical research, yet\nproof of authenticity does not establish its value; it must also be accurate.\nReason R: External criticism is, therefore, referred to as lower criticism of the data.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 25,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion\tA:\tAcademic\tSocial\tNetworking\t(ASN)\tsites\tare\tpromoting\tscholarly\ncommunication and its facilitate community to share, connect, and collaborate both\nnationally and globally.\nReason R: Unlike other social networking platforms, ASN sites are enhancing research\nfunding opportunities for researchers.\nScanned with OKEN Scanner\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "A is not correct but R is correct."
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 26,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Programming Languages in List-I with their Inventors in List-ll:\nList-I (Language)\tList-II (Inventor)\nA. Perl\tl. Dennis Ritchie\nB.C\t11. Bjarne Stroustrup\nC. Python\tIll. Larry Wall\nIV. Guido van Rossum\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lll, c-l, D-lV",
+        "A-ill, B-l, c-IV, D-ll",
+        "A-IV, B-ll, c-lll, D-l",
+        "A-lil, B-lV, c-ll, D-l"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 27,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The Quality Trilogy Process focussing on Planning, Control, and Improvement was given by?",
+      "options": [
+        "W. Edwards Deming",
+        "Philip Crosby",
+        "Joseph Juran",
+        "Kaoru Ishikawa"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 28,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the ISDN standards in List-I with the correct interface description in List-ll:\nList-I (Standard)\tList-II (Interface Description)\nA. Basic Rate Interface (BRI)\tl. They are not part of ISDN interfaces.\nB. Primary Rate Interface (PRI)\t11. An Extension of ISDN offering Asynchronous Transfer\nMode (ATM).\nC. B-lSDN\tIll. A High capacity ISDN interface providing 23 B channels\nplus one 64kbps D channel for a total 1536 kbps.\nD.\tSymmetric\tDSL\tInterface\tIV. A standard\tISDN\tinterface providing two 64 kbps\n(ADSL)\tand\tUltra-Advanced\tchannels for voices and data transmission\nRate Interface\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lll, c-l, D-lV",
+        "A-lil, B-l, c-IV, D-ll",
+        "A-IV, B-ll, c-lll, D-l",
+        "A-IV, B-lll, c-ll, D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 29,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Who is considered the first person to propose the idea of 'Canonicalization' in the context of\ndigital preservation?",
+      "options": [
+        "Clifford Lynch",
+        "Kirchhoff",
+        "Trusted Digital Repositories",
+        "Cornell University Library"
+      ],
+      "correct_option": 1,
+      "explanation": "Clifford Lynch (1999) is recognized as the first person to introduce the idea of canonicalization.",
+      "source_url": null
+    },
+    {
+      "q_number": 30,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the Research Methods in List-I with their descriptions in List-ll:\nList-I (Method)\tList-ll (Description)\nA. Experimental Method\tl. A Detailed description of the way people believe and act in a\nparticular society\nB. Ex Post Facto Method\t11. Studies designed to obtain\tinformation\tconcerning the\ncurrent status of phenomena\nC. Descriptive Survey Method\tIll. Studying the effect of manipulating independent variable on\ndependent variable under appropriate controlled imposed.\nD. Ethnography\tIV. Conducting a probe into casual factors on the basis of\nevidences manifested.\nl.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-l, c-lll, D-lV",
+        "A-ill, B-lV, c-ll, D-l",
+        "A-IV, B-ll, c-lll, D-l",
+        "A-I, B-ll, C-IV, D-lll"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 31,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "What is the primary objective of the Listing of Open Access Databases (LOADB)?\nA. To create a single portal of web-enabled, linked databases.\nB. To curate a collection of subscription-based database using A to Z list.\nC. To classify and categorize Open Access databases.\nD. To provide access customised Institutional Repository Database.\nE. To assess the use of Open Access Database.\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, E only",
+        "A, D only",
+        "A, c only",
+        "B, D Only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 32,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following best represents an ethical dilemma during the dissemination phase of the\ninformation life cycle?",
+      "options": [
+        "Deciding which controlled vocabulary to use during indexing.",
+        "Choosing long-term file formats for data curation.",
+        "Determining storage location based on cost constraints.",
+        "Balancing open access with users' sensitive data."
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 33,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the qualitative research terms in List-I with their descriptions in List-ll:\nList-I (Term)\tList-II (Description)\nA. Intersubjectivity\tl. This means occurring between or among two or more\nsubjects or conscious minds.\nB. Insider/Outsider Perspective\t11. The theory of how the inquiry should proceed.\nC. Participatory Action Research\tIll. Research that places a premium of the politics and power\nof knowledge production and uses\nD. Methodology\tIV.\tOne way of thinking\tabout the\tdifference\tin\tthe\nepistemologies of Hermeneutics and Naturalism.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lll, c-l, D-lV",
+        "A-ll, B-l, c-lll, D-lV",
+        "A-I, B-lV, c-lll, D-ll",
+        "A-IV, B-ll, C-l, D-lll"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 34,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which section of the Information Technology Act deals with 'Identity Theft'?",
+      "options": [
+        "Section 66C",
+        "Section 66D",
+        "Section 67",
+        "Section 69"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 35,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match the books in List-I with their authors in List-Il:\nList-I (Book)\tList-II (Author)\nA. The Changing Academic Library\tl. Jose-Marie Griffiths\nB. Planning Public Library Buildings\t11. Michael Budd\nc.\tIntroduction\tto\tPublic\tIll. Michael Levy\nLibrarianship\nD. Special Libraries\tIV. Kathleen de la Pefia McCook\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-lil, B-lV, c-l, D-ll",
+        "A-BJ, B-l, c-ll, D-lll",
+        "A-I, B-ll, c-lll, D-lV",
+        "A-ll, B-lll, c-IV, D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 36,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the major GNU/Linux Operating System distributions (List-I) with their Publication/Release\nyears (List-11):\nList-I (GNU/Linux based OS)\tList-II (Release Year)\nA. Debian\tl. 2000\nB. SUSE Linux Enterprise Server\t11. 1993\nC. Ubuntu\tIll. 2003\nD. Fedora\tIV. 2004\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-l, c-IV, D-lll",
+        "A-lil, B-l, c-IV, D-ll",
+        "A-IV, B-lll, c-ll, D-l",
+        "A-lil, B-lV, c-ll, D-l"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 37,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following are the features of the Qualitative Research paradigm?\nA. The\tresearch\tis concerned with\tunderstanding the social\tphenomena from the\nparticipant's perspective.\nB.\tIt seeks to establish relationships among variables and explains the causes of changes in\nmeasured social facts.\nC.\tIt is conducted in actual settings as the direct source of data and the researcher is the\nkey instrument.\nD.\tIt is concerned with the process rather than simply with outcomes or products.\nE.\tIt attempts to establish universal context-free generalizations.\nChoose the correct answer from the options given below:",
+      "options": [
+        "C, D, E only",
+        "A, C, D only",
+        "A, B, conly",
+        "B, C, D Only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 38,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "In digital libraries, which strategy most effectively addresses obsolescence risk during the storage\nphase of the information life cycle?",
+      "options": [
+        "Implementing strict copyright checks before ingest.",
+        "Using multiple redundant backup systems without format migration.",
+        "Applying periodic format migration and emulation approaches.",
+        "Restricting access to only the latest versions of digital content."
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 39,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "The acronym 'SLATES' used by Andrew McAfee to describe the features of Web 2.0 website is:",
+      "options": [
+        "Seamless, List, Augment, Tag, Effort, Syndication",
+        "Simple, Linking, Arbitrary, Test, Extension, Syndication",
+        "Search, Link, Authoring, Tags, Extension, Signal",
+        "Sequence, Linking, Ability, Testable, Effortless, Signal"
+      ],
+      "correct_option": 3,
+      "explanation": "Andrew McAfee used the acronym SLATES to refer to the following features and techniques of Web 2.0 websites: Search: Finding information through keyword search. Links: Connects information together into a \"meaningful information ecosystem\" using the model of the Web and Provides social tools which have less restrictions and more easy to use functionality. Authoring: The ability to create and even update content leads to the collaborative effort and work of many authors instead of a few. In the case of wikis, users have the facility of extending, undoing and redoing each other's work. Where blogs are concerned, posts and comments of individuals build up over time. Tags: Users classify content by using \"tags\", which are abbreviated and generally consisting of one-word descriptions. This is done to help in searching, without depending on pre-formed categories. When tags created by different users are collected within a single system, they are referred to as 'folksonomies' (that is, folk taxonomies). Extensions: This means the use of software that makes the Web an application platform as well as a document server. Some examples of this kind of software are Adobe Reader, Adobe Flash player, Microsoft Silverlight, Active X, Oracle Java, QuickTime, Windows Media, etc. Signals: When users have to be notified about changes in content, syndication technology such as RSS is used.",
+      "source_url": "https://www.egyankosh.ac.in/bitstream/123456789/74088/1/Unit-2.pdf"
+    },
+    {
+      "q_number": 40,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Jean Piaget gave a theory of Cognitive Development of Humans on the basis of his",
+      "options": [
+        "Fundamental Research",
+        "Applied Research",
+        "Evaluation Research",
+        "Action Research"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 41,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "The Multicultural Library Manifesto was primarily developed by:",
+      "options": [
+        "ALA",
+        "SLA",
+        "IFLA",
+        "UNESCO"
+      ],
+      "correct_option": 3,
+      "explanation": "The IFLA/UNESCO Multicultural Library Manifesto Toolkit was developed by IFLA Library Services to Multicultural Populations Section (MCULTP) for the purpose of giving practical approaches on how libraries can apply the concepts contained in the Manifesto. The original draft was created in 2012. In December 2018, we finished a major review of the original English draft and have published it on our website.",
+      "source_url": "https://www.ifla.org/news/ifla-unesco-multicultural-library-manifesto-toolkit-now-updated/"
+    },
+    {
+      "q_number": 42,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The PMB Integrated Library Management System (ILMS) was launched by?",
+      "options": [
+        "Christopher Nolan",
+        "Richard S. Marcus",
+        "Francois Lemarchand",
+        "Robert L. Kusik"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 43,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A: Web 2.0, known as the \"read-write\" web, introduced interactive, collaborative\nplatforms; its tools and techniques were selectively adopted by libraries, giving rise to the\nconcept of Library 2.0.\nReason R: Semantic Web is one of the important features of Web 2.0.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "A is not correct but R is correct."
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 44,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "When implementing RFID in libraries, which frequency band is most commonly used:",
+      "options": [
+        "10.56 MHz and UHF at 780-960 MHz",
+        "13.56 MHz and UHF at 860-960 MHz",
+        "16.56 MHz and UHF at 680-760 MHz",
+        "32.56 MHz and UHF at 960-1020 MHz"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 45,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "To test the null hypothesis, a researcher uses:",
+      "options": [
+        "Regression Analysis",
+        "X2 (Chi-square test)",
+        "ANOVA",
+        "Factorial Analysis"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 46,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "The ISO/IEC 27000 group of standards is primarily related to:",
+      "options": [
+        "Information search and retrieval standard to uphold the quality of content.",
+        "Information Security Management.",
+        "Environmental Management.",
+        "Green library building and space management."
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 47,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "'Edanz' service is associated with which publisher?",
+      "options": [
+        "Wiley",
+        "Elsevier",
+        "Springer",
+        "Sage"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 48,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "ISDN Basic Rate Interface (BRI) provides two 64 kbps B channels and one 16 kbps channel. The B\nchannels are used for?",
+      "options": [
+        "Signaling and control information",
+        "Error correction",
+        "Multiplexing",
+        "Voice and data traffic"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 49,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Match the authors in List-I with their related concepts/ideas in List-ll:\nList-I (Authors)\tList-Il (Concepts / Ideas)\nA. George Marcus\tl. Social Organism\nB. Clifford Geertz\t11. Ethnography as writing or thick description\nC. Bronislaw Malinowski\tIll. Classical ethnographic fieldwork associated with Functionalism\nD. Durkheim\tIV. Multi-sited Ethnography\nOptions:",
+      "options": [
+        "A-I, B-lV, c-ll, D-lll",
+        "A-IV, B-ll, c-lll, D-l",
+        "A-lil, B-l, c-IV, D-ll",
+        "A-ll, B-lll, c-l, D-lV"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 50,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other as Reason R.\nScanned with OKEN Scanner\nAssertion A: RSS (Really Simple Syndication) uses XML files that automatically update information\nfrom websites.\nReason R: An RSS feed reader fetches these XML files and converts them into an easy-to-read\nformat, showing headlines, summaries, and update notices with links back to the original articles.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "A is not correct but R is correct."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 51,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "The acronym MUSTIE, used in academic libraries for weeding, stands for:",
+      "options": [
+        "Misleading, Ugly, Superseded, Trivial, Irrelevant, Elsewhere",
+        "Musty, Useless, Smelly, Tom, Imperfect, Exhausted",
+        "Misleading, Useless, Suspended, Tedious, Intricate, Expanded",
+        "Misplaced, Unavailable, Short, Temporary, Incomplete, Expired"
+      ],
+      "correct_option": 1,
+      "explanation": "Academic library policies addressing collection maintenance and weeding can be quite lengthy and often describe a detailed set of criteria for each format and collection area. Academic Aibraries use circulation, publication, and subject-specific data to determine binding needs and weeding processes. Academic libraries usually engage in a multi-step approval process when items are being considered for weeding. Academic libraries frequently employ a methodology for weeding such as MUSTIE (misleading, ugly, superseded, trivial, irrelevant, or obtained elsewhere) or CREW (continuous review, evaluation, and weeding).",
+      "source_url": "https://www.ala.org/tools/challengesupport/selectionpolicytoolkit/weeding"
+    },
+    {
+      "q_number": 52,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other as Reason R:\nAssertion A: 'POPSI' depends on classification schedules to derive terms.\nReason R: Because it follows the same chain-building process as chain indexing.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 53,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Commercial Web Syndication can be categorized by:\nA. Mirror of the whole scientific content\nB. Business model\nC. Types of Content\nD. Purpose of content\nE. Methods for selecting distribution partners\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B, E only",
+        "B, C, E only",
+        "A, B, Conly",
+        "A, C, D only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 54,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "How many volumes did the ISt edition of the Imperial Gazetteer of India contain?",
+      "options": [
+        "5 volumes",
+        "7 volumes",
+        "9 volumes",
+        "12 volumes"
+      ],
+      "correct_option": 3,
+      "explanation": "The first edition of The Imperial Gazetteer of India was published in nine volumes in 1881.",
+      "source_url": null
+    },
+    {
+      "q_number": 55,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which compression protocol is considered a lossless method for bitonal images?",
+      "options": [
+        "LZW",
+        "GIF",
+        "TIFF-G4",
+        "JPEG"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 56,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nScanned with OKEN Scanner\nAssertion A: RDF and RDFS are essential tools for building ontologies in the Semantic Web.\nReason R: RDF provides a framework for describing resources, while RDFS extends RDF with\nvocabulary for defining classes and properties.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 57,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "WAI-ARIA, the accessible web content to people with disabilities, is approved by:",
+      "options": [
+        "World Health Organization (WHO)",
+        "W3C",
+        "United Nations Convention on the Rights of Persons with Disabilities (CRPD)",
+        "Dept. of Empowerment of Persons with Disabilities, Govt. of India"
+      ],
+      "correct_option": 2,
+      "explanation": "WAI-ARIA, the Accessible Rich Internet Applications Suite, defines a way to make web content and web applications more accessible to people with disabilities. It especially helps with dynamic content and advanced user interface controls developed with HTML, JavaScript, and related technologies.",
+      "source_url": "https://www.w3.org/WAI/standards-guideIines/aria/"
+    },
+    {
+      "q_number": 58,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "The CeClLL free software license agreement was initiated by?\nA. CEA (Atomic Energy Commission)\nB. CNRS (National Centre for Scientific Research)\nC. NIACL (National Institute of Advanced Computing and Logic)\nD. INRIA (National Institute for Research in Digital Science and Technology)\nE. RID (Research Institute for Development)\nOptions:",
+      "options": [
+        "Only A, C, D",
+        "Only A,",
+        "Only A, B, E",
+        "Only A,"
+      ],
+      "correct_option": 2,
+      "explanation": "The authors of the CeClLL-C1 license are: Commissariat å l'Energie Atomique - CEA, a public scientific, technical and industrial research establishment, having its principal place of business at 25 rue Leblanc, immeuble Le Ponant D, 75015 Paris, France. Centre National de la Recherche Scientifique - CNRS, a public scientific and technological establishment, having its principal place of business at 3 rue Michel-Ange, 75794 Paris cedex 16, France. Institut National de Recherche en Informatique et en Automatique - INRIA, a public scientific and technological establishment, having its principal place of business at Domaine de Voluceau, Rocquencourt, BP 105, 78153 Le Chesnay cedex, France.",
+      "source_url": "http://www.cecilI.info/Iicences/Licence CeCILL-C VI-en.html"
+    },
+    {
+      "q_number": 59,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Who were the founders of 'Frontiers'?",
+      "options": [
+        "Lawrence Lessig and Kamila Lessig",
+        "Henry Markram and Kamila Markram",
+        "Kamila Shamsie and Vint Cerf",
+        "Tim Berners-Lee and Robert Cailliau"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 60,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the terms in List-I (Scales of Measurement) with their descriptions in List-ll:\nList-I (Term)\tList-II (Description)\nA. Interval/Ratio\tl. Variables containing data that have only two categories.\nB. Ordinal\t11. Variables whose categories cannot be rank ordered\nC. Nominal\tIll. Variables where distances between categories are identical across the range.\nD. Dichotomous\tIV. Variables whose categories can be ranked, but the distances between categ\nare not equal across the range\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-ll, c-l, D-lll",
+        "A-I, B-lll, c-ll, D-lV",
+        "A-ill, B-lV, c-ll, D-l",
+        "A¯IV, B¯ll, c¯lll,"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 61,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "In which of the following methods of research, the independent variable has to be selected rather\nthan manipulated?",
+      "options": [
+        "Descriptive Survey Method",
+        "Ex Post Facto Method",
+        "Experimental Method",
+        "Exegetic Method"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 62,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which association is responsible for publishing the Library Bill of Rights?",
+      "options": [
+        "IFLA",
+        "ASLIB",
+        "CILIP",
+        "ALA"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 63,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A: Performance measurement in libraries is limited to cost accounting and does not\nassess progress towards goals or user impact.\nReason R: Evaluation in libraries judges the worth/utility of services for target users and helps\nimprove efficiency, quality, timeliness, and productivity relative to costs.\nChoose the correct answer from the options given below:",
+      "options": [
+        "Both A and R are correct, and R is the correct explanation of A.",
+        "Both A and R are correct, but R is NOT the correct explanation of A.",
+        "Ais correct but R is not correct.",
+        "Ais not correct but R is correct."
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 64,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "e-Granthalaya 4.0 was developed using an ASP.NET 4.0 front-end with AJAX, JQUERY , and JSON and at back-end.",
+      "options": [
+        "MySQL",
+        "PostgreSQL",
+        "MS-SQL",
+        "SQLite"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: PostgreSQL\ne-Granthalaya 4.0, developed by the National Informatics Centre (NIC), uses an ASP.NET 4.0 front-end with AJAX, jQuery, and JSON, paired with PostgreSQL as its back-end relational database.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-51-60_9.html"
+    },
+    {
+      "q_number": 65,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following key Citation Indexes of Web of Science in their chronological order of introduction:\nA. Science Citation Index (SCI)\nB. Science Citation Index Expanded (SCIE)\nC. Arts & Humanities Citation Index (AHCI)\nD. Social Sciences Citation Index (SSCI)\nE. Emerging Sources Citation Index (ESCI)\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C, B, E, D",
+        "B, E, D, A, C",
+        "D, C, B, A, E",
+        "A, D, C, B, E"
+      ],
+      "correct_option": 4,
+      "explanation": "Correct sequence: A → D → C → B → E\nWeb of Science citation indexes were introduced in this chronological order: Science Citation Index (SCI, 1964) → Social Sciences Citation Index (SSCI, 1973) → Arts & Humanities Citation Index (AHCI, 1975) → Science Citation Index Expanded (SCIE) → Emerging Sources Citation Index (ESCI, 2015).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-51-60_9.html"
+    },
+    {
+      "q_number": 66,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match Discipline (List I) with their contribution (List II) to Information Science\nList I (Discipline) List II (Explanation)\nA. Cognitive Psychology I. Information theory and transmission mod-\nels\nB. Communication Engineering II. User-centred design and usability\nC. Linguistics III. Information-seeking behaviour models\nD. Human-Computer Interaction IV . Natural language processing and indexing\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-III, C-II, D-IV",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-I, C-IV , D-II",
+        "A-II, B-IV , C-I, D-III"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct match: A-III, B-I, C-IV, D-II\n•\nCognitive Psychology (III):\nInformation-seeking behaviour models.\n•\nCommunication Engineering (I):\nInformation theory and transmission models.\n•\nLinguistics (IV):\nNatural language processing and indexing.\n•\nHuman-Computer Interaction (II):\nUser-centred design and usability.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-51-60_9.html"
+    },
+    {
+      "q_number": 67,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the following digital repositories in order of their establishment:\nA. Science Open\nB. NDLTD (Networked Digital Library of Theses and Dissertations)\nC. SSRN (Social Science Research Network)\nD. HathiTrust Digital Library\nE. DOAJ (Directory of Open Access Journals)\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, A, E, C, D",
+        "C, B, E, D, A",
+        "C, E, B, A, D",
+        "E, C, D, A, B"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct sequence: C → B → E → D → A\n1. SSRN (C) – 1994\n2. NDLTD (B) – 1996\n3. DOAJ (E) – 2003\n4. HathiTrust Digital Library (D) – 2008\n5. ScienceOpen (A) – 2013",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-51-60_9.html"
+    },
+    {
+      "q_number": 68,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Digital Library Projects in List-I with their Initiators in List-II.\nA Citebase I DARPA and NSF\nB eScholarship Repository II NCBI\nC PubMed III California Digital Library\nD NCSTRL IV Southampton University",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-I, C-IV, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct match: A-IV, B-III, C-II, D-I\n•\nCitebase (IV):\nSouthampton University\n•\neScholarship Repository (III):\nCalifornia Digital Library\n•\nPubMed (II):\nNCBI\n•\nNCSTRL (I):\nDARPA and NSF",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-51-60_9.html"
+    },
+    {
+      "q_number": 69,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Arrange the following stages of the reference interview in the correct sequence.\nA. Discussing and Clarifying the Question\nB. Establishing Rapport with the User\nC. Developing Strategy for Successful Search\nD. Finding the Information and Evaluating it\nE. Follow up\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B, C, D, E",
+        "B, A, D, C, E",
+        "B, A, C, D, E",
+        "B, C, A, D, E"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct sequence: B → A → C → D → E\nA reference interview progresses from establishing rapport with the user (B) → discussing and clarifying the question (A) → developing a search strategy (C) → finding and evaluating information (D) → following up to confirm satisfaction (E).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-61-70_5.html"
+    },
+    {
+      "q_number": 70,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the Semantic Web Technologies in List-I with their respective purpose in List-II.\nA RDF I Ontology Definition Language\nB RDFS II Resource Description Framework\nC OWL III Query Language for RDF\nD SPARQL IV Schema Definition for RDF",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-II, C-III, D-I",
+        "A-II, B-I, C-IV, D-III",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct match: A-II, B-IV, C-I, D-III\n•\nRDF (II):\nResource Description Framework\n•\nRDFS (IV):\nSchema Definition for RDF\n•\nOWL (I):\nOntology Definition Language\n•\nSPARQL (III):\nQuery Language for RDF",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-61-70_5.html"
+    },
+    {
+      "q_number": 71,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Within the context of HTTP, which statement most accurately reflects the analytical distinction between cookies and cache?",
+      "options": [
+        "Cookies primarily enhance network performance, whereas cache is responsible for enforcing authentication.",
+        "Cookies are designed to store client-specific information, whereas cache retains reusable server responses.",
+        "Both cookies and cache serve the primary function of ensuring data confidentiality during transmission.",
+        "Cache is exclusively generated by the user, whereas cookies are exclusively generated by the server."
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: Cookies are designed to store client-specific information, whereas cache retains reusable server responses.\nIn HTTP, cookies store client-specific state (such as session IDs and user preferences), whereas web caches store reusable copies of server responses (pages, images, scripts) to reduce latency and server load.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-61-70_5.html"
+    },
+    {
+      "q_number": 72,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "How many V olumes did the 1st edition of the Imperial Gazetteer of India contain?",
+      "options": [
+        "5 volumes",
+        "7 volumes",
+        "9 volumes",
+        "12 volumes"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct answer: 9 volumes\nThe first edition of\nThe Imperial Gazetteer of India\n, compiled by Sir William Wilson Hunter and published in 1881, comprised 9 volumes.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-61-70_5.html"
+    },
+    {
+      "q_number": 73,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange the following steps of Chain Indexing in their correct sequence:\nA. Select links and isolates from the chain\nB. Derive the chain of terms from the class number\nC. Identify the class number of the document\nD. Arrange the headings in alphabetical order for the index\nE. Prepare subject heading entries (Main, Subordinate, Coordinate)\nChoose the correct answer from the options given below:",
+      "options": [
+        "D, A, E, C, B",
+        "C, A, B, D, E",
+        "C, B, A, E, D",
+        "B, C, A, D, E"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct sequence: C → B → A → E → D\nIn Ranganathan's Chain Indexing procedure: identify the class number (C) → derive the chain of terms (B) → select sought/unsought links and isolates (A) → prepare subject heading entries (E) → arrange the headings alphabetically (D).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-71-80_6.html"
+    },
+    {
+      "q_number": 74,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange Ranganathan’s five fundamental canons of classification in logical sequence of application:\nA. Canon of Differentiation\nB. Canon of Ascertainability\nC. Canon of Consistency\nD. Canon of Relevance\nE. Canon of Permanence",
+      "options": [
+        "A, D, B, E, C",
+        "B, D, A, C, E",
+        "A, B, D, E, C",
+        "D, A, B, C, E"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct sequence: A → D → B → E → C\nFollowing S.R. Ranganathan's\nProlegomena to Library Classification\n(3rd ed., Sections 131–137): Canon of Differentiation (A) → Canon of Relevance (D) → Canon of Ascertainability (B) → Canon of Permanence (E) → Canon of Consistency (C).\nNote: This question was originally dropped by NTA; options and the Prolegomena sequence have been added here.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-71-80_6.html"
+    },
+    {
+      "q_number": 75,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following character representation standards in chronological order:\nA. Unicode\nB. ASCII\nC. ISCII\nD. EBCDIC\nE. Extended ASCII\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, D, E, C, A",
+        "B, C, D, A, E",
+        "A, D, C, E, B",
+        "C, B, D, E, A"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct sequence: B → D → E → C → A\n1. ASCII – 1963 (initial standard)\n2. EBCDIC – 1964\n3. Extended ASCII – 1981\n4. ISCII – 1988\n5. Unicode – 1991\nNote: This question was originally dropped by NTA due to overlapping development years for ASCII (1963–1967) and EBCDIC (1964).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-71-80_6.html"
+    },
+    {
+      "q_number": 76,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "is recognized as the first person to introduce the idea of canonicalization.",
+      "options": [
+        "Clifford Lynch",
+        "Kirchhoff",
+        "Trusted Digital Repositories (TDR)",
+        "Cornell University Library"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: Clifford Lynch\nClifford Lynch introduced the concept of canonicalization in digital libraries and information retrieval, referring to converting data into a standard canonical form to ensure consistency and verification.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-71-80_6.html"
+    },
+    {
+      "q_number": 77,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Arrange the steps of the scientific research process in their most logical and systematic order:\nA. Formulation of testable hypotheses based on research gaps\nB. Conducting a comprehensive literature review to understand the back-\nground\nC. Preparing and presenting the research report with findings and recom-\nmendations\nD. Defining the research problem clearly and precisely\nE. Collecting high-quality data according to the research design\nChoose the correct answer from the options given below:",
+      "options": [
+        "D, B, A, E, C",
+        "B, C, D, E, A",
+        "D, C, B, A, E",
+        "A, D, E, C, B"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct sequence: D → B → A → E → C\n1. Define the research problem clearly (D)\n2. Conduct a comprehensive literature review (B)\n3. Formulate testable hypotheses (A)\n4. Collect high-quality data (E)\n5. Prepare and present the research report (C)",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-71-80_6.html"
+    },
+    {
+      "q_number": 78,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Arrange the following ISBN elements in their correct sequence:\nA. Registrant element\nB. Prefix element\nC. Check digit\nD. Publication element\nE. Registration group element\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, E, D, A, C",
+        "B, A, E, D, C",
+        "E, B, A, D, C",
+        "B, E, A, D, C"
+      ],
+      "correct_option": 4,
+      "explanation": "Correct sequence: B → E → A → D → C\nA 13-digit ISBN consists of five elements in order: Prefix element (978 or 979) (B) → Registration group element (E) → Registrant element (A) → Publication element (D) → Check digit (C).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-81-90_6.html"
+    },
+    {
+      "q_number": 79,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "DRIDE (Digital Repository of Information and Data for Evolution) advocates for community-adopted standards for metadata\nand persistent identifiers in concert with:\nA. DataCite\nB. ORCID\nC. ROR\nD. arXiv\nE. Funder Registry",
+      "options": [
+        "A, C, E only",
+        "A, B, D only",
+        "B, C, E only",
+        "A, D, E only"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: A, C, E only\nDRIDE advocates community-adopted metadata and persistent identifier standards alongside DataCite (A), ROR (Research Organization Registry) (C), and Funder Registry (E).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-81-90_6.html"
+    },
+    {
+      "q_number": 80,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "In the context of Change Management, arrange the 5 Stages of Grief introduced by Dr. Elisabeth Kübler-Ross in 1969 in\ncorrect order:\nA. Depression\nB. Denial\nC. Acceptance\nD. Anger\nE. Bargaining\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, D, E, A, C",
+        "B, E, D, C, A",
+        "A, B, C, D, E",
+        "B, D, A, E, C"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct sequence: B → D → E → A → C\nDr. Elisabeth Kübler-Ross's five stages of grief (1969), widely adapted in change management, proceed in the order: Denial (B) → Anger (D) → Bargaining (E) → Depression (A) → Acceptance (C).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-81-90_6.html"
+    },
+    {
+      "q_number": 81,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the terms in List I with descriptions in List II\nLIST-I (Terms) LIST-II (Descriptions)\nA. Experimental method I. A detailed description of the way people\nbelieve and act in a particular society\nB. Ex-post facto method II. Studies designed to obtain information con-\ncerning the current status of phenomena\nC. Descriptive survey method III. Studying the effect of manipulating inde-\npendent variable on dependent variable un-\nder appropriate control\nD. Ethnographic method IV . Conducting a probe into causal factors on\nthe basis of evidences manifested\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-IV , C-I, D-II",
+        "A-IV , B-II, C-III, D-I",
+        "A-I, B-II, C-IV , D-III"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct match: A-III, B-IV, C-II, D-I\n•\nExperimental method (III):\nManipulating an independent variable to observe its effect on a dependent variable under controlled conditions.\n•\nEx-post facto method (IV):\nProbing causal factors based on evidence after events have occurred.\n•\nDescriptive survey method (II):\nObtaining information on the current status of phenomena.\n•\nEthnographic method (I):\nDescribing how people believe and act in a particular society.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-81-90_6.html"
+    },
+    {
+      "q_number": 82,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the Databases (List I) with their Year of establishment (List II)\nLIST-I (Items)\n: A. JSTOR (Launch), B. JISC, C. ORBICOM, D. ERIC\nLIST-II (Year)\n: I. 1992, II. 1995, III. 1993, IV. 1966\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-II, B-III, C-I, D-IV",
+        "A-II, B-IV, C-I, D-III",
+        "A-I, B-II, C-IV, D-III"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct match: A-II, B-III, C-I, D-IV\nJSTOR was launched in 1995 (A-II), JISC was established in 1993 (B-III), ORBICOM in 1992 (C-I), and ERIC in 1966 (D-IV).\nNote: This question was originally dropped by NTA due to mismatched years (1950 and 1996) and a duplicate option; the List II years and Option 2 have been corrected here.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-81-90_6.html"
+    },
+    {
+      "q_number": 83,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Arrange the following major committees/commissions according to their chronological order of establishment:\nA. Sankaran Committee on Health Science Libraries\nB. UGC Library Committee (Ranganathan)\nC. Advisory Committee for Libraries (Sinha Committee)\nD. D.P. Chattopadhyaya Committee on NAPLIS\nE. Bhore Committee on Medical Libraries\nChoose the correct answer from the options given below:",
+      "options": [
+        "C, E, B, F, D",
+        "D, A, C, E, B",
+        "E, B, C, A, D",
+        "C, A, B, E, D"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct sequence: E → B → C → A → D\n1. Bhore Committee on Medical Libraries (E) – 1946\n2. UGC Library Committee, Ranganathan (B) – 1957\n3. Advisory Committee for Libraries, Sinha Committee (C) – 1958\n4. Sankaran Committee on Health Science Libraries (A) – 1975\n5. D.P. Chattopadhyaya Committee on NAPLIS (D) – 1985",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-91-100_0.html"
+    },
+    {
+      "q_number": 84,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "What encoding schemes does Unicode use to represent characters?\nA. UTF-8\nB. UTF-16\nC. UTF-32\nD. UTF-64\nE. UTF-128\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B only",
+        "A, B, C only",
+        "A, B, D, E only",
+        "B, C, D, E only"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: A, B, C only\nThe Unicode Standard defines three official UTF encoding schemes: UTF-8 (variable-length, 1–4 bytes), UTF-16 (2 or 4 bytes), and UTF-32 (fixed 4 bytes). UTF-64 and UTF-128 do not exist.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-91-100_0.html"
+    },
+    {
+      "q_number": 85,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the Source List-I (Databases) with Publisher in List-II.\nA The Serials Directory I EBSCO\nB Ebrary II Clarivate\nC ScienceDirect III Elsevier\nD Current Contents Connect IV ProQuest",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-IV, B-I, C-III, D-II",
+        "A-I, B-IV, C-III, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": "Correct match: A-I, B-IV, C-III, D-II\n•\nThe Serials Directory (I):\nEBSCO\n•\nEbrary (IV):\nProQuest\n•\nScienceDirect (III):\nElsevier\n•\nCurrent Contents Connect (II):\nClarivate",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-91-100_0.html"
+    },
+    {
+      "q_number": 86,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "In a client-server digital library architecture, what is a key function of the server?",
+      "options": [
+        "Controlling access to information, retrieving it, and sending it to the client.",
+        "Analyse and display the information retrieved from the client.",
+        "Requesting and receiving information from the client.",
+        "All data processing on the client’s local machine."
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: Controlling access to information, retrieving it, and sending it to the client.\nIn a client-server digital library architecture, the server manages databases, enforces access control, processes queries, and delivers retrieved resources to the client.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-101_0.html"
+    },
+    {
+      "q_number": 87,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "As per Colon Classification, which of the following Main Classes have only Levels and No Rounds?",
+      "options": [
+        "B – Mathematics, P – Linguistics, Z – Law",
+        "C – Physics, J – Agriculture, X – Economics",
+        "z – Generalia, O – Literature, Z – Law",
+        "z – Library Science, E – Engineering, I – Botany"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct answer: z – Generalia, O – Literature, Z – Law\nIn Colon Classification, the main classes z (Generalia), O (Literature), and Z (Law) exhibit Levels of Personality facets without Rounds.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-101_0.html"
+    },
+    {
+      "q_number": 88,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange these technologies by their reading range capability (shortest to longest):\nA. Barcode\nB. QR Code\nC. NFC\nD. RFID\nE. Biometric Scanner\nChoose the correct answer from the options given below:",
+      "options": [
+        "E, A, B, C, D",
+        "C, A, E, D, B",
+        "E, B, A, D, C",
+        "A, E, C, D, B"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct sequence: E → A → B → C → D\nArranged from shortest to longest reading range: Biometric Scanner (direct contact/immediate proximity) → Barcode (short optical scan) → QR Code (slightly longer optical scan) → NFC (a few centimetres) → RFID (several centimetres up to many metres).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-101_0.html"
+    },
+    {
+      "q_number": 89,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following Open Access Initiatives/Policy Statements according to the year of their adoption/declaration at\ninternational level:\nA. The Coalition of Open Access Policy Institutions\nB. The Berlin Declaration on Open Access to Knowledge in the Sciences\nand Humanities\nC. The Budapest Open Access Initiative\nD. Scholarly Publishing and Academic Resources Coalition (SPARC)\nE. Scottish Open Education Declaration\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, D, C, E, B",
+        "D, C, B, A, E",
+        "C, A, D, E, B",
+        "C, D, E, B, A"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct sequence: D → C → B → A → E\n1. SPARC (D) – 1998\n2. Budapest Open Access Initiative (C) – 2002\n3. Berlin Declaration (B) – 2003\n4. Coalition of Open Access Policy Institutions (A) – 2006\n5. Scottish Open Education Declaration (E) – 2016",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-111_9.html"
+    },
+    {
+      "q_number": 90,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Arrange the following Six Sigma stages in the correct sequence:\nA. Control\nB. Measure\nC. Define\nD. Improve\nE. Analyse\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, A, E, D",
+        "A, E, B, D, C",
+        "C, B, E, D, A",
+        "C, D, B, A, E"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct sequence: C → B → E → D → A\nSix Sigma's DMAIC framework follows five sequential phases: Define (C) → Measure (B) → Analyse (E) → Improve (D) → Control (A).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-111_9.html"
+    },
+    {
+      "q_number": 91,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List I (Health Information Products, Standards and Services) offered by the National Library of Medicine, USA\nwith List II (Description)\nLIST-I LIST-II (Description)\nA. UMLS I. Provides normalised names for clinical\ndrugs\nB. VSAC II. A set of files and software that brings to-\ngether many health and biomedical stan-\ndards\nC. RxNorm III. One of a suite of designated standards for\nthe electronic exchange of clinical health\ninformation\nD. SNOMED CT IV . A repository and authoring tool for standard\nlists of codes and terms from biomedical\nvocabularies\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-IV , B-III, C-II, D-I",
+        "A-II, B-IV , C-I, D-III",
+        "A-III, B-IV , C-II, D-I"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct match: A-II, B-IV, C-I, D-III\n•\nUMLS (II):\nFiles and software bringing together health and biomedical standards.\n•\nVSAC (IV):\nValue Set Authority Center—repository and authoring tool for standard clinical code lists.\n•\nRxNorm (I):\nNormalized names for clinical drugs.\n•\nSNOMED CT (III):\nDesignated standard for electronic exchange of clinical health information.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-111_9.html"
+    },
+    {
+      "q_number": 92,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the following steps of the software development lifecycle in logical sequence:\nA. Testing and debugging\nB. System Design\nC. Requirements Analysis\nD. Implementation/Coding\nE. Maintenance\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, A, D, E",
+        "C, A, B, D, E",
+        "A, E, C, D, B",
+        "C, B, D, A, E"
+      ],
+      "correct_option": 4,
+      "explanation": "Correct sequence: C → B → D → A → E\nIn the standard Software Development Lifecycle (SDLC): Requirements Analysis (C) → System Design (B) → Implementation/Coding (D) → Testing and Debugging (A) → Maintenance (E).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-121_8.html"
+    },
+    {
+      "q_number": 93,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Arrange the steps in producing rotated entries in PRECIS correctly:\nA. Generate secondary entries by rotating the lead term\nB. Maintain original word order in all entries\nC. Display entries in alphabetical order\nD. Choose main entry based on role indicator\nE. Link rotated entries back to the main entry\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, A, C, E, D",
+        "C, D, A, B, E",
+        "D, E, B, A, C",
+        "D, B, A, E, C"
+      ],
+      "correct_option": 4,
+      "explanation": "Correct sequence: D → B → A → E → C\nIn PRECIS indexing: choose the main entry based on role indicators (D) → maintain original word order (B) → generate secondary entries by rotating the lead term (A) → link rotated entries back to the main entry (E) → display entries alphabetically (C).",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-121_8.html"
+    },
+    {
+      "q_number": 94,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the Authors (List I) with the Concepts/Ideas associated (List II)\nLIST-I (Authors) LIST-II (Concepts/Ideas)\nA. George Marcus I. Social organism\nB. Clifford Geertz II. Ethnography as writing or thick description\nC. Bronislaw Malinowski III. Ethnographic fieldwork associated with par-\nticipant observation\nD. Durkheim IV . Multi-sited ethnography\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-IV , C-II, D-III",
+        "A-IV , B-II, C-III, D-I",
+        "A-III, B-I, C-IV , D-II",
+        "A-II, B-III, C-I, D-IV"
+      ],
+      "correct_option": 2,
+      "explanation": "Correct match: A-IV, B-II, C-III, D-I\n•\nGeorge Marcus (IV):\nMulti-sited ethnography.\n•\nClifford Geertz (II):\nEthnography as writing or 'thick description.'\n•\nBronislaw Malinowski (III):\nEthnographic fieldwork with participant observation.\n•\nÉmile Durkheim (I):\nSociety conceptualized as a social organism.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-121_8.html"
+    },
+    {
+      "q_number": 95,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The United Nations Convention on the Rights of People with Disabilities (CRPD) came into force in",
+      "options": [
+        "May 2006",
+        "December 2007",
+        "May 2008",
+        "December 2008"
+      ],
+      "correct_option": 3,
+      "explanation": "Correct answer: May 2008\nThe United Nations Convention on the Rights of Persons with Disabilities (CRPD) was adopted in December 2006, opened for signature in March 2007, and entered into force on May 3, 2008.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-131_3.html"
+    },
+    {
+      "q_number": 96,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Using an appropriate Parametric Test in a research project, the researcher finds evidence to reject the Null Hypothesis. In\ndoing so, is likely to happen.",
+      "options": [
+        "Alpha Error",
+        "Beta Error",
+        "Sampling error",
+        "Non-responsive error"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: Alpha Error\nRejecting the Null Hypothesis when it is actually true is a Type I (Alpha) Error. Failing to reject a false Null Hypothesis is a Type II (Beta) Error.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-131_3.html"
+    },
+    {
+      "q_number": 97,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u4",
+      "passage_text": "Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.\nChatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.\nHowever, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.\nFor LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.",
+      "question_stem": "According to the passage, Chatbots cannot replicate which essential human quality?",
+      "options": [
+        "Empathy and contextual judgement",
+        "Speed in answering questions",
+        "Skill in citation formatting",
+        "Ability to cross-search databases"
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: Empathy and contextual judgement\nThe passage notes that although AI chatbots offer 24/7 efficiency, they cannot replicate human empathy, judgement, or critical thinking.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 98,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u6",
+      "passage_text": "Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.\nChatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.\nHowever, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.\nFor LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.",
+      "question_stem": "Which scenario illustrates a potential ethical risk of AI-driven retrieval in libraries?",
+      "options": [
+        "Increase in subscription cost.",
+        "Algorithm bias suppressing unconventional research.",
+        "A user choosing between ILMS and Web Content.",
+        "Difficulty in cataloging AI tools."
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: Algorithm bias suppressing unconventional research.\nThe passage explicitly warns that AI tools trained predominantly on mainstream datasets can exhibit algorithmic bias, unintentionally suppressing unconventional or minority research areas.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 99,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u6",
+      "passage_text": "Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.\nChatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.\nHowever, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.\nFor LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.",
+      "question_stem": "According to the passage, what is the primary advantage of Chatbots in library services?",
+      "options": [
+        "They provide empathetic human-like interaction.",
+        "Ability to create new digital resources.",
+        "They offer 24/7 support and scalable access.",
+        "Automatic correction of cataloging errors."
+      ],
+      "correct_option": 3,
+      "explanation": "Correct answer: They offer 24/7 support and scalable access.\nAccording to the passage, AI-enabled chatbots overcome earlier staff-availability and response-time limits by providing round-the-clock (24/7), scalable reference support.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 100,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.\nChatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.\nHowever, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.\nFor LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.",
+      "question_stem": "What key responsibility of librarians is emphasized in relation to AI tools?",
+      "options": [
+        "Designing all AI algorithms personally.",
+        "Reducing collections to fit digital needs.",
+        "Evaluating AI tools for educational alignment.",
+        "Ensuring vendors follow commercial interests."
+      ],
+      "correct_option": 3,
+      "explanation": "Correct answer: Evaluating AI tools for educational alignment.\nThe passage emphasizes that librarians must critically evaluate AI systems to ensure they align with educational goals rather than purely commercial interests.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 101,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.\nChatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.\nHowever, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.\nFor LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.",
+      "question_stem": "What approach does the passage consider most sustainable for library services?",
+      "options": [
+        "Full automation replacing staff.",
+        "Outsourcing all technical operations.",
+        "Maintaining only human reference desk.",
+        "Blending AI tools with human expertise."
+      ],
+      "correct_option": 4,
+      "explanation": "Correct answer: Blending AI tools with human expertise.\nThe passage concludes that a hybrid model combining AI efficiency and scalability with human empathy, judgement, and critical thinking is the most sustainable approach.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 102,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u3",
+      "passage_text": "In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.\nThe Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.\nIL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.\nIL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.",
+      "question_stem": "Why does the integration of AI tools like ChatGPT into Information Literacy (IL) education require a shift in librarians’ roles?",
+      "options": [
+        "Because librarians must teach students to critically assess AI outputs rather than accept them at face value.",
+        "Because AI tools fully replace traditional reference services.",
+        "Because AI tools guarantee accuracy and remove the need for source verification.",
+        "Because students can now rely exclusively on machine-generated summaries."
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: Because librarians must teach students to critically assess AI outputs rather than accept them at face value.\nSince AI tools raise concerns about accuracy and transparency, librarians must guide learners to verify AI outputs and distinguish authoritative sources from machine-generated content.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 103,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u6",
+      "passage_text": "In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.\nThe Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.\nIL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.\nIL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.",
+      "question_stem": "Why is UNESCO’s definition of Information Literacy (IL) still relevant despite the rise of media and data literacies?",
+      "options": [
+        "It prioritises cataloguing over critical thinking skills.",
+        "It provides a universal cycle of recognizing, locating, evaluating, and using information.",
+        "It restricts IL to physical library contexts only.",
+        "It discourages integration with other forms of literacy."
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: It provides a universal cycle of recognizing, locating, evaluating, and using information.\nUNESCO's foundational cycle—recognizing information needs and locating, evaluating, and using information effectively—remains relevant even as Information Literacy expands to include media, digital, and data literacies.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 104,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u6",
+      "passage_text": "In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.\nThe Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.\nIL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.\nIL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.",
+      "question_stem": "According to the passage, how has the scope of Information Literacy evolved in the digital age?",
+      "options": [
+        "It now integrates media, digital, and data literacies.",
+        "It remains limited to library catalogue search skills.",
+        "It only concerns citation management.",
+        "It is replaced entirely by AI literacy."
+      ],
+      "correct_option": 1,
+      "explanation": "Correct answer: It now integrates media, digital, and data literacies.\nThe passage explains that Information Literacy has evolved beyond basic library search skills to incorporate media literacy, digital literacy, and data literacy.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 105,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u6",
+      "passage_text": "In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.\nThe Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.\nIL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.\nIL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.",
+      "question_stem": "What major shift did the ACRL Framework introduce?",
+      "options": [
+        "Prescribed rules for using catalogues.",
+        "A checklist for skill acquisition.",
+        "More focus on hardware tools in libraries.",
+        "Conceptual framework replacing rigid standards."
+      ],
+      "correct_option": 4,
+      "explanation": "Correct answer: Conceptual framework replacing rigid standards.\nIn 2015, ACRL shifted from rigid competency standards to a flexible conceptual framework built around six frames, encouraging deeper critical engagement.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    },
+    {
+      "q_number": 106,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u4",
+      "passage_text": "In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.\nThe Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.\nIL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.\nIL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.",
+      "question_stem": "Why is Data Literacy (DL) considered a crucial complement to Information Literacy (IL) today?",
+      "options": [
+        "DL ensures exclusive use of quantitative data in decision-making.",
+        "DL trains users to ethically interpret and analyse data for credibility and bias.",
+        "DL eliminates the need for evaluating sources of information.",
+        "DL focuses only on automating data collection processes."
+      ],
+      "correct_option": 2,
+      "explanation": "Correct answer: DL trains users to ethically interpret and analyse data for credibility and bias.\nData Literacy complements Information Literacy by equipping learners to interpret, analyse, and ethically use data while questioning credibility and potential manipulation.",
+      "source_url": "https://www.lisquiz.com/2026/11/ugc-net-december-2025-paper-2-lis-141_8.html"
+    }
+  ]
+}

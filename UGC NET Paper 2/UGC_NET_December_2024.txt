@@ -1,0 +1,922 @@
+UGC NET December 2024 — Complete Combined Question Paper (99 Questions)
+========================================================================
+
+Q.1 Arrange the following stages of planning for retrospective conversion process.
+A. Carefully draw documents procedures for efficient workflow.
+B. Identify the necessary training for the staff.
+C. Clearly identify the objectives.
+D. Identify the equipment's requirements.
+E. Specify standards to be used.
+  (1) A, B, C, D, E
+  (2) B, D, C, E, A
+  (3) A, E, B, D, C
+  (4) C, A, E, D, B <p id="
+  Answer: Option (4)
+
+Q.2 Which of the following is an example of a secondary source?
+  (1) A court transcription
+  (2) A biography of a famous scientist
+  (3) A scientific experiment
+  (4) A public speech by a political leader <p id="
+  Answer: Option (2)
+
+Q.3 Which statement is not true about the difference between Mendeley and Zotero?
+  (1) Mendeley has more extensive filtering options than Zotero
+  (2) Mendeley offers broader accessibility options, Zotero is available as a website only
+  (3) Mendeley provides more versatile support system including online chat, helping guides and a blog, Zotero mainly on its FAQ.
+  (4) Mendeley's advantage over Zotero is direct reference formatting on the platform <p id="
+  Answer: Option (4)
+
+Q.4 Abstract that provides important information about original, summerising the original, principal arguments and principal data, is known as:
+  (1) Critical abstract.
+  (2) Indicative abstract
+  (3) Informative abstract
+  (4) Highlight abstract <p id="
+  Answer: Option (3)
+
+Q.5 Which of the following are serious issues of Internet?
+A. Obesity and depression
+B. Age-inappropriate content
+C. Social isolation
+D. Abundant information resources
+E. Global audience
+  (1) A, C and E only
+  (2) B, C and D only
+  (3) C, D and E only
+  (4) A, B and C only <p id="
+  Answer: Option (4)
+
+Q.6 Identify the correct option(s) among the following: A. The "Deep Web" and the "Surface web" are the same things.
+B. Deep Web refers to web contents not indexed by search engines like Bing.
+C. The Deep Web is legally used to protect personal information, whereas Surface Web is often used to engage in illegal activities.
+D. Data in Deep Web is stored in a database which is not coded in HTML
+E. SSRN is an example of Deep Web contents.
+  (1) A, C and D only
+  (2) B, D and E only
+  (3) B, C and D only
+  (4) A, D and E only <p id="
+  Answer: Option (2)
+
+Q.7 If a significant increase in the use of digital resources and a decline in borrowing printed materials is observed in an academic library, what can be inferred?
+A. Library users prefer digital formats for convenience.
+B. The library's physical collection is useless.
+C. There is a lack of awareness among users about printed resources.
+D. The library has not focused on promoting its physical collection.
+E. Digital resources are more accessible and easier to use compared to printed materials.
+  (1) Only A, B, and D
+  (2) Only A, C, and D
+  (3) Only A, C, and E
+  (4) Only A, B, and E <p id="
+  Answer: Option (3)
+
+Q.8 What protocol is specifically designed for secure HTTP communication by adding SSL/TLS encryption?
+  (1) FTP
+  (2) SMTP
+  (3) TCP/IP
+  (4) SHTTP <p id="
+  Answer: Option (4)
+
+Q.9 Presently International Federation of Library Associations and Institutions (IFLA) is having ongoing advisory committees as follows:
+A. Committee on Standards
+B. Committee on Public Libraries
+C. Committee on Cultural Heritage
+D. Committee on Copyright and other Legal Matters
+E. Committee on Open Science and Scholarship
+  (1) A, B, D and E only
+  (2) B, C, D and E only
+  (3) A, B, C and E only
+  (4) A, C, D and E only <p id="
+  Answer: Option (4)
+
+Q.10 Arrange the following Indexing Systems chronologically as per their inception.
+A. PubMed
+B. Google Scholar
+C. IEEXplore
+D. DOAJ
+E. Psycinfo
+  (1) E, A, C, D, B
+  (2) A, E, B, D, C
+  (3) C, E, D, A, B
+  (4) B, C, A, D, E <p id="
+  Answer: Option (1)
+
+Q.11 Arrange the following in chronological order of their introduction: A. Twitter B. BlogSpot C. ResearchGate D. Linkedin E. Snapchat
+  (1) B, D, A, C, E
+  (2) D, B, C, E, A
+  (3) B, A, D, E, C
+  (4) E, B, C, D, A
+  Answer: Option (1)
+
+Q.12 Which of the following retrieval metrics is a harmonic mean of recall and precision?
+  (1) Cumulative gain
+  (2) Discounted cumulative gain
+  (3) Normalized discounted cumulative gain
+  (4) F1 Score
+  Answer: Option (4)
+
+Q.13 Which of the following models of scholarly publishing represents self-archiving?
+  (1) Traditional model
+  (2) Subversive model
+  (3) Alternative model
+  (4) Automated model
+  Answer: Option (2)
+
+Q.14 Which of the following are the necessary elements of an information society? A. Confidentiality B. Vulnerability C. Integrity D. Personality E. Availability
+  (1) A, C and E only
+  (2) B, C and D only
+  (3) C, D and E only
+  (4) B, D and E only
+  Answer: Option (1)
+
+Q.15 Which of the following platforms provide a mobile application for library patrons to track their book loans? A. Tidal B. Libby C. Spotify D. Overdrive E. Borrow Box
+  (1) A, C and E only
+  (2) A, B and D only
+  (3) B, D and E only
+  (4) B, C and D only
+  Answer: Option (3)
+
+Q.16 Match the Digital Library Standards with their respective purpose.
+LIST-I (Digital Library Standard) LIST-II (Purpose)
+A. Dublin Core I. Digital Object Packaging
+B. OAI-PMH II. Persistent Identification
+C. METS III. Metadata Description
+D. DOI IV. Data Harvesting
+  (1) A-I, B-III, C-IV, D-II
+  (2) A-II, B-IV, C-I, D-III
+  (3) A-III, B-II, C-IV, D-I
+  (4) A-III, B-IV, C-I, D-II
+  Answer: Option (4)
+
+Q.17 Arrange the following according to their year of emergence. A. ERNET B. NKN C. C-DOT D. C-DAC E. NMEICT
+  (1) C, A, D, E, B
+  (2) D, E, C, A, B
+  (3) A, C, D, B, E
+  (4) E, B, D, A, C
+  Answer: Option (1)
+
+Q.18 SheRNI and Vidwan are the database services of
+  (1) DELNET
+  (2) DESIDOC
+  (3) INFLIBNET
+  (4) NICNET
+  Answer: Option (3)
+
+Q.19 Information technology used with human intelligence simulation is used in the creation of:
+  (1) Artificial Intelligence System
+  (2) Machine Learning System
+  (3) Learning Management System
+  (4) Expert System
+  Answer: Option (4)
+
+Q.20 Match the different network layers with their respective protocols/standards.
+LIST-I (Network Layer) LIST-II (Protocols/Standards)
+A. Application Layer I. TCP, UDP protocols
+B. Transport Layer II. API, Sockets
+C. Presentation Layer III. FTP, HTTP
+D. Session Layer IV. Encryption, decryption
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-III, B-II, C-IV, D-I
+  (3) A-III, B-I, C-IV, D-II
+  (4) A-IV, B-I, C-III, D-II
+  Answer: Option (3)
+
+Q.21 Identify right statements about Folksonomies.
+A. Folksonomy is a sub concept of social taxonomy.
+B. Folksonomies are form of reader advisory service that is easy to use.
+C. Folksonomy tagging and ranking have the same precision of professional cataloguing.
+D. Folksonomies are being used with Social Media platforms such as Flickr, Pinterest etc.
+E. Folksonomies are a form of reader advisory service for classifier and classificationist both.
+  (1) A, B and D only
+  (2) B and D only
+  (3) B, C and E only
+  (4) A and E only
+  Answer: Option (2)
+
+Q.22 In Colon Classification (Ed. 6, Revised Ed.) 'y8' is used for:
+A. Digest
+B. Dictionary
+C. Conference proceedings
+D. Manual
+E. Scope
+  (1) A and C only
+  (2) B and E only
+  (3) E and A only
+  (4) A and D only
+  Answer: Option (4)
+
+Q.23 The structure of DOI (Digital Object Identifier) consists of:
+  (1) A DOI consists only numeric code that uniquely identifies a document
+  (2) A DOI consists alphanumeric code that uniquely identifies a document
+  (3) A DOI is made up of a prefix and suffix. Prefix identifying the registrant and suffix is unique to the object
+  (4) A DOI is a URL format and ends with a period
+  Answer: Option (3)
+
+Q.24 Arrange the following layers of semantic web from bottom to top:
+A. Logic
+B. Ontology
+C. Proof
+D. RDF
+E. Trust
+  (1) A, D, C, B, E
+  (2) D, B, A, C, E
+  (3) E, C, D, B, A
+  (4) D, A, C, B, E
+  Answer: Option (2)
+
+Q.25 Arrange the following acts according to their year of enactment:
+A. The Information Technology Act
+B. The Press and Registration of Books Act
+C. The Right to Information Act (RTI)
+D. Copyright Act
+E. The Patent Act
+  (1) B, C, D, E, A
+  (2) D, B, A, C, E
+  (3) E, D, B, A, C
+  (4) B, D, E, A, C
+  Answer: Option (4)
+
+Q.26 Arrange the following metrics in chronological order of their year of inception:
+A. SNIP
+B. CiteScore
+C. Eigenfactor
+D. Crindes
+E. Altmetric
+  (1) C, A, E, B, D
+  (2) D, B, C, A, E
+  (3) B, E, D, C, A
+  (4) E, A, C, D, B
+  Answer: Option (4)
+
+Q.27 Match the following databases with their metadata service provider.
+LIST-I (Database) LIST-II (Hosting Institutions/Body)
+A. Aminer I. Harvard University
+B. Astrophysics Data System II. DAI & University of Cologne
+C. ATLA Religion Database III. Tsinghua University
+D. Arachne IV. EBSCO
+  (1) A-III, B-II, C-I, D-IV
+  (2) A-IV, B-III, C-I, D-II
+  (3) A-II, B-I, C-III, D-IV
+  (4) A-III, B-I, C-IV, D-II
+  Answer: Option (4)
+
+Q.28 Which of the following organizations is responsible for managing 'Open DOAR'?
+  (1) The National Library of Medicine
+  (2) University of Nottingham
+  (3) The British Library
+  (4) National Science Foundation
+  Answer: Option (2)
+
+Q.29 One criticism of h-index is that it can be biased in favour of:
+  (1) Early career researcher
+  (2) Researcher in fields with high citation rates
+  (3) Researchers with fewer publications
+  (4) Researcher who publishes in low impact journals
+  Answer: Option (2)
+
+Q.30 The original issue of Oxford English Dictionary was issued under the title:
+  (1) New English Dictionary on Historical Principles
+  (2) International Dictionary of the English Language
+  (3) Dictionary of English Language on Historical Principles
+  (4) Comprehensive English Dictionary on Historical Principles
+  Answer: Option (1)
+
+Q.31 Match the Role Operators in PRECIS with the notations.
+LIST-I LIST-II
+A. Action I. 0
+B. Key System II. 1
+C. Location III. 2
+D. Performer IV. 3
+  (1) A-IV, B-III, C-I, D-II
+  (2) A-II, B-I, C-III, D-IV
+  (3) A-III, B-II, C-I, D-IV
+  (4) A-IV, B-I, C-II, D-III
+  Answer: Option (3)
+
+Q.32 Match the different propounders of digital archive platforms with the respective platforms.
+LIST-I (Propounder) LIST-II (Platform)
+A. Herbert Van de Sompel I. ArXiv
+B. Paul Ginsparg II. Subversive Proposal
+C. Michael S. Hart III. Open Archive Initiative
+D. Steven Harnad IV. Project Gutenberg
+  (1) A-IV, B-II, C-III, D-I
+  (2) A-III, B-I, C-II, D-IV
+  (3) A-II, B-IV, C-III, D-I
+  (4) A-III, B-I, C-IV, D-II
+  Answer: Option (4)
+
+Q.33 CERT-In has been designated to perform the following: Which functions are included?
+A. Collection, analysis and dissemination of information on cyber incidents.
+B. Forecast and alert of cyber security incidents.
+C. Issue guidelines, activities, vulnerability notes and white papers relating to information security
+D. Emergence measures for handling national disaster management incidents.
+E. Co-ordination of cyber incidents response activities.
+  (1) A, C, D and E only
+  (2) B, C, D and E only
+  (3) A, B, C and E only
+  (4) A, B, D and E only
+  Answer: Option (3)
+
+Q.34 Which of the following are true about Document Type Definition (DTD)?
+A. A DTD defines the structure and attributes of an XML document.
+B. With DTD, independent group of people can agree on a standard for interchanging data.
+C. If DTD is declared inside XML file, it must be wrapped inside the
+definition.
+D. The Library of Congress has made available a DTD to convert MARC records to XML.
+E. DTD is used to ensure the authenticity of data transmitted across the web.
+  (1) A, B and D only
+  (2) A, C and E only
+  (3) B, D and E only
+  (4) B, C and D only
+  Answer: Option (1)
+
+Q.35 Which is the correct sequence in chronological order of publication?
+A. Jewett's Code
+B. Cutter's Code
+C. AACR
+D. Classified Cataloguing Code
+E. Anglo-American/Joint Code
+  (1) A, B, E, D, C
+  (2) B, E, D, A, C
+  (3) D, E, A, C, B
+  (4) A, D, C, E, B
+  Answer: Option (1)
+
+Q.36 Arrange the following according to "Principle of Increasing Complexity" (Colon Classification):
+A. Biogeography
+B. Anthropogeography
+C. Political geography
+D. Mathematical geography
+E. Economic geography
+  (1) A, C, D, B, E
+  (2) B, C, E, A, D
+  (3) D, A, B, C, E
+  (4) A, B, C, D, E
+  Answer: Option (3)
+
+Q.37 Match institutions with their year of establishment.
+LIST-I (Institutions) LIST-II (Year of establishment)
+A. IAEA I. 1969
+B. ICSSR II. 1971
+C. WIPO III. 1957
+D. UNISIST IV. 1970
+  (1) A-IV, B-III, C-II, D-I
+  (2) A-III, B-IV, C-II, D-I
+  (3) A-III, B-I, C-IV, D-II
+  (4) A-II, B-III, C-IV, D-I
+  Answer: Option (3)
+
+Q.38 Arrange these library associations in chronological order:
+A. Indian Library Association
+B. Bengal Library Association
+C. Punjab Library Association
+D. Maharashtra Library Association
+E. Madras Library Association
+  (1) D, E, B, C, A
+  (2) E, D, C, B, A
+  (3) B, C, D, A, E
+  (4) A, B, C, D, E
+  Answer: Option (1)
+
+Q.39 Which of the following is an example of utility software?
+  (1) MS PowerPoint
+  (2) Adobe Illustrator
+  (3) Disc Cleanup Tool
+  (4) Skype
+  Answer: Option (3)
+
+Q.40 Which of the following is another name for deliberate sampling?
+  (1) Random sampling
+  (2) Purpose sampling
+  (3) Stratified sampling
+  (4) Snowball sampling
+  Answer: Option (2)
+
+Q.41 How many entities does PREMIS data model have?
+  (1) Two
+  (2) Three
+  (3) Four
+  (4) Five
+  Answer: Option (4)
+
+Q.42 In ISBD(M), bibliographical information is divided into how many areas?
+  (1) 6
+  (2) 8
+  (3) 7
+  (4) 9
+  Answer: Option (2)
+
+Q.43 Which of the following is not true about DIAS/DIANST as an architecture for digital library?
+  (1) It is a protocol for service communication in digital library architecture.
+  (2) It has a structured document model.
+  (3) It specifies operational characteristics of core digital services.
+  (4) It provides centralized architecture for digital library.
+  Answer: Option (1)
+
+Q.44 Arrange books published by Dr. S. R. Ranganathan in chronological order:
+A. Elements of Library Classification
+B. Prolegomena to Library Classification
+C. Colon Classification
+D. Library Manual
+E. Classification and International Documentation
+  (1) C, D, B, A, E
+  (2) C, A, B, D, E
+  (3) C, B, A, E, D
+  (4) E, D, C, B, A
+  Answer: Option (3)
+
+Q.45 Who authored the book "Towards Paperless Society"?
+  (1) C. Vickery
+  (2) W. Hanson
+  (3) F.W. Lancaster
+  (4) P.A. Atkinson
+  Answer: Option (3)
+
+Q.46 How many Indicator digits are used in Colon Classification, 7th ed. (Ed.2)?
+  (1) 26
+  (2) 14
+  (3) 74
+  (4) 60
+  Answer: Option (2)
+
+Q.47 Match the Standard Sub-Divisions of DDC (19th ed.).
+LIST-I (Standard Sub-Division) LIST-II (Notation)
+A. Serials Publication I. -05
+B. Philosophy and Theory II. -01
+C. Collection III. -08
+D. Study and Teaching IV. -07
+  (1) A-I, B-IV, C-II, D-III
+  (2) A-II, B-III, C-IV, D-I
+  (3) A-IV, B-III, C-I, D-II
+  (4) A-I, B-II, C-III, D-IV
+  Answer: Option (2)
+
+Q.48 Match State Library Acts with Year of Enactment.
+LIST-I (State) LIST-II (Year of Enactment)
+A. Mizoram I. 1993
+B. Odisha II. 2001
+C. Bihar III. 2008
+D. Arunachal Pradesh IV. 2009
+  (1) A-I, B-II, C-III, D-IV
+  (2) A-I, B-III, C-IV, D-II
+  (3) A-II, B-IV, C-III, D-I
+  (4) A-III, B-I, C-IV, D-II
+  Answer: Option (4)
+
+Q.49 What does the 'p'-value in hypothesis testing represent?
+  (1) The likelihood that the null hypothesis is true
+  (2) The probability of rejecting the null hypothesis when it is true
+  (3) The strength of the correlation between variables
+  (4) The variance explained by the independent variable
+  Answer: Option (2)
+
+Q.50 What is the primary goal during the "preservation" phase of the information life cycle?
+  (1) To ensure information is made accessible and used effectively
+  (2) To ensure that information is stored securely and backed up
+  (3) To archive and protect information for long-term retention
+  (4) To delete outdated and unnecessary information
+  Answer: Option (3)
+
+Q.51 In Shannon and Weaver's communication model, what is the primary function of the 'encoder'?
+  (1) To interpret the message
+  (2) To transmit the message
+  (3) To convert the message into signals
+  (4) To receive the message
+  Answer: Option (3)
+
+Q.52 Match the institutions with the name of the person on whom the central libraries of these institutions are named:
+LIST-I (Institutions) LIST-II (Names)
+A. Indian Institute of Science, Bengaluru I. Vikram Sarabhai
+B. IIM, Ahmedabad II. Sayaji Rao Gaikwad
+C. Jawaharlal Nehru University, Delhi III. J. R. D. Tata
+D. BHU IV. Dr. B. R. Ambedkar
+  (1) A-IV, B-I, C-III, D-II
+  (2) A-III, B-I, C-IV, D-II
+  (3) A-III, B-IV, C-II, D-I
+  (4) A-II, B-I, C-III, D-IV
+  Answer: Option (2)
+
+Q.53 Who is the winner of IFLA Green Library Award 2024?
+  (1) Seoul Metropolitan Library, South Korea
+  (2) West Vancouver Memorial Library, Canada
+  (3) Missoula Public Library
+  (4) Biblioteca EPM, Colombia
+  Answer: Option (3)
+
+Q.54 Arrange the following IPR-related international treaties in the order of their adoption:
+A. Berne Convention
+B. TRIPS Agreement
+C. Paris Convention
+D. WIPO Copyright Treaty
+E. Patent Cooperation Treaty
+  (1) A, C, E, B, D
+  (2) C, A, E, B, D
+  (3) A, B, C, D, E
+  (4) C, A, E, D, B
+  Answer: Option (2)
+
+Q.55 Which of the following statements about computer network topologies are correct?
+A. Star topology relies on a central communication point.
+B. Mesh topology eliminates the need for a central node.
+C. Bus topology is the most fault-tolerant topology.
+D. Ring topology connects devices in a closed loop.
+E. Tree topology is a hierarchical topology where multiple star networks are connected to a central hub.
+  (1) Only A, B, D, E
+  (2) Only A, C, D, E
+  (3) Only B, C, D, E
+  (4) Only A, B, C, D
+  Answer: Option (1)
+
+Q.56 One characteristic of information is, 'It is diffusive'. It means:
+  (1) It can be condensed and concentrated
+  (2) It tends to leak
+  (3) It is sharable
+  (4) It is not reduced by use and share
+  Answer: Option (2)
+
+Q.57 What is the role of AI in Web 3.0?
+  (1) AI is used only for improving user interfaces.
+  (2) AI replaces the need for Blockchain in Web 3.0.
+  (3) AI helps in understanding and processing unstructured data to deliver more personalized experiences.
+  (4) AI is used only in search engine optimization.
+  Answer: Option (3)
+
+Q.58 What was the tenure of Dr. Ranganathan as ILA President?
+  (1) 1937–1940
+  (2) 1940–1942
+  (3) 1944–1953
+  (4) 1953–1955
+  Answer: Option (3)
+
+Q.59 In Universal Decimal Classification (UDC), the connecting symbol square brackets [ ] is used for:
+  (1) Language
+  (2) Place
+  (3) Form
+  (4) Subgrouping
+  Answer: Option (4)
+
+Q.60 Identify the key attributes of ephemeral literature from the following:
+A. Any transitory or printed matter
+B. Not intended to be retained or preserved
+C. Holding high archival value
+D. Shorter lasting value
+E. Materials with cultural importance
+  (1) A, B and C only
+  (2) B, D and E only
+  (3) A, C and D only
+  (4) A, B and D only
+  Answer: Option (4)
+
+Q.61 Match the principles of Facet Sequence with their descriptions:
+LIST-I (Principles) LIST-II (Descriptions)
+A. Wall Picture Principle I. Entire body as one unit
+B. Whole-Organ Principle II. Visual representation
+C. Cow-Calf Principle III. Outcome leads to dependent facet
+D. Act and Action-Actor-Tool Principle IV. Relation between Action and Tool
+  (1) A-IV, B-III, C-II, D-I
+  (2) A-II, B-IV, C-I, D-III
+  (3) A-II, B-I, C-III, D-Iv
+  (4) A-III, B-IV, C-II, D-I
+  Answer: Option (3)
+
+Q.62 According to Colon Classification, which ACI is used to form class number for "Biography of Prime Minister"?
+  (1) Wvγ7Y23
+  (2) Wvγ7Y2
+  (3) Wvγ7Y
+  (4) WvγY23
+  Answer: Option (2)
+
+Q.63 Even being a member of "Advisory Committee for Libraries", who could not participate in committee work at all?
+A. A. J. Mathai
+B. T. D. Waknis
+C. B. S. Kesavan
+D. S. S. Saith
+E. D. R. Kalia
+  (1) A and E only
+  (2) B and D only
+  (3) C and E only
+  (4) B and C only
+  Answer: Option (1)
+
+Q.64 Match the different types of storage technology with their unique characteristics:
+LIST-I (Storage Technology) LIST-II (Characteristics)
+A. SSD I. Uses magnetic platters
+B. RAM II. Non-volatile Flash memory
+C. HDD III. Volatile memory with quick access
+D. ROM IV. Permanent Firmware Storage
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-III, B-II, C-IV, D-I
+  (3) A-I, B-III, C-II, D-IV
+  (4) A-IV, B-I, C-III, D-II
+  Answer: Option (1)
+
+Q.65 A key challenge in scholarly communication today is the increasing concern about _______ in the academic publishing industry, particularly regarding access costs and "pay wall" model.
+  (1) Open Access
+  (2) Profitability
+  (3) Ethics
+  (4) Sustainability
+  Answer: Option (4)
+
+Q.66 Which of the following sources can be consulted to know the impact factor of journal publication?
+A. EBSCO
+B. Web of Science
+C. Science Direct
+D. SCOPUS
+E. JSTOR
+  (1) A, B and C only
+  (2) B and E only
+  (3) C and D only
+  (4) B and D only
+  Answer: Option (4)
+
+Q.67 Match the following theories of classification with their respective propounders:
+LIST-I (Theories) LIST-II (Propounders)
+A. Descriptive Theory I. J. D. Brown
+B. One Place Theory II. E. C. Richardson
+C. Criteria of Classification III. E. W. Hulme
+D. Literary Warrant IV. Henry Bliss
+  (1) A-IV, B-I, C-II, D-III
+  (2) A-II, B-III, C-IV, D-I
+  (3) A-IV, B-III, C-II, D-I
+  (4) A-III, B-IV, C-II, D-I
+  Answer: Option (1)
+
+Q.68 Which of the following are ISDN interfaces?
+A. Asymmetric DSL Interface (ADSLI)
+B. Basic Rate Interface (BRI)
+C. Ultra-Advanced Rate Interface (UARI)
+D. Primary Rate Interface (PRI)
+E. Broadband-ISDN (B-ISDN) & ATM
+  (1) A, B and C only
+  (2) B, D and E only
+  (3) B, C and D only
+  (4) C, D and E only
+  Answer: Option (2)
+
+Q.69 The development of _______ technologies in scholarly communication is transforming how research is shared and archived, particularly in terms of security and accessibility.
+  (1) Artificial Intelligence
+  (2) Blockchain
+  (3) Internet of Things
+  (4) Cloud computing
+  Answer: Option (2)
+
+Q.70 Arrange the steps of acquisition module of LMS:
+A. Received documents
+B. Duplicate checking
+C. Preparing and mailing orders
+D. Processing invoice and accessioning
+E. Verification and modification
+  (1) C, D, B, E, A
+  (2) B, C, A, E, D
+  (3) B, C, E, D, A
+  (4) A, C, B, D, E
+  Answer: Option (2)
+
+Q.71 According to IFLA, a green library takes into account:
+  (1) B, C, D and E only
+  (2) A, B, C and E only
+  (3) A, C, D and E only
+  (4) A, B, C and D only
+  Answer: Option (2)
+
+Q.72 Public library developments in chronological order:
+A. NAPLIS Report
+B. NML
+C. Tamil Nadu Act
+D. RRRLF
+E. Delhi Public Library
+  (1) C, E, A, B, D
+  (2) D, A, C, B, E
+  (3) C, E, D, A, B
+  (4) D, C, A, B, E
+  Answer: Option (2)
+
+Q.73 Year DOI was launched
+  (1) 1996
+  (2) 1998
+  (3) 1999
+  (4) 2003
+  Answer: Option (2)
+
+Q.74 Match canons with purpose:
+Canon Purpose
+A. Canon of Enumeration I.Avoid unnecessary or excessive use of terminology
+B. Canon of Currency II.Notations should be simple and clear
+C. Canon of Reticence III.Terms based on latest developments
+D. Canon of Simplicity IV.Terms should denote concepts in a structured
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-IV, B-III, C-II, D-I
+  (3) A-III, B-IV, C-II, D-IV
+  (4) A-IV, B-III, C-I, D-II
+  Answer: Option (4)
+
+Q.75 Type of plagiarism combining phrases from sources without attribution
+  (1) Patch work plagiarism
+  (2) Self-plagiarism
+  (3) Verbatim plagiarism
+  (4) Minimalistic plagiarism
+  Answer: Option (1)
+
+Q.76 Match paradigms with feature:
+Paradigm Feature
+A. Object-oriented I.Based on mathematical functions
+B. Functional II.Sequential execution of instructions
+C. Procedural III. Encapsulation and inheritance
+D. Declarative IV.Describes what to do, not how to do it
+  (1) A-II, B-IV, C-I, D-III
+  (2) A-IV, B-III, C-II, D-I
+  (3) A-III, B-I, C-II, D-IV
+  (4) A-I, B-II, C-III, D-IV
+  Answer: Option (1)
+
+Q.77 Objective of West Bengal Public Libraries Act, 1979
+  (1) Libraries as educational resources
+  (2) Introduce library automation
+  (3) Library services in rural areas
+  (4) Establish a public library network
+  Answer: Option (4)
+
+Q.78 Arrange databases by year (ascending):
+A. Hathi Trust
+B. DOAJ
+C. ScienceOpen
+D. SSRN
+E. NDLTD
+  (1) A, C, B, E, D
+  (2) D, E, B, A, C
+  (3) A, B, C, D, E
+  (4) B, E, A, C, D
+  Answer: Option (2)
+
+Q.79 Match LIST-I with LIST-II:
+LIST-I LIST-II
+A. IIT Kanpur I.MANTRA
+B. C-DAC II.SHIVA and SHAKTI
+C. NCST III.VYKARTA
+D. CMU+IISC IV.ANGLABHARTI
+  (1) A-III, B-I, C-II, D-IV
+  (2) A-I, B-III, C-IV, D-II
+  (3) A-IV, B-II, C-III, D-I
+  (4) A-II, B-IV, C-I, D-III
+  Answer: Option (1)
+
+Q.80 Who established Mysore Oriental Library?
+  (1) King Chamarajendra Wodeyar
+  (2) King Krishnaraja Wodeyar
+  (3) King Narasraj Wodeyar
+  (4) King Devraj Wodeyar
+  Answer: Option (1)
+
+Q.81 Which is not true about OpenURL?
+  (1) Enables retrieving best copy of web doc
+  (2) Works with CrossRef
+  (3) SFX is OpenURL compliant
+  (4) It's a protocol for communication
+  Answer: Option (4)
+
+Q.82 Technique dividing bandwidth into time slots
+  (1) Wavelength Division Multiplexing
+  (2) Code Division Multiplexing
+  (3) Time Division Multiplexing
+  (4) Frequency Division Multiplexing
+  Answer: Option (3)
+
+Q.83 Which statements do not describe digitization process?
+A. Metadata compliance,
+B. Analog to digital,
+C. Ensures permanent access,
+D. Choose hardware/software,
+E. Permission from NDLI
+  (1) A, C, D, E
+  (2) B, C, D, E
+  (3) A, B, C, D
+  (4) A, B, D, E
+  Answer: Option (3)
+
+Q.84 Difference between web portal and website
+  (1) Portal = personalized; website = not
+  (2) Portal doesn't link externally
+  (3) Portal = e-commerce only
+  (4) Website needs login, portal doesn’t
+  Answer: Option (1)
+
+Q.85 Organization promoting agricultural info systems globally
+  (1) World Bank
+  (2) Int. Food Policy Research Inst.
+  (3) FAO
+  (4) WHO
+  Answer: Option (3)
+
+Q.86 Which are open access institutional repositories?
+A. ATREE,
+B. JSTOR,
+C. CSIR-NISCPR,
+D. Krishikosh,
+E. Manupatra
+  (1) A, B and D only
+  (2) B, D and E only
+  (3) A, C and D only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.87 Awards given by CILIP:
+A. Hugh Atkinson,
+B. Yoto Carnegie,
+C. Beta Phi Mu,
+D. Library Change Lives,
+E. Mentor of Year
+  (1) A, B and C only
+  (2) B, D and E only
+  (3) C, D and E only
+  (4) A, C and D only
+  Answer: Option (2)
+
+Q.88 Date of High-Level Committee of NML by Ministry of Culture
+  (1) 2nd March 2012
+  (2) 4th May 2012
+  (3) 12th July 2012
+  (4) 21st December 2012
+  Answer: Option (2)
+
+Q.89 Browsewrap and Clickwrap are methods used for
+  (1) Click & download
+  (2) Browse & download via agreement
+  (3) Copy-paste with save
+  (4) License agreement between publisher & libraries
+  Answer: Option (4)
+
+[PASSAGE]
+Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.
+
+Q.90 The passage claims that libraries are going to be a hub of information on AI and its applications. This is:
+  (1) stated
+  (2) both stated and implied
+  (3) stated, but not implied
+  (4) neither stated, nor implied
+  Answer: Option (2)
+
+Q.91 The opportunities of AI lie in almost all aspects of human lives. Which of the following is NOT true in this context?
+  (1) Many areas of AI application are yet to explored
+  (2) Research is in progress to find out further areas of AI application
+  (3) The use of AI will further expand
+  (4) Many opportunities of AI are not yet known
+  Answer: Option (2)
+
+Q.92 Which of the following areas of AI application has not been depicted in this paragraph?
+  (1) Business and finance
+  (2) Health and medicine
+  (3) Law and order
+  (4) Education and research
+  Answer: Option (4)
+
+Q.93 According to this paragraph, for which of the following purposes users will turn up in libraries?
+  (1) To gather literature for research
+  (2) To avail well maintained reading facilities
+  (3) To upgrade their knowledge and skill
+  (4) To connect other professionals in his domain
+  Answer: Option (3)
+
+Q.94 Which of the following statement is NOT predicted in this paragraph?
+  (1) Libraries will engage more with AI
+  (2) Libraries will promote careers in science and technology
+  (3) Libraries will work in partnership with many organisations
+  (4) Libraries will become more popular places for general public
+  Answer: Option (4)
+
+[PASSAGE]
+The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.
+
+Q.95 Which of the following is NOT a reason why Manfredini stated libraries as democratic spaces?
+  (1) Freedom of choice
+  (2) Equality in access
+  (3) Pluralistic approach
+  (4) Independence of power
+  Answer: Option (3)
+
+Q.96 As per the paragraph, what is the reason for extinction of libraries in future?
+  (1) Excessive use of technology
+  (2) Excessive growth in collection
+  (3) Inadequate man power
+  (4) Digitization of library materials
+  Answer: Option (2)
+
+Q.97 Which of the following would NOT have been a cause of destruction of libraries?
+  (1) Torpidity
+  (2) Invasion
+  (3) Imperialism
+  (4) Antagonism
+  Answer: Option (1)
+
+Q.98 The paragraph projected libraries both as utilitarian and counterproductive. Which of the following does NOT support this idea?
+  (1) Order and chaos
+  (2) Print and digital
+  (3) Old and new
+  (4) Generator and destroyer
+  Answer: Option (4)
+
+Q.99 Which of the following does NOT represent that libraries are instruments for oppression?
+  (1) Colonialism
+  (2) Integration
+  (3) Domination
+  (4) Homogenization
+  Answer: Option (4)
+

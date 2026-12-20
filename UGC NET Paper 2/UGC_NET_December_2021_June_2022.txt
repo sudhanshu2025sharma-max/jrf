@@ -1,0 +1,83 @@
+UGC NET December 2021 & June 2022 — Complete Combined Question Paper (10 Questions)
+========================================================================
+
+Q.1 Match List I with List 11:
+List I Communication Model	List 11 Year of origin
+  (1) Charles E. Osgood's model (i) 1956
+  (2) Harold D. Lasswell's model (ii) 1954
+  (3) Shannon and Weaver's model (iii) 1948
+  (4) George Gerbner's model (iv) 1949 Choose the correct answer from the option given below:
+  Answer: Option (4)
+
+Q.2 Match List I with List 11:
+List I Types of Library	List 11 Characteristics
+  (1) Special Library (i) Duty of collecting the literary products of country
+  (2) Public Library (ii) Serve to need of personnel of parent body
+  (3) National Library (iii) Aims is to help in research, teaching and extension
+  (4) Academic Library (iv) Established under clear mandate of law Choose the correct answer from the option given below: b. (A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)
+  Answer: Option (4)
+
+Q.3 Match List I with List 11:
+List I Authors	List 11 Books
+  (1) Katz, A (i) Science and Technology: A introduction to literature
+  (2) Rowley, JE (ii) Reference Service
+  (3) Dennis Grogan (iii) Introduction to Reference work
+  (4) Ranganathan (iv) Abstracting and Indexing Choose the correct answer from the option given below: c. (A)-(iii),(B)-(i), (C)-(ii), (D)-(iv) d. (A)-(ii), (B)-(iv), (C)-(iii), (D)-(i)
+  Answer: Option (1)
+
+Q.4 Match List I with List 11:
+List I File Extensions	List 11 File Format
+  (1) .wav (i) structured
+  (2) .pdf (ii) image
+  (3) .pcd (iii) video
+  (4) .snd (iv) audio Choose the correct answer from the option given below: a. (A)-(iv), (B)-(i), (C)-(ii), b. (A)-(iii), (B)-(ii), (C)-(i), d. (A)-(ii), (B)-(i), (C)-(iv),
+  Answer: Option (3)
+
+Q.5 Match List I with List 11:
+List I Information centres	List 11 Location
+  (1) NICLAI (i) Bangalore
+  (2) NICFOS (ii) Lucknow
+  (3) NICMAP (iii) Chennai
+  (4) Drugs and Pharmaceuticals (iv) Mysore Choose the correct answer from the option given below:
+  Answer: Option (3)
+
+Q.6 Match List I with List 11:
+List I Propounders	List 11 Theories
+  (1) Hertzberg (i) Expected theory
+  (2) Vroom (ii) Goal setting theory
+  (3) McClelland (iii) Hygiene theory
+  (4) Edwin Locke (iv) Achievement, Affiliation and Power need theory Choose the correct answer from the option given below: b. (A)-(iv), (B)-(i), (C)-(ii), (D)-(iii) d. (A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)
+  Answer: Option (4)
+
+Q.7 Match List I with List 11:
+List I Classification Scheme	List 11 Year
+  (1) DDC (i) 1904
+  (2) UDC (ii) 1933
+  (3) cc (iii) 1876
+  (4) LC (iv) 1905 Choose the correct answer from the option given below:
+  Answer: Option (1)
+
+Q.8 Match List I with List 11:
+List I OSI layer	List 11 Functions of Layer
+  (1) Physical layer (i) Concerned with orderly exchange of data bet computers connected on law
+  (2) Network layer (ii) Ensures data is received reliably by the receiver
+  (3) Transport layer (iii) Supports mail transfer, file transfer, remote login et
+  (4) Application layer (iv) Primarily concerned with data transmission speed Choose the correct answer from the option given below: a. (A)-(iv), (B)-(ii), (C)-(i), (D)-(iii) b. (A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)
+  Answer: Option (2)
+
+Q.9 Match List I with List 11:
+List I Institute	List 11 Type of library
+  (1) Tata Institute of Social Science library (i) Corporate library
+  (2) Khuda Baksh oriental library (ii) Academic library
+  (3) BARC library (iii) Public library
+  (4) TCS library (iv) R& D library Choose the correct answer from the option given below: b. (A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)
+  Answer: Option (2)
+
+Q.10 Match List I with List 11:
+List I Methods	List 11 Primary techniques
+  (1) Analysis of historical records (i) Observational behavioural scales, use of s cards
+  (2) Analysis of documents (ii) Interactional recording possible use of recorders
+  (3) Non-participant direct observation (iii) Statistical compilation, manipulation con analysis
+  (4) Participant observation (iv) recording of notes, content analysis Choose the correct answer from the option given below: d. (A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)
+  Answer: Option (2)
+

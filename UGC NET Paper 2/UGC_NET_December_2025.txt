@@ -1,0 +1,1323 @@
+UGC NET December 2025 — Complete Combined Question Paper (106 Questions)
+========================================================================
+
+Q.1 List-I (OSI Layer)	List-II (Protocol / Technology)
+A. Physical Layer	l. DNS (Domain Name System)
+B. Network Layer	11. PPTP (Point-to-Point Tunneling Protocol)
+C. Session Layer	Ill. Fibre Optics
+D. Application Layer	IV. ICMP (Internet Control Message Protocol)
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-lil, B-lV, c-ll, D-l
+  (3) A-IV, B-ll, c-lll, D-l
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (2)
+
+Q.2 Which of the following are considered 'Soft' elements in the In McKinsey 7S model?
+A. Shared Values
+B. Skills
+C. Systems
+D. Staff
+E. Strategy
+Options:
+  (1) C, D, E only
+  (2) A, D, E only
+  (3) B, C, D only
+  (4) A, B, D Only
+  Answer: Option (4)
+
+Q.3 Which of the following statements correctly describe features of Geographical Indications (GIs)?
+A. GIs are owned by individual inventor
+B. GIs identify goods originating from a specific territory.
+C. GIs protect technological innovation and invention.
+D. GI are linked to qualities/characteristics due to geographical origin.
+E. GI can be renewed indefinitely after registration.
+Choose the correct answer from the options given below:
+  (1) A, C, D only
+  (2) B, C, E only
+  (3) B, D, E only
+  (4) C, D, E Only
+  Answer: Option (3)
+
+Q.4 Which of the following statements are true for Control Fields (OOX) in MARC?
+A. They are fixed-length fields.
+B. They use indicators to provide Field-specific Meaning.
+C. They contain coded data elements.
+D. They are always repeatable.
+E. They do not contain subfield codes.
+Scanned with OKEN Scanner
+Choose the correct answer from the options given below:
+  (1) B, C, E only
+  (2) A, D, E only
+  (3) B, C, D only
+  (4) A, C, E Only
+  Answer: Option (4)
+
+Q.5 Which section of the Information Technology Act provides conditional safe-harbour immunity to
+intermediaries?
+  (1) Section 43A
+  (2) Section 66
+  (3) Section 79
+  (4) Section 85
+  Answer: Option (3)
+
+Q.6 Select the correct combinations:
+A. Central tendency - Mean
+B. Regression curve - Hypothesis
+C. Refinement of judgement - Delphi method
+D. Absolute zero point - Likert Scale
+E. Descriptive statistics - Median
+Choose the correct answer from the options given below:
+  (1) B, D only
+  (2) D, E only
+  (3) A, C only
+  (4) A, B Only Options:
+  Answer: Option (3)
+
+Q.7 Fac-Back-OPAC was developed by?
+  (1) Casey Durfee
+  (2) Nagendra Aneja
+  (3) Paul Andrew Roth
+  (4) Edward Ross
+  Answer: Option (1)
+  Explanation: It developed by Casey Durfee in February 2007.
+
+Q.8 The Charter Act, which is considered as an important landmark in the context of academic
+libraries was published in?
+  (1) 1815
+  (2) 1813
+  (3) 1817
+  (4) 1838
+  Answer: Option (2)
+
+Q.9 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R
+Assertion A: During the network communication, when an attacker is eavesdropping, it is
+referred to as sniffing, or spoofing. This kind of eavesdropping is the biggest security problem
+that administrators face while managing the network.
+Reason R: Eavesdropping can be avoided by using strong encryption services that are based on
+cryptography.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (1)
+
+Q.10 Match the Web Technology (List-I) with its Purpose (List-11):
+List-I (Web Technology)	List-Il (Purpose)
+A. RDF	l. Ontology Definition Language
+B. RDFS	11. Resource Description Framework
+C. OWL	Ill. Query Language for RDF
+D. SPARQL	IV. Schema Definition for RDF
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lV, c-l, D-lll
+  (2) A-I, B-ll, c-IV, D-lll
+  (3) A-lil, B-l, c-ll, D-lV
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (1)
+
+Q.11 Who among the following blamed Web 2.0 for creating digital forest of mediocrity, embarrassing
+music and unreadable poems, essays and novels?
+  (1) Andrew Keen
+  (2) John Flintoff
+  (3) Laura Turner
+  (4) John Robb
+  Answer: Option (2)
+
+Q.12 Poole's Index to Periodical Literature was brought out by:
+  (1) H.P. Luhn
+  (2) F.W. Lancaster
+  (3) C.J. van Rijsbergen
+  (4) William Frederick
+  Answer: Option (4)
+
+Q.13 The research approach of Max Weber, to understand how people create meanings in natural
+settings, is identified as:
+  (1) Positive paradigm
+  (2) Critical paradigm
+  (3) Contextual paradigm
+  (4) Interpretive paradigm
+  Answer: Option (4)
+
+Q.14 As per the Indian Computer Emergency Response Team (CERT-ln) guidelines on Information
+Security practices for government entities, within how many hours must a cybersecurity incident
+be reported to CERT-ln?
+  (1) 12 hours
+  (2) 6 hours
+  (3) 24 hours
+  (4) 48 hours
+  Answer: Option (2)
+
+Q.15 Match the Digital Library Projects (List-I) with their Initiators (List-11):
+List-I (Digital Library Project)	List-II (Initiator)
+A. Citebase	l. DARPA and NSF
+B. e-Scholarship Repository	11. National Center for Biotechnology Information
+C. PubMed	Ill. California Digital Library
+D.	Networked	Computer	Science	IV. University of Southampton
+Technical Reference Library (NCSTRL)
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-lil, B-l, c-IV, D-ll
+  (3) A-IV, B-lll, c-ll, D-l
+  (4) A-lil, B-lV, c-ll, D-l
+  Answer: Option (3)
+
+Q.16 Which of the following is a disadvantage specific to Pre-Coordinate systems, compared to of Post-
+coordinate systems?
+  (1) High cognitive load on the user during retrieval
+  (2) Limited flexibility in combining new concepts
+  (3) Lack of need for controlled vocabulary
+  (4) Unsuitability for printed indexes
+  Answer: Option (2)
+
+Q.17 Given below are two statements: one is labelled as Assertion A and the other as Reason R.
+Assertion A: A cross-break is a numerical tabular presentation of data usually in frequency
+or percentage, in which variables are cross-partitioned to study relationships between
+them.
+Reason R: The Categories are set up according to the research hypothesis.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (1)
+
+Q.18 AIFF (aif, aiff, aifc) file format is mainly used for
+  (1) Text, Audio and Video compressed format
+  (2) Audio and Video files
+  (3) Compressed Video files
+  (4) Audio files
+  Answer: Option (4)
+
+Q.19 Match the Sources/Databases (List-I) with their Publishers (List-11):
+List-I (Database)	List-ll (Publisher)
+A. The Serials Directory	l. EBSCO
+B. Ebrary	11. Clarivate
+C. ScienceDirect	Ill. Elsevier
+D. Current Contents Connect	IV. ProQuest
+Choose the correct answer from the options given below:
+  (1) A-ll, B-l, c-lll, D-lV
+  (2) A-ill; B-lV, c-ll, D-l
+  (3) A-I, B-lll, c-IV, D-ll
+  (4) A¯l, B¯IV, c¯lll, D¯ll
+  Answer: Option (4)
+
+Q.20 Which of the following is the time limit for providing information under the RTI Act 2005, when it
+concerns the life or liberty of a person?
+  (1) 24 hours
+  (2) 48 hours
+  (3) 15 days
+  (4) 30 days
+  Answer: Option (2)
+  Explanation: If request for information is received throughfthe CAPIO, the information may be provided within 35 days of receipt of application by the CAPIO in normal course and 48 hours plus 5 days in case the information sought concerns the life or liberty of a person.
+
+Q.21 The three components of Victor Vroom's Expectancy Theory of motivation are:
+  (1) Expectancy, Instrumentality, Valence
+  (2) Effort, Satisfaction, Motivation
+  (3) Needs, Drive, Reinforcement
+  (4) Equity, Instrumentality, Efficiency
+  Answer: Option (1)
+
+Q.22 Normal Probability Curve should be:
+  (1) Positively skewed
+  (2) Negatively skewed
+  (3) Leptokurtic skewed
+  (4) Nutrality skewed
+  Answer: Option (4)
+
+Q.23 Which part/section of Colon Classification, 6th Revised Edition, is enumerative?
+  (1) Annexure
+  (2) Rules
+  (3) Schedules of Classification
+  (4) Schedules of Classics and Sacred Books
+  Answer: Option (4)
+
+Q.24 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion A: Data must be authentic before it can be of any value in historical research, yet
+proof of authenticity does not establish its value; it must also be accurate.
+Reason R: External criticism is, therefore, referred to as lower criticism of the data.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (1)
+
+Q.25 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion	A:	Academic	Social	Networking	(ASN)	sites	are	promoting	scholarly
+communication and its facilitate community to share, connect, and collaborate both
+nationally and globally.
+Reason R: Unlike other social networking platforms, ASN sites are enhancing research
+funding opportunities for researchers.
+Scanned with OKEN Scanner
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) A is not correct but R is correct.
+  Answer: Option (2)
+
+Q.26 Match the Programming Languages in List-I with their Inventors in List-ll:
+List-I (Language)	List-II (Inventor)
+A. Perl	l. Dennis Ritchie
+B.C	11. Bjarne Stroustrup
+C. Python	Ill. Larry Wall
+IV. Guido van Rossum
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-ill, B-l, c-IV, D-ll
+  (3) A-IV, B-ll, c-lll, D-l
+  (4) A-lil, B-lV, c-ll, D-l
+  Answer: Option (2)
+
+Q.27 The Quality Trilogy Process focussing on Planning, Control, and Improvement was given by?
+  (1) W. Edwards Deming
+  (2) Philip Crosby
+  (3) Joseph Juran
+  (4) Kaoru Ishikawa
+  Answer: Option (3)
+
+Q.28 Match the ISDN standards in List-I with the correct interface description in List-ll:
+List-I (Standard)	List-II (Interface Description)
+A. Basic Rate Interface (BRI)	l. They are not part of ISDN interfaces.
+B. Primary Rate Interface (PRI)	11. An Extension of ISDN offering Asynchronous Transfer
+Mode (ATM).
+C. B-lSDN	Ill. A High capacity ISDN interface providing 23 B channels
+plus one 64kbps D channel for a total 1536 kbps.
+D.	Symmetric	DSL	Interface	IV. A standard	ISDN	interface providing two 64 kbps
+(ADSL)	and	Ultra-Advanced	channels for voices and data transmission
+Rate Interface
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-lil, B-l, c-IV, D-ll
+  (3) A-IV, B-ll, c-lll, D-l
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (4)
+
+Q.29 Who is considered the first person to propose the idea of 'Canonicalization' in the context of
+digital preservation?
+  (1) Clifford Lynch
+  (2) Kirchhoff
+  (3) Trusted Digital Repositories
+  (4) Cornell University Library
+  Answer: Option (1)
+  Explanation: Clifford Lynch (1999) is recognized as the first person to introduce the idea of canonicalization.
+
+Q.30 Match the Research Methods in List-I with their descriptions in List-ll:
+List-I (Method)	List-ll (Description)
+A. Experimental Method	l. A Detailed description of the way people believe and act in a
+particular society
+B. Ex Post Facto Method	11. Studies designed to obtain	information	concerning the
+current status of phenomena
+C. Descriptive Survey Method	Ill. Studying the effect of manipulating independent variable on
+dependent variable under appropriate controlled imposed.
+D. Ethnography	IV. Conducting a probe into casual factors on the basis of
+evidences manifested.
+l.
+Choose the correct answer from the options given below:
+  (1) A-ll, B-l, c-lll, D-lV
+  (2) A-ill, B-lV, c-ll, D-l
+  (3) A-IV, B-ll, c-lll, D-l
+  (4) A-I, B-ll, C-IV, D-lll
+  Answer: Option (2)
+
+Q.31 What is the primary objective of the Listing of Open Access Databases (LOADB)?
+A. To create a single portal of web-enabled, linked databases.
+B. To curate a collection of subscription-based database using A to Z list.
+C. To classify and categorize Open Access databases.
+D. To provide access customised Institutional Repository Database.
+E. To assess the use of Open Access Database.
+Choose the correct answer from the options given below:
+  (1) B, E only
+  (2) A, D only
+  (3) A, c only
+  (4) B, D Only
+  Answer: Option (3)
+
+Q.32 Which of the following best represents an ethical dilemma during the dissemination phase of the
+information life cycle?
+  (1) Deciding which controlled vocabulary to use during indexing.
+  (2) Choosing long-term file formats for data curation.
+  (3) Determining storage location based on cost constraints.
+  (4) Balancing open access with users' sensitive data.
+  Answer: Option (4)
+
+Q.33 Match the qualitative research terms in List-I with their descriptions in List-ll:
+List-I (Term)	List-II (Description)
+A. Intersubjectivity	l. This means occurring between or among two or more
+subjects or conscious minds.
+B. Insider/Outsider Perspective	11. The theory of how the inquiry should proceed.
+C. Participatory Action Research	Ill. Research that places a premium of the politics and power
+of knowledge production and uses
+D. Methodology	IV.	One way of thinking	about the	difference	in	the
+epistemologies of Hermeneutics and Naturalism.
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-ll, B-l, c-lll, D-lV
+  (3) A-I, B-lV, c-lll, D-ll
+  (4) A-IV, B-ll, C-l, D-lll
+  Answer: Option (3)
+
+Q.34 Which section of the Information Technology Act deals with 'Identity Theft'?
+  (1) Section 66C
+  (2) Section 66D
+  (3) Section 67
+  (4) Section 69
+  Answer: Option (1)
+
+Q.35 Match the books in List-I with their authors in List-Il:
+List-I (Book)	List-II (Author)
+A. The Changing Academic Library	l. Jose-Marie Griffiths
+B. Planning Public Library Buildings	11. Michael Budd
+c.	Introduction	to	Public	Ill. Michael Levy
+Librarianship
+D. Special Libraries	IV. Kathleen de la Pefia McCook
+Choose the correct answer from the options given below:
+  (1) A-lil, B-lV, c-l, D-ll
+  (2) A-BJ, B-l, c-ll, D-lll
+  (3) A-I, B-ll, c-lll, D-lV
+  (4) A-ll, B-lll, c-IV, D-l
+  Answer: Option (4)
+
+Q.36 Match the major GNU/Linux Operating System distributions (List-I) with their Publication/Release
+years (List-11):
+List-I (GNU/Linux based OS)	List-II (Release Year)
+A. Debian	l. 2000
+B. SUSE Linux Enterprise Server	11. 1993
+C. Ubuntu	Ill. 2003
+D. Fedora	IV. 2004
+Choose the correct answer from the options given below:
+  (1) A-ll, B-l, c-IV, D-lll
+  (2) A-lil, B-l, c-IV, D-ll
+  (3) A-IV, B-lll, c-ll, D-l
+  (4) A-lil, B-lV, c-ll, D-l
+  Answer: Option (1)
+
+Q.37 Which of the following are the features of the Qualitative Research paradigm?
+A. The	research	is concerned with	understanding the social	phenomena from the
+participant's perspective.
+B.	It seeks to establish relationships among variables and explains the causes of changes in
+measured social facts.
+C.	It is conducted in actual settings as the direct source of data and the researcher is the
+key instrument.
+D.	It is concerned with the process rather than simply with outcomes or products.
+E.	It attempts to establish universal context-free generalizations.
+Choose the correct answer from the options given below:
+  (1) C, D, E only
+  (2) A, C, D only
+  (3) A, B, conly
+  (4) B, C, D Only
+  Answer: Option (2)
+
+Q.38 In digital libraries, which strategy most effectively addresses obsolescence risk during the storage
+phase of the information life cycle?
+  (1) Implementing strict copyright checks before ingest.
+  (2) Using multiple redundant backup systems without format migration.
+  (3) Applying periodic format migration and emulation approaches.
+  (4) Restricting access to only the latest versions of digital content.
+  Answer: Option (3)
+
+Q.39 The acronym 'SLATES' used by Andrew McAfee to describe the features of Web 2.0 website is:
+  (1) Seamless, List, Augment, Tag, Effort, Syndication
+  (2) Simple, Linking, Arbitrary, Test, Extension, Syndication
+  (3) Search, Link, Authoring, Tags, Extension, Signal
+  (4) Sequence, Linking, Ability, Testable, Effortless, Signal
+  Answer: Option (3)
+  Explanation: Andrew McAfee used the acronym SLATES to refer to the following features and techniques of Web 2.0 websites: Search: Finding information through keyword search. Links: Connects information together into a "meaningful information ecosystem" using the model of the Web and Provides social tools which have less restrictions and more easy to use functionality. Authoring: The ability to create and even update content leads to the collaborative effort and work of many authors instead of a few. In the case of wikis, users have the facility of extending, undoing and redoing each other's work. Where blogs are concerned, posts and comments of individuals build up over time. Tags: Users classify content by using "tags", which are abbreviated and generally consisting of one-word descriptions. This is done to help in searching, without depending on pre-formed categories. When tags created by different users are collected within a single system, they are referred to as 'folksonomies' (that is, folk taxonomies). Extensions: This means the use of software that makes the Web an application platform as well as a document server. Some examples of this kind of software are Adobe Reader, Adobe Flash player, Microsoft Silverlight, Active X, Oracle Java, QuickTime, Windows Media, etc. Signals: When users have to be notified about changes in content, syndication technology such as RSS is used.
+
+Q.40 Jean Piaget gave a theory of Cognitive Development of Humans on the basis of his
+  (1) Fundamental Research
+  (2) Applied Research
+  (3) Evaluation Research
+  (4) Action Research
+  Answer: Option (1)
+
+Q.41 The Multicultural Library Manifesto was primarily developed by:
+  (1) ALA
+  (2) SLA
+  (3) IFLA
+  (4) UNESCO
+  Answer: Option (3)
+  Explanation: The IFLA/UNESCO Multicultural Library Manifesto Toolkit was developed by IFLA Library Services to Multicultural Populations Section (MCULTP) for the purpose of giving practical approaches on how libraries can apply the concepts contained in the Manifesto. The original draft was created in 2012. In December 2018, we finished a major review of the original English draft and have published it on our website.
+
+Q.42 The PMB Integrated Library Management System (ILMS) was launched by?
+  (1) Christopher Nolan
+  (2) Richard S. Marcus
+  (3) Francois Lemarchand
+  (4) Robert L. Kusik
+  Answer: Option (3)
+
+Q.43 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion A: Web 2.0, known as the "read-write" web, introduced interactive, collaborative
+platforms; its tools and techniques were selectively adopted by libraries, giving rise to the
+concept of Library 2.0.
+Reason R: Semantic Web is one of the important features of Web 2.0.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) A is not correct but R is correct.
+  Answer: Option (3)
+
+Q.44 When implementing RFID in libraries, which frequency band is most commonly used:
+  (1) 10.56 MHz and UHF at 780-960 MHz
+  (2) 13.56 MHz and UHF at 860-960 MHz
+  (3) 16.56 MHz and UHF at 680-760 MHz
+  (4) 32.56 MHz and UHF at 960-1020 MHz
+  Answer: Option (2)
+
+Q.45 To test the null hypothesis, a researcher uses:
+  (1) Regression Analysis
+  (2) X2 (Chi-square test)
+  (3) ANOVA
+  (4) Factorial Analysis
+  Answer: Option (2)
+
+Q.46 The ISO/IEC 27000 group of standards is primarily related to:
+  (1) Information search and retrieval standard to uphold the quality of content.
+  (2) Information Security Management.
+  (3) Environmental Management.
+  (4) Green library building and space management.
+  Answer: Option (2)
+
+Q.47 'Edanz' service is associated with which publisher?
+  (1) Wiley
+  (2) Elsevier
+  (3) Springer
+  (4) Sage
+  Answer: Option (4)
+
+Q.48 ISDN Basic Rate Interface (BRI) provides two 64 kbps B channels and one 16 kbps channel. The B
+channels are used for?
+  (1) Signaling and control information
+  (2) Error correction
+  (3) Multiplexing
+  (4) Voice and data traffic
+  Answer: Option (4)
+
+Q.49 Match the authors in List-I with their related concepts/ideas in List-ll:
+List-I (Authors)	List-Il (Concepts / Ideas)
+A. George Marcus	l. Social Organism
+B. Clifford Geertz	11. Ethnography as writing or thick description
+C. Bronislaw Malinowski	Ill. Classical ethnographic fieldwork associated with Functionalism
+D. Durkheim	IV. Multi-sited Ethnography
+Options:
+  (1) A-I, B-lV, c-ll, D-lll
+  (2) A-IV, B-ll, c-lll, D-l
+  (3) A-lil, B-l, c-IV, D-ll
+  (4) A-ll, B-lll, c-l, D-lV
+  Answer: Option (2)
+
+Q.50 Given below are two statements: one is labelled as Assertion A and the other as Reason R.
+Scanned with OKEN Scanner
+Assertion A: RSS (Really Simple Syndication) uses XML files that automatically update information
+from websites.
+Reason R: An RSS feed reader fetches these XML files and converts them into an easy-to-read
+format, showing headlines, summaries, and update notices with links back to the original articles.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) A is not correct but R is correct.
+  Answer: Option (1)
+
+Q.51 The acronym MUSTIE, used in academic libraries for weeding, stands for:
+  (1) Misleading, Ugly, Superseded, Trivial, Irrelevant, Elsewhere
+  (2) Musty, Useless, Smelly, Tom, Imperfect, Exhausted
+  (3) Misleading, Useless, Suspended, Tedious, Intricate, Expanded
+  (4) Misplaced, Unavailable, Short, Temporary, Incomplete, Expired
+  Answer: Option (1)
+  Explanation: Academic library policies addressing collection maintenance and weeding can be quite lengthy and often describe a detailed set of criteria for each format and collection area. Academic Aibraries use circulation, publication, and subject-specific data to determine binding needs and weeding processes. Academic libraries usually engage in a multi-step approval process when items are being considered for weeding. Academic libraries frequently employ a methodology for weeding such as MUSTIE (misleading, ugly, superseded, trivial, irrelevant, or obtained elsewhere) or CREW (continuous review, evaluation, and weeding).
+
+Q.52 Given below are two statements: one is labelled as Assertion A and the other as Reason R:
+Assertion A: 'POPSI' depends on classification schedules to derive terms.
+Reason R: Because it follows the same chain-building process as chain indexing.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (4)
+
+Q.53 Commercial Web Syndication can be categorized by:
+A. Mirror of the whole scientific content
+B. Business model
+C. Types of Content
+D. Purpose of content
+E. Methods for selecting distribution partners
+Choose the correct answer from the options given below:
+  (1) A, B, E only
+  (2) B, C, E only
+  (3) A, B, Conly
+  (4) A, C, D only
+  Answer: Option (2)
+
+Q.54 How many volumes did the ISt edition of the Imperial Gazetteer of India contain?
+  (1) 5 volumes
+  (2) 7 volumes
+  (3) 9 volumes
+  (4) 12 volumes
+  Answer: Option (3)
+  Explanation: The first edition of The Imperial Gazetteer of India was published in nine volumes in 1881.
+
+Q.55 Which compression protocol is considered a lossless method for bitonal images?
+  (1) LZW
+  (2) GIF
+  (3) TIFF-G4
+  (4) JPEG
+  Answer: Option (3)
+
+Q.56 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Scanned with OKEN Scanner
+Assertion A: RDF and RDFS are essential tools for building ontologies in the Semantic Web.
+Reason R: RDF provides a framework for describing resources, while RDFS extends RDF with
+vocabulary for defining classes and properties.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (1)
+
+Q.57 WAI-ARIA, the accessible web content to people with disabilities, is approved by:
+  (1) World Health Organization (WHO)
+  (2) W3C
+  (3) United Nations Convention on the Rights of Persons with Disabilities (CRPD)
+  (4) Dept. of Empowerment of Persons with Disabilities, Govt. of India
+  Answer: Option (2)
+  Explanation: WAI-ARIA, the Accessible Rich Internet Applications Suite, defines a way to make web content and web applications more accessible to people with disabilities. It especially helps with dynamic content and advanced user interface controls developed with HTML, JavaScript, and related technologies.
+
+Q.58 The CeClLL free software license agreement was initiated by?
+A. CEA (Atomic Energy Commission)
+B. CNRS (National Centre for Scientific Research)
+C. NIACL (National Institute of Advanced Computing and Logic)
+D. INRIA (National Institute for Research in Digital Science and Technology)
+E. RID (Research Institute for Development)
+Options:
+  (1) Only A, C, D
+  (2) Only A,
+  (3) Only A, B, E
+  (4) Only A,
+  Answer: Option (2)
+  Explanation: The authors of the CeClLL-C1 license are: Commissariat å l'Energie Atomique - CEA, a public scientific, technical and industrial research establishment, having its principal place of business at 25 rue Leblanc, immeuble Le Ponant D, 75015 Paris, France. Centre National de la Recherche Scientifique - CNRS, a public scientific and technological establishment, having its principal place of business at 3 rue Michel-Ange, 75794 Paris cedex 16, France. Institut National de Recherche en Informatique et en Automatique - INRIA, a public scientific and technological establishment, having its principal place of business at Domaine de Voluceau, Rocquencourt, BP 105, 78153 Le Chesnay cedex, France.
+
+Q.59 Who were the founders of 'Frontiers'?
+  (1) Lawrence Lessig and Kamila Lessig
+  (2) Henry Markram and Kamila Markram
+  (3) Kamila Shamsie and Vint Cerf
+  (4) Tim Berners-Lee and Robert Cailliau
+  Answer: Option (2)
+
+Q.60 Match the terms in List-I (Scales of Measurement) with their descriptions in List-ll:
+List-I (Term)	List-II (Description)
+A. Interval/Ratio	l. Variables containing data that have only two categories.
+B. Ordinal	11. Variables whose categories cannot be rank ordered
+C. Nominal	Ill. Variables where distances between categories are identical across the range.
+D. Dichotomous	IV. Variables whose categories can be ranked, but the distances between categ
+are not equal across the range
+Choose the correct answer from the options given below:
+  (1) A-IV, B-ll, c-l, D-lll
+  (2) A-I, B-lll, c-ll, D-lV
+  (3) A-ill, B-lV, c-ll, D-l
+  (4) A¯IV, B¯ll, c¯lll,
+  Answer: Option (3)
+
+Q.61 In which of the following methods of research, the independent variable has to be selected rather
+than manipulated?
+  (1) Descriptive Survey Method
+  (2) Ex Post Facto Method
+  (3) Experimental Method
+  (4) Exegetic Method
+  Answer: Option (2)
+
+Q.62 Which association is responsible for publishing the Library Bill of Rights?
+  (1) IFLA
+  (2) ASLIB
+  (3) CILIP
+  (4) ALA
+  Answer: Option (4)
+
+Q.63 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion A: Performance measurement in libraries is limited to cost accounting and does not
+assess progress towards goals or user impact.
+Reason R: Evaluation in libraries judges the worth/utility of services for target users and helps
+improve efficiency, quality, timeliness, and productivity relative to costs.
+Choose the correct answer from the options given below:
+  (1) Both A and R are correct, and R is the correct explanation of A.
+  (2) Both A and R are correct, but R is NOT the correct explanation of A.
+  (3) Ais correct but R is not correct.
+  (4) Ais not correct but R is correct.
+  Answer: Option (4)
+
+Q.64 e-Granthalaya 4.0 was developed using an ASP.NET 4.0 front-end with AJAX, JQUERY , and JSON and at back-end.
+  (1) MySQL
+  (2) PostgreSQL
+  (3) MS-SQL
+  (4) SQLite
+  Answer: Option (2)
+  Explanation: Correct answer: PostgreSQL
+e-Granthalaya 4.0, developed by the National Informatics Centre (NIC), uses an ASP.NET 4.0 front-end with AJAX, jQuery, and JSON, paired with PostgreSQL as its back-end relational database.
+
+Q.65 Arrange the following key Citation Indexes of Web of Science in their chronological order of introduction:
+A. Science Citation Index (SCI)
+B. Science Citation Index Expanded (SCIE)
+C. Arts & Humanities Citation Index (AHCI)
+D. Social Sciences Citation Index (SSCI)
+E. Emerging Sources Citation Index (ESCI)
+Choose the correct answer from the options given below:
+  (1) A, C, B, E, D
+  (2) B, E, D, A, C
+  (3) D, C, B, A, E
+  (4) A, D, C, B, E
+  Answer: Option (4)
+  Explanation: Correct sequence: A → D → C → B → E
+Web of Science citation indexes were introduced in this chronological order: Science Citation Index (SCI, 1964) → Social Sciences Citation Index (SSCI, 1973) → Arts & Humanities Citation Index (AHCI, 1975) → Science Citation Index Expanded (SCIE) → Emerging Sources Citation Index (ESCI, 2015).
+
+Q.66 Match Discipline (List I) with their contribution (List II) to Information Science
+List I (Discipline) List II (Explanation)
+A. Cognitive Psychology I. Information theory and transmission mod-
+els
+B. Communication Engineering II. User-centred design and usability
+C. Linguistics III. Information-seeking behaviour models
+D. Human-Computer Interaction IV . Natural language processing and indexing
+Choose the correct answer from the options given below:
+  (1) A-I, B-III, C-II, D-IV
+  (2) A-II, B-I, C-III, D-IV
+  (3) A-III, B-I, C-IV , D-II
+  (4) A-II, B-IV , C-I, D-III
+  Answer: Option (3)
+  Explanation: Correct match: A-III, B-I, C-IV, D-II
+•
+Cognitive Psychology (III):
+Information-seeking behaviour models.
+•
+Communication Engineering (I):
+Information theory and transmission models.
+•
+Linguistics (IV):
+Natural language processing and indexing.
+•
+Human-Computer Interaction (II):
+User-centred design and usability.
+
+Q.67 Arrange the following digital repositories in order of their establishment:
+A. Science Open
+B. NDLTD (Networked Digital Library of Theses and Dissertations)
+C. SSRN (Social Science Research Network)
+D. HathiTrust Digital Library
+E. DOAJ (Directory of Open Access Journals)
+Choose the correct answer from the options given below:
+  (1) B, A, E, C, D
+  (2) C, B, E, D, A
+  (3) C, E, B, A, D
+  (4) E, C, D, A, B
+  Answer: Option (2)
+  Explanation: Correct sequence: C → B → E → D → A
+1. SSRN (C) – 1994
+2. NDLTD (B) – 1996
+3. DOAJ (E) – 2003
+4. HathiTrust Digital Library (D) – 2008
+5. ScienceOpen (A) – 2013
+
+Q.68 Match the Digital Library Projects in List-I with their Initiators in List-II.
+A Citebase I DARPA and NSF
+B eScholarship Repository II NCBI
+C PubMed III California Digital Library
+D NCSTRL IV Southampton University
+  (1) A-I, B-II, C-III, D-IV
+  (2) A-II, B-I, C-IV, D-III
+  (3) A-IV, B-III, C-II, D-I
+  (4) A-III, B-IV, C-I, D-II
+  Answer: Option (3)
+  Explanation: Correct match: A-IV, B-III, C-II, D-I
+•
+Citebase (IV):
+Southampton University
+•
+eScholarship Repository (III):
+California Digital Library
+•
+PubMed (II):
+NCBI
+•
+NCSTRL (I):
+DARPA and NSF
+
+Q.69 Arrange the following stages of the reference interview in the correct sequence.
+A. Discussing and Clarifying the Question
+B. Establishing Rapport with the User
+C. Developing Strategy for Successful Search
+D. Finding the Information and Evaluating it
+E. Follow up
+Choose the correct answer from the options given below:
+  (1) A, B, C, D, E
+  (2) B, A, D, C, E
+  (3) B, A, C, D, E
+  (4) B, C, A, D, E
+  Answer: Option (3)
+  Explanation: Correct sequence: B → A → C → D → E
+A reference interview progresses from establishing rapport with the user (B) → discussing and clarifying the question (A) → developing a search strategy (C) → finding and evaluating information (D) → following up to confirm satisfaction (E).
+
+Q.70 Match the Semantic Web Technologies in List-I with their respective purpose in List-II.
+A RDF I Ontology Definition Language
+B RDFS II Resource Description Framework
+C OWL III Query Language for RDF
+D SPARQL IV Schema Definition for RDF
+  (1) A-II, B-IV, C-I, D-III
+  (2) A-IV, B-II, C-III, D-I
+  (3) A-II, B-I, C-IV, D-III
+  (4) A-III, B-IV, C-I, D-II
+  Answer: Option (1)
+  Explanation: Correct match: A-II, B-IV, C-I, D-III
+•
+RDF (II):
+Resource Description Framework
+•
+RDFS (IV):
+Schema Definition for RDF
+•
+OWL (I):
+Ontology Definition Language
+•
+SPARQL (III):
+Query Language for RDF
+
+Q.71 Within the context of HTTP, which statement most accurately reflects the analytical distinction between cookies and cache?
+  (1) Cookies primarily enhance network performance, whereas cache is responsible for enforcing authentication.
+  (2) Cookies are designed to store client-specific information, whereas cache retains reusable server responses.
+  (3) Both cookies and cache serve the primary function of ensuring data confidentiality during transmission.
+  (4) Cache is exclusively generated by the user, whereas cookies are exclusively generated by the server.
+  Answer: Option (2)
+  Explanation: Correct answer: Cookies are designed to store client-specific information, whereas cache retains reusable server responses.
+In HTTP, cookies store client-specific state (such as session IDs and user preferences), whereas web caches store reusable copies of server responses (pages, images, scripts) to reduce latency and server load.
+
+Q.72 How many V olumes did the 1st edition of the Imperial Gazetteer of India contain?
+  (1) 5 volumes
+  (2) 7 volumes
+  (3) 9 volumes
+  (4) 12 volumes
+  Answer: Option (3)
+  Explanation: Correct answer: 9 volumes
+The first edition of
+The Imperial Gazetteer of India
+, compiled by Sir William Wilson Hunter and published in 1881, comprised 9 volumes.
+
+Q.73 Arrange the following steps of Chain Indexing in their correct sequence:
+A. Select links and isolates from the chain
+B. Derive the chain of terms from the class number
+C. Identify the class number of the document
+D. Arrange the headings in alphabetical order for the index
+E. Prepare subject heading entries (Main, Subordinate, Coordinate)
+Choose the correct answer from the options given below:
+  (1) D, A, E, C, B
+  (2) C, A, B, D, E
+  (3) C, B, A, E, D
+  (4) B, C, A, D, E
+  Answer: Option (3)
+  Explanation: Correct sequence: C → B → A → E → D
+In Ranganathan's Chain Indexing procedure: identify the class number (C) → derive the chain of terms (B) → select sought/unsought links and isolates (A) → prepare subject heading entries (E) → arrange the headings alphabetically (D).
+
+Q.74 Arrange Ranganathan’s five fundamental canons of classification in logical sequence of application:
+A. Canon of Differentiation
+B. Canon of Ascertainability
+C. Canon of Consistency
+D. Canon of Relevance
+E. Canon of Permanence
+  (1) A, D, B, E, C
+  (2) B, D, A, C, E
+  (3) A, B, D, E, C
+  (4) D, A, B, C, E
+  Answer: Option (1)
+  Explanation: Correct sequence: A → D → B → E → C
+Following S.R. Ranganathan's
+Prolegomena to Library Classification
+(3rd ed., Sections 131–137): Canon of Differentiation (A) → Canon of Relevance (D) → Canon of Ascertainability (B) → Canon of Permanence (E) → Canon of Consistency (C).
+Note: This question was originally dropped by NTA; options and the Prolegomena sequence have been added here.
+
+Q.75 Arrange the following character representation standards in chronological order:
+A. Unicode
+B. ASCII
+C. ISCII
+D. EBCDIC
+E. Extended ASCII
+Choose the correct answer from the options given below:
+  (1) B, D, E, C, A
+  (2) B, C, D, A, E
+  (3) A, D, C, E, B
+  (4) C, B, D, E, A
+  Answer: Option (1)
+  Explanation: Correct sequence: B → D → E → C → A
+1. ASCII – 1963 (initial standard)
+2. EBCDIC – 1964
+3. Extended ASCII – 1981
+4. ISCII – 1988
+5. Unicode – 1991
+Note: This question was originally dropped by NTA due to overlapping development years for ASCII (1963–1967) and EBCDIC (1964).
+
+Q.76 is recognized as the first person to introduce the idea of canonicalization.
+  (1) Clifford Lynch
+  (2) Kirchhoff
+  (3) Trusted Digital Repositories (TDR)
+  (4) Cornell University Library
+  Answer: Option (1)
+  Explanation: Correct answer: Clifford Lynch
+Clifford Lynch introduced the concept of canonicalization in digital libraries and information retrieval, referring to converting data into a standard canonical form to ensure consistency and verification.
+
+Q.77 Arrange the steps of the scientific research process in their most logical and systematic order:
+A. Formulation of testable hypotheses based on research gaps
+B. Conducting a comprehensive literature review to understand the back-
+ground
+C. Preparing and presenting the research report with findings and recom-
+mendations
+D. Defining the research problem clearly and precisely
+E. Collecting high-quality data according to the research design
+Choose the correct answer from the options given below:
+  (1) D, B, A, E, C
+  (2) B, C, D, E, A
+  (3) D, C, B, A, E
+  (4) A, D, E, C, B
+  Answer: Option (1)
+  Explanation: Correct sequence: D → B → A → E → C
+1. Define the research problem clearly (D)
+2. Conduct a comprehensive literature review (B)
+3. Formulate testable hypotheses (A)
+4. Collect high-quality data (E)
+5. Prepare and present the research report (C)
+
+Q.78 Arrange the following ISBN elements in their correct sequence:
+A. Registrant element
+B. Prefix element
+C. Check digit
+D. Publication element
+E. Registration group element
+Choose the correct answer from the options given below:
+  (1) B, E, D, A, C
+  (2) B, A, E, D, C
+  (3) E, B, A, D, C
+  (4) B, E, A, D, C
+  Answer: Option (4)
+  Explanation: Correct sequence: B → E → A → D → C
+A 13-digit ISBN consists of five elements in order: Prefix element (978 or 979) (B) → Registration group element (E) → Registrant element (A) → Publication element (D) → Check digit (C).
+
+Q.79 DRIDE (Digital Repository of Information and Data for Evolution) advocates for community-adopted standards for metadata
+and persistent identifiers in concert with:
+A. DataCite
+B. ORCID
+C. ROR
+D. arXiv
+E. Funder Registry
+  (1) A, C, E only
+  (2) A, B, D only
+  (3) B, C, E only
+  (4) A, D, E only
+  Answer: Option (1)
+  Explanation: Correct answer: A, C, E only
+DRIDE advocates community-adopted metadata and persistent identifier standards alongside DataCite (A), ROR (Research Organization Registry) (C), and Funder Registry (E).
+
+Q.80 In the context of Change Management, arrange the 5 Stages of Grief introduced by Dr. Elisabeth Kübler-Ross in 1969 in
+correct order:
+A. Depression
+B. Denial
+C. Acceptance
+D. Anger
+E. Bargaining
+Choose the correct answer from the options given below:
+  (1) B, D, E, A, C
+  (2) B, E, D, C, A
+  (3) A, B, C, D, E
+  (4) B, D, A, E, C
+  Answer: Option (1)
+  Explanation: Correct sequence: B → D → E → A → C
+Dr. Elisabeth Kübler-Ross's five stages of grief (1969), widely adapted in change management, proceed in the order: Denial (B) → Anger (D) → Bargaining (E) → Depression (A) → Acceptance (C).
+
+Q.81 Match the terms in List I with descriptions in List II
+LIST-I (Terms) LIST-II (Descriptions)
+A. Experimental method I. A detailed description of the way people
+believe and act in a particular society
+B. Ex-post facto method II. Studies designed to obtain information con-
+cerning the current status of phenomena
+C. Descriptive survey method III. Studying the effect of manipulating inde-
+pendent variable on dependent variable un-
+der appropriate control
+D. Ethnographic method IV . Conducting a probe into causal factors on
+the basis of evidences manifested
+Choose the correct answer from the options given below:
+  (1) A-II, B-I, C-III, D-IV
+  (2) A-III, B-IV , C-I, D-II
+  (3) A-IV , B-II, C-III, D-I
+  (4) A-I, B-II, C-IV , D-III
+  Answer: Option (2)
+  Explanation: Correct match: A-III, B-IV, C-II, D-I
+•
+Experimental method (III):
+Manipulating an independent variable to observe its effect on a dependent variable under controlled conditions.
+•
+Ex-post facto method (IV):
+Probing causal factors based on evidence after events have occurred.
+•
+Descriptive survey method (II):
+Obtaining information on the current status of phenomena.
+•
+Ethnographic method (I):
+Describing how people believe and act in a particular society.
+
+Q.82 Match the Databases (List I) with their Year of establishment (List II)
+LIST-I (Items)
+: A. JSTOR (Launch), B. JISC, C. ORBICOM, D. ERIC
+LIST-II (Year)
+: I. 1992, II. 1995, III. 1993, IV. 1966
+Choose the correct answer from the options given below:
+  (1) A-I, B-II, C-III, D-IV
+  (2) A-II, B-III, C-I, D-IV
+  (3) A-II, B-IV, C-I, D-III
+  (4) A-I, B-II, C-IV, D-III
+  Answer: Option (2)
+  Explanation: Correct match: A-II, B-III, C-I, D-IV
+JSTOR was launched in 1995 (A-II), JISC was established in 1993 (B-III), ORBICOM in 1992 (C-I), and ERIC in 1966 (D-IV).
+Note: This question was originally dropped by NTA due to mismatched years (1950 and 1996) and a duplicate option; the List II years and Option 2 have been corrected here.
+
+Q.83 Arrange the following major committees/commissions according to their chronological order of establishment:
+A. Sankaran Committee on Health Science Libraries
+B. UGC Library Committee (Ranganathan)
+C. Advisory Committee for Libraries (Sinha Committee)
+D. D.P. Chattopadhyaya Committee on NAPLIS
+E. Bhore Committee on Medical Libraries
+Choose the correct answer from the options given below:
+  (1) C, E, B, F, D
+  (2) D, A, C, E, B
+  (3) E, B, C, A, D
+  (4) C, A, B, E, D
+  Answer: Option (3)
+  Explanation: Correct sequence: E → B → C → A → D
+1. Bhore Committee on Medical Libraries (E) – 1946
+2. UGC Library Committee, Ranganathan (B) – 1957
+3. Advisory Committee for Libraries, Sinha Committee (C) – 1958
+4. Sankaran Committee on Health Science Libraries (A) – 1975
+5. D.P. Chattopadhyaya Committee on NAPLIS (D) – 1985
+
+Q.84 What encoding schemes does Unicode use to represent characters?
+A. UTF-8
+B. UTF-16
+C. UTF-32
+D. UTF-64
+E. UTF-128
+Choose the correct answer from the options given below:
+  (1) A, B only
+  (2) A, B, C only
+  (3) A, B, D, E only
+  (4) B, C, D, E only
+  Answer: Option (2)
+  Explanation: Correct answer: A, B, C only
+The Unicode Standard defines three official UTF encoding schemes: UTF-8 (variable-length, 1–4 bytes), UTF-16 (2 or 4 bytes), and UTF-32 (fixed 4 bytes). UTF-64 and UTF-128 do not exist.
+
+Q.85 Match the Source List-I (Databases) with Publisher in List-II.
+A The Serials Directory I EBSCO
+B Ebrary II Clarivate
+C ScienceDirect III Elsevier
+D Current Contents Connect IV ProQuest
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-I, B-III, C-IV, D-II
+  (3) A-IV, B-I, C-III, D-II
+  (4) A-I, B-IV, C-III, D-II
+  Answer: Option (4)
+  Explanation: Correct match: A-I, B-IV, C-III, D-II
+•
+The Serials Directory (I):
+EBSCO
+•
+Ebrary (IV):
+ProQuest
+•
+ScienceDirect (III):
+Elsevier
+•
+Current Contents Connect (II):
+Clarivate
+
+Q.86 In a client-server digital library architecture, what is a key function of the server?
+  (1) Controlling access to information, retrieving it, and sending it to the client.
+  (2) Analyse and display the information retrieved from the client.
+  (3) Requesting and receiving information from the client.
+  (4) All data processing on the client’s local machine.
+  Answer: Option (1)
+  Explanation: Correct answer: Controlling access to information, retrieving it, and sending it to the client.
+In a client-server digital library architecture, the server manages databases, enforces access control, processes queries, and delivers retrieved resources to the client.
+
+Q.87 As per Colon Classification, which of the following Main Classes have only Levels and No Rounds?
+  (1) B – Mathematics, P – Linguistics, Z – Law
+  (2) C – Physics, J – Agriculture, X – Economics
+  (3) z – Generalia, O – Literature, Z – Law
+  (4) z – Library Science, E – Engineering, I – Botany
+  Answer: Option (3)
+  Explanation: Correct answer: z – Generalia, O – Literature, Z – Law
+In Colon Classification, the main classes z (Generalia), O (Literature), and Z (Law) exhibit Levels of Personality facets without Rounds.
+
+Q.88 Arrange these technologies by their reading range capability (shortest to longest):
+A. Barcode
+B. QR Code
+C. NFC
+D. RFID
+E. Biometric Scanner
+Choose the correct answer from the options given below:
+  (1) E, A, B, C, D
+  (2) C, A, E, D, B
+  (3) E, B, A, D, C
+  (4) A, E, C, D, B
+  Answer: Option (1)
+  Explanation: Correct sequence: E → A → B → C → D
+Arranged from shortest to longest reading range: Biometric Scanner (direct contact/immediate proximity) → Barcode (short optical scan) → QR Code (slightly longer optical scan) → NFC (a few centimetres) → RFID (several centimetres up to many metres).
+
+Q.89 Arrange the following Open Access Initiatives/Policy Statements according to the year of their adoption/declaration at
+international level:
+A. The Coalition of Open Access Policy Institutions
+B. The Berlin Declaration on Open Access to Knowledge in the Sciences
+and Humanities
+C. The Budapest Open Access Initiative
+D. Scholarly Publishing and Academic Resources Coalition (SPARC)
+E. Scottish Open Education Declaration
+Choose the correct answer from the options given below:
+  (1) A, D, C, E, B
+  (2) D, C, B, A, E
+  (3) C, A, D, E, B
+  (4) C, D, E, B, A
+  Answer: Option (2)
+  Explanation: Correct sequence: D → C → B → A → E
+1. SPARC (D) – 1998
+2. Budapest Open Access Initiative (C) – 2002
+3. Berlin Declaration (B) – 2003
+4. Coalition of Open Access Policy Institutions (A) – 2006
+5. Scottish Open Education Declaration (E) – 2016
+
+Q.90 Arrange the following Six Sigma stages in the correct sequence:
+A. Control
+B. Measure
+C. Define
+D. Improve
+E. Analyse
+Choose the correct answer from the options given below:
+  (1) B, C, A, E, D
+  (2) A, E, B, D, C
+  (3) C, B, E, D, A
+  (4) C, D, B, A, E
+  Answer: Option (3)
+  Explanation: Correct sequence: C → B → E → D → A
+Six Sigma's DMAIC framework follows five sequential phases: Define (C) → Measure (B) → Analyse (E) → Improve (D) → Control (A).
+
+Q.91 Match the List I (Health Information Products, Standards and Services) offered by the National Library of Medicine, USA
+with List II (Description)
+LIST-I LIST-II (Description)
+A. UMLS I. Provides normalised names for clinical
+drugs
+B. VSAC II. A set of files and software that brings to-
+gether many health and biomedical stan-
+dards
+C. RxNorm III. One of a suite of designated standards for
+the electronic exchange of clinical health
+information
+D. SNOMED CT IV . A repository and authoring tool for standard
+lists of codes and terms from biomedical
+vocabularies
+Choose the correct answer from the options given below:
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-IV , B-III, C-II, D-I
+  (3) A-II, B-IV , C-I, D-III
+  (4) A-III, B-IV , C-II, D-I
+  Answer: Option (3)
+  Explanation: Correct match: A-II, B-IV, C-I, D-III
+•
+UMLS (II):
+Files and software bringing together health and biomedical standards.
+•
+VSAC (IV):
+Value Set Authority Center—repository and authoring tool for standard clinical code lists.
+•
+RxNorm (I):
+Normalized names for clinical drugs.
+•
+SNOMED CT (III):
+Designated standard for electronic exchange of clinical health information.
+
+Q.92 Arrange the following steps of the software development lifecycle in logical sequence:
+A. Testing and debugging
+B. System Design
+C. Requirements Analysis
+D. Implementation/Coding
+E. Maintenance
+Choose the correct answer from the options given below:
+  (1) B, C, A, D, E
+  (2) C, A, B, D, E
+  (3) A, E, C, D, B
+  (4) C, B, D, A, E
+  Answer: Option (4)
+  Explanation: Correct sequence: C → B → D → A → E
+In the standard Software Development Lifecycle (SDLC): Requirements Analysis (C) → System Design (B) → Implementation/Coding (D) → Testing and Debugging (A) → Maintenance (E).
+
+Q.93 Arrange the steps in producing rotated entries in PRECIS correctly:
+A. Generate secondary entries by rotating the lead term
+B. Maintain original word order in all entries
+C. Display entries in alphabetical order
+D. Choose main entry based on role indicator
+E. Link rotated entries back to the main entry
+Choose the correct answer from the options given below:
+  (1) B, A, C, E, D
+  (2) C, D, A, B, E
+  (3) D, E, B, A, C
+  (4) D, B, A, E, C
+  Answer: Option (4)
+  Explanation: Correct sequence: D → B → A → E → C
+In PRECIS indexing: choose the main entry based on role indicators (D) → maintain original word order (B) → generate secondary entries by rotating the lead term (A) → link rotated entries back to the main entry (E) → display entries alphabetically (C).
+
+Q.94 Match the Authors (List I) with the Concepts/Ideas associated (List II)
+LIST-I (Authors) LIST-II (Concepts/Ideas)
+A. George Marcus I. Social organism
+B. Clifford Geertz II. Ethnography as writing or thick description
+C. Bronislaw Malinowski III. Ethnographic fieldwork associated with par-
+ticipant observation
+D. Durkheim IV . Multi-sited ethnography
+Choose the correct answer from the options given below:
+  (1) A-I, B-IV , C-II, D-III
+  (2) A-IV , B-II, C-III, D-I
+  (3) A-III, B-I, C-IV , D-II
+  (4) A-II, B-III, C-I, D-IV
+  Answer: Option (2)
+  Explanation: Correct match: A-IV, B-II, C-III, D-I
+•
+George Marcus (IV):
+Multi-sited ethnography.
+•
+Clifford Geertz (II):
+Ethnography as writing or 'thick description.'
+•
+Bronislaw Malinowski (III):
+Ethnographic fieldwork with participant observation.
+•
+Émile Durkheim (I):
+Society conceptualized as a social organism.
+
+Q.95 The United Nations Convention on the Rights of People with Disabilities (CRPD) came into force in
+  (1) May 2006
+  (2) December 2007
+  (3) May 2008
+  (4) December 2008
+  Answer: Option (3)
+  Explanation: Correct answer: May 2008
+The United Nations Convention on the Rights of Persons with Disabilities (CRPD) was adopted in December 2006, opened for signature in March 2007, and entered into force on May 3, 2008.
+
+Q.96 Using an appropriate Parametric Test in a research project, the researcher finds evidence to reject the Null Hypothesis. In
+doing so, is likely to happen.
+  (1) Alpha Error
+  (2) Beta Error
+  (3) Sampling error
+  (4) Non-responsive error
+  Answer: Option (1)
+  Explanation: Correct answer: Alpha Error
+Rejecting the Null Hypothesis when it is actually true is a Type I (Alpha) Error. Failing to reject a false Null Hypothesis is a Type II (Beta) Error.
+
+[PASSAGE]
+Artificial Intelligence (AI) has reshaped information retrieval in libraries by enabling faster, more accurate, and context-aware access to resources. Traditional systems relied heavily on Boolean logic, keyword matching, and subject indexing, often demanding strong search skills. In contrast, AI-driven tools use Natural Language Processing (NLP), Machine Learning (ML), and semantic search to interpret user intent and retrieve results that match the user’s context. For instance, instead of listing thousands of items for a term like “digital preservation,” AI systems can identify whether the user needs theoretical insights, technological solutions, or case studies and prioritise accordingly.
+Chatbots and Virtual Reference Services (VRS) represent another major advancement. Earlier reference services were limited by staff availability and slower response times. AI-enabled chatbots now provide 24/7 scalable support, assisting users with catalogue navigation, database searching, and citation queries. Enhanced VRS also include voice-enabled interaction, multilingual help, and links to institutional repositories and e-learning platforms, expanding access for remote and diverse users.
+However, AI adoption introduces challenges. Ethical concerns include data privacy, dependence on automated systems, and algorithmic bias, which may unintentionally suppress unconventional research areas if tools are trained on mainstream datasets. Additionally, chatbots, despite their efficiency, cannot replicate human empathy, judgement, or critical thinking, making a hybrid approach that blends AI with human expertise the most sustainable model.
+For LIS professionals, integrating AI demands new competencies. Librarians must develop skills in digital ethics, algorithmic transparency, and data analytics while ensuring that AI tools are critically assessed. Their role increasingly includes evaluating AI systems to ensure they align with educational goals, rather than purely commercial interests. Balancing human expertise with AI capabilities remains central to ensuring equitable and meaningful access.
+
+Q.97 According to the passage, Chatbots cannot replicate which essential human quality?
+  (1) Empathy and contextual judgement
+  (2) Speed in answering questions
+  (3) Skill in citation formatting
+  (4) Ability to cross-search databases
+  Answer: Option (1)
+  Explanation: Correct answer: Empathy and contextual judgement
+The passage notes that although AI chatbots offer 24/7 efficiency, they cannot replicate human empathy, judgement, or critical thinking.
+
+Q.98 Which scenario illustrates a potential ethical risk of AI-driven retrieval in libraries?
+  (1) Increase in subscription cost.
+  (2) Algorithm bias suppressing unconventional research.
+  (3) A user choosing between ILMS and Web Content.
+  (4) Difficulty in cataloging AI tools.
+  Answer: Option (2)
+  Explanation: Correct answer: Algorithm bias suppressing unconventional research.
+The passage explicitly warns that AI tools trained predominantly on mainstream datasets can exhibit algorithmic bias, unintentionally suppressing unconventional or minority research areas.
+
+Q.99 According to the passage, what is the primary advantage of Chatbots in library services?
+  (1) They provide empathetic human-like interaction.
+  (2) Ability to create new digital resources.
+  (3) They offer 24/7 support and scalable access.
+  (4) Automatic correction of cataloging errors.
+  Answer: Option (3)
+  Explanation: Correct answer: They offer 24/7 support and scalable access.
+According to the passage, AI-enabled chatbots overcome earlier staff-availability and response-time limits by providing round-the-clock (24/7), scalable reference support.
+
+Q.100 What key responsibility of librarians is emphasized in relation to AI tools?
+  (1) Designing all AI algorithms personally.
+  (2) Reducing collections to fit digital needs.
+  (3) Evaluating AI tools for educational alignment.
+  (4) Ensuring vendors follow commercial interests.
+  Answer: Option (3)
+  Explanation: Correct answer: Evaluating AI tools for educational alignment.
+The passage emphasizes that librarians must critically evaluate AI systems to ensure they align with educational goals rather than purely commercial interests.
+
+Q.101 What approach does the passage consider most sustainable for library services?
+  (1) Full automation replacing staff.
+  (2) Outsourcing all technical operations.
+  (3) Maintaining only human reference desk.
+  (4) Blending AI tools with human expertise.
+  Answer: Option (4)
+  Explanation: Correct answer: Blending AI tools with human expertise.
+The passage concludes that a hybrid model combining AI efficiency and scalability with human empathy, judgement, and critical thinking is the most sustainable approach.
+
+[PASSAGE]
+In the 21st century, Information Literacy (IL) has expanded from basic library search skills to a broad framework essential for academic success, research integrity, and lifelong learning. UNESCO defines IL as the ability to recognise when information is needed and to locate, evaluate, and use information effectively. This foundational cycle remains relevant even as IL now incorporates media, digital, and data literacies, reflecting the interconnected nature of today’s information environment.
+The Association of College and Research Libraries (ACRL) reshaped IL through its Framework for Information Literacy in Higher Education (2015). Moving beyond rigid “standards,” it introduced six conceptual “frames,” such as “Authority is Constructed and Contextual” and “Searching as Strategic Exploration.” These frames encourage deeper critical engagement with information sources and help learners navigate challenges like misinformation, disinformation, and algorithmic bias.
+IL intersects closely with media literacy, which promotes the critical evaluation of messages across media platforms; digital literacy, which emphasises effective use of digital tools; and data literacy, which focuses on interpreting, analysing, and ethically using data. Together, these literacies enable learners to question credibility, context, and potential manipulation. Ethics remains central to IL. Issues such as plagiarism, improper attribution, and misuse of data highlight the need for students to understand citation practices and intellectual property rights. Librarians play a key instructional role, designing IL programs that balance technical skills with responsible scholarship.
+IL education increasingly interacts with AI. Tools like ChatGPT and AI-driven discovery systems support research but also raise concerns about accuracy and transparency. Librarians must therefore help students critically evaluate AI outputs, verify information, and distinguish between authoritative sources and machine-generated content, placing IL at the forefront of human–AI collaboration.
+
+Q.102 Why does the integration of AI tools like ChatGPT into Information Literacy (IL) education require a shift in librarians’ roles?
+  (1) Because librarians must teach students to critically assess AI outputs rather than accept them at face value.
+  (2) Because AI tools fully replace traditional reference services.
+  (3) Because AI tools guarantee accuracy and remove the need for source verification.
+  (4) Because students can now rely exclusively on machine-generated summaries.
+  Answer: Option (1)
+  Explanation: Correct answer: Because librarians must teach students to critically assess AI outputs rather than accept them at face value.
+Since AI tools raise concerns about accuracy and transparency, librarians must guide learners to verify AI outputs and distinguish authoritative sources from machine-generated content.
+
+Q.103 Why is UNESCO’s definition of Information Literacy (IL) still relevant despite the rise of media and data literacies?
+  (1) It prioritises cataloguing over critical thinking skills.
+  (2) It provides a universal cycle of recognizing, locating, evaluating, and using information.
+  (3) It restricts IL to physical library contexts only.
+  (4) It discourages integration with other forms of literacy.
+  Answer: Option (2)
+  Explanation: Correct answer: It provides a universal cycle of recognizing, locating, evaluating, and using information.
+UNESCO's foundational cycle—recognizing information needs and locating, evaluating, and using information effectively—remains relevant even as Information Literacy expands to include media, digital, and data literacies.
+
+Q.104 According to the passage, how has the scope of Information Literacy evolved in the digital age?
+  (1) It now integrates media, digital, and data literacies.
+  (2) It remains limited to library catalogue search skills.
+  (3) It only concerns citation management.
+  (4) It is replaced entirely by AI literacy.
+  Answer: Option (1)
+  Explanation: Correct answer: It now integrates media, digital, and data literacies.
+The passage explains that Information Literacy has evolved beyond basic library search skills to incorporate media literacy, digital literacy, and data literacy.
+
+Q.105 What major shift did the ACRL Framework introduce?
+  (1) Prescribed rules for using catalogues.
+  (2) A checklist for skill acquisition.
+  (3) More focus on hardware tools in libraries.
+  (4) Conceptual framework replacing rigid standards.
+  Answer: Option (4)
+  Explanation: Correct answer: Conceptual framework replacing rigid standards.
+In 2015, ACRL shifted from rigid competency standards to a flexible conceptual framework built around six frames, encouraging deeper critical engagement.
+
+Q.106 Why is Data Literacy (DL) considered a crucial complement to Information Literacy (IL) today?
+  (1) DL ensures exclusive use of quantitative data in decision-making.
+  (2) DL trains users to ethically interpret and analyse data for credibility and bias.
+  (3) DL eliminates the need for evaluating sources of information.
+  (4) DL focuses only on automating data collection processes.
+  Answer: Option (2)
+  Explanation: Correct answer: DL trains users to ethically interpret and analyse data for credibility and bias.
+Data Literacy complements Information Literacy by equipping learners to interpret, analyse, and ethically use data while questioning credibility and potential manipulation.
+

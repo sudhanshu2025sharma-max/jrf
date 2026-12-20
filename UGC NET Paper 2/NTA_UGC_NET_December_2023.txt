@@ -1,0 +1,1005 @@
+NTA UGC NET December 2023 — Complete Combined Question Paper (107 Questions)
+========================================================================
+
+Q.1 Which of the following is also called "Cardinal Scale"?
+  (1) Nominal Scale
+  (2) Ordinal Scale
+  (3) Interval Scale
+  (4) Ratio Scale
+  Answer: Option (3)
+  Explanation: The interval or cardinal scale has equal units of measurement, thus making it possible to interpret not only the order of scale scores but also the distance between them.
+
+Q.2 Job description implies the recording of the following data concerning each job analysed.
+(A) Fixing the money value of job and comparing one job with another
+(B) Principal duties to be performed and responsibilities involved are outlined
+(C) Requisite materials, equipments, machinery and tools etc are listed
+(D) Conditions of work it surroundings the time of work etc. are stated
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (C), (D) only
+  (3) (A), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (2)
+
+Q.3 Which of the following is not a non-documentary source of information?
+  (1) Database vendors
+  (2) Extension workers
+  (3) Product bulletins
+  (4) Internet
+  Answer: Option (3)
+  Explanation: Non-documentary sources of information are those sources which are not recorded in any form. Under this category come: i) Humans, ii) Organisations, iii) Mass media other than print media, and iv) Cyber media. ﻿Reference: https://egyankosh.ac.in/bitstream/123456789/59867/1/Categories%200f%201nformation%20
+
+Q.4 is the process of devising the mechanism through which the efforts of the
+people are directed and coordinated towards goal achievement.
+  (1) Staffing
+  (2) Leading
+  (3) Controlling
+  (4) organising
+  Answer: Option (4)
+
+Q.5 Which of the following holds good with geographical sources?
+(A) Meriam Webster's Geographical dictionary was first published in 1949
+(B) Volume I of Gazetteer of India is titled as 'Country and People'.
+(C) Rand McNally has published 'The New International Atlas
+(D) Fodors Essential India is an atlas
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (A), (C), (D) only
+  (3) (B), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (1)
+
+Q.6 Match List-I with List - 11
+List-I Purpose	List 11 Type of Portal
+  (1) Platform that focuses on the client through personalised access (l) Information Portal point
+  (2) For use within the company or organization (11) E-Commerce Portal
+  (3) Through which marketing can be promoted (Ill) Customer Portal
+  (4) Provides type of specialized information (IV) Corporate Portal Choose the correct answer from the options given below: (3) (C)-OV), (4) (B)-(IV), (C)-(ll), (D)-(l)
+  Answer: Option (4)
+
+Q.7 Direct methods for user education are:
+(A) Orientation courses and lectures
+(B) Conducting Library tours
+(C) Reader-Librarian dialogue while rendering the reference service
+(D) Audio-visual modules kept online
+(E) Informal meetings at educational or cultural functions
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) and (D) only
+  (2) (A), (B), (C) and (E) only
+  (3) (B), (C), (D) and (E) only
+  (4) (A), (C), (D) and (E) only
+  Answer: Option (2)
+
+Q.8 Which of the following are the characteristics of primary sources?
+(A) Represent a researcher's perspective
+(B) Document events, people and viewpoint of particular time
+(C) Widely scattered
+(D) Reproduction of primary sources remain least important
+Choose the correct answer from the options given below:
+  (1) (B), (C), (D) only
+  (2) (A), (B), (C) only
+  (3) (A), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (2)
+
+Q.9 In which year, the Second edition of LC List of Subject Headings was published?
+  (1) 1923
+  (2) 1924
+  (3) 1919
+  (4) 1912
+  Answer: Option (3)
+  Explanation: The first edition of the Library of Congress list, called Subject Headings Used in the Dictionary Catalogues of the Library of Congress, was printed in parts between 1909 and 1914. Supplementary lists were issued as required, followed by a second edition in 1919. Later editions were published at irregular intervals.
+
+Q.10 Arrange the steps involved in POPSI to prepare the index entries in a logical sequence.
+  (1) Display of components
+  (2) Verbal representation
+  (3) Approach terms
+  (4) Alphabetical arrangement (E) Cross reference Choose the correct answer from the options given below:
+  Answer: Option (1)
+  Explanation: Steps in POPSI
+
+Q.11 Which of the following is two-card system of charging and discharging?
+  (1) Browne Issue System
+  (2) Ledger System
+  (3) Register System
+  (4) Day book System
+  Answer: Option (1)
+  Explanation: The Browne Charging System was devised by Nina E. Browne formerly Librarian of the Library Bureau in Boston and served as the secretary of the Publishing Board of the American Library Association during the close of 19th century. The special equipment and stationary material required to operate the system are the following: Registration cards of all borrowers arranged alphabetically. Every book which is issued has a Book Pocket of 5"x3"or 12.7cms x 7.6 cms size which are pasted either inside the front or back cover of the book.Book card is made of Manila or Xyloite. The book cards are kept in these pockets when they are not in circulation. (For Specimen See Fig 1.4) Every book has a Book Card of 4"x2" or 10.25cms x5 cms size bearing the call number; accession number, author and title of the book ( For Specimen See Fig 1.5) Every book has a Date Slip on which the date due or date of issue are stamped. It is a printed slip of 5"x3" or 12.5cms x7.5 cms size. It is to be pasted on the back or front flyleaf of the book. (For specimen See Fig 1.6).lt bears name of library, Call No. of the book, Accession No., Author and title of the document. Date stamp and ink pad, Date guide cards, Wooden Charging trays of size with four segment drawers, Circulation statistical sheets, Reminder cards, reservation cards, overdue fine slips. etc.
+
+Q.12 Which of the following was not included in the Terms of Reference in the Project Agreement
+(between UNESCO and India) fee the development of public library services in India in May 1951?
+  (1) It shall provide public library services for the people of the city Delhi
+  (2) The library shall keep itself abstained from carrying out the policy of UNESCO's public library Manifesto
+  (3) I shall be in all countries where similar development of public libraries can be undertaken.
+  (4) It shall be a model for all public libraries developed in India
+  Answer: Option (2)
+
+Q.13 is an initiative to preserve the long tail of open access Journals.
+  (1) JASPER
+  (2) CASPER
+  (3) DIAPER
+  (4) MASPER
+  Answer: Option (1)
+  Explanation: Project JASPER (JournAlS are Preserved forevER) is an initiative to preserve open access journals. It was launched on World Preservation Day 2020 and is in response to research* that shows that online journals—both open and closed access journals—can just disappear from the internet. This happens because of a lack of awareness amongst smaller publishers around the need for long-term digital preservation and/or the resources to enroll a journal in a long-term digital preservation scheme.
+
+Q.14 Which of the following factors emphasize the need for public relations and publicity?
+(A) Obligation of first law
+(B) Obligation of second law
+(C) Obligation of third law
+(D) Obligation of fourth law
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (A), (C), (D) only
+  (3) (A), (B), (D) only
+  (4) (B), (C) (D) only
+  Answer: Option (1)
+
+Q.15 Econstar is a non-profit digital archiving service provided by:
+  (1) Library of Congress
+  (2) Australian National Library of Economics
+  (3) German National Library of Economics
+  (4) National Library of Economics, Netherland
+  Answer: Option (3)
+  Explanation: EconStor is a publication server for scholarly economic literature, provided as a non-commercial public service by the ZBW. It Contains all the content of the German National Library of Economics catalogue, and also working papers, discussion papers and conference proceedings from economic research institutions in Germany as well as some from the United States. It functions as a national subject repository for Germany. ﻿Reference: https://libguides.cam.ac.uk/economics/collections https://www.econstor.eu/Haftung
+
+Q.16 Which of the following systems are developed based on the basic principles of the post
+coordinate indexing system?
+(A) Chain Indexing
+(B) Peek-a-boo
+(C) Edge-notched card
+(D) Duel Directories
+Choose the correct answer from the options given below:
+  (1) (A), (C), (D) only
+  (2) (A), (B), (C) only
+  (3) (B), (C), (D) only
+  (4) (C) and (D) Only
+  Answer: Option (3)
+
+Q.17 Which of the following are the types of content management system?
+(A) Web content management system
+(B) MIS
+(C) Collaborative content management system
+(D) Digital Research Repository system
+(E) Unicode content management system
+Choose the correct answer from the options given below:
+  (1) (A), (C), (E) only
+  (2) (A), (B), (D) only
+  (3) (A), (C), (D) only
+  (4) (B), (C), (E) only
+  Answer: Option (3)
+
+Q.18 The principles of proper abstracting include:
+(A) Purpose
+(B) Scope
+(C) Coverage
+(D) Conclusions
+Choose the correct answer from the options given below:
+  (1) (A) and (D) Only
+  (2) (A), (B), (D) only
+  (3) (B), (C), (D) only
+  (4) (A), (B), (C) Only
+  Answer: Option (2)
+
+Q.19 Every OS has	which permanently resides in the main memory of the computer to
+perform some of its basic functions.
+(A) Interface
+(B) Kernel
+(C) Nucleus
+(D) Compiler
+(E) Shell
+Choose the correct answer from the options given below:
+  (1) (A) and (B) Only
+  (2) (B) and (C) Only
+  (3) (C) and (D) only
+  (4) (D) and (E) only
+  Answer: Option (2)
+
+Q.20 Which of the following has implication on the first law of library science?
+  (1) Location
+  (2) Obligation of the state
+  (3) Resource sharing
+  (4) Method of circulation
+  Answer: Option (1)
+
+Q.21 Which of the following is not a part of a data packet?
+  (1) Sender's IP address
+  (2) Time and date of data packets
+  (3) Identity number of the data packet
+  (4) Header to identify the data packet
+  Answer: Option (2)
+
+Q.22 National Mission on Libraries was set up by
+  (1) Ministry of Human Resource Development, GOI
+  (2) Ministry of Culture, GOI
+  (3) Ministry of IT, GOI
+  (4) Ministry of Science and Technology, GOI
+  Answer: Option (2)
+  Explanation: The Union Ministry of Culture in 2012 formulated the NML scheme in pursuance of National Knowledge Commission recommendations for sustained attention for development of Libraries and Information Science Sector. The scheme consists of four components: ﻿Creation of National Virtual Library of India (NVLI) Setting up of NML Model Libraries Quantitative & Qualitative Survey of Libraries Capacity Building
+
+Q.23 is mainly concerned with generalisations and with the formulation of a theory.
+  (1) Quantitative Research
+  (2) Fundamental Research
+  (3) Applied Research
+  (4) Qualitative Research
+  Answer: Option (2)
+  Explanation: Applied research aims at finding a solution for an immediate problem facing a society or an industrial/business organization, whereas fundamental research is mainly concerned with generalizations and with the formulation of a theory.
+
+Q.24 Who among the following is not the main contributor to the Total Quality Management
+approach?
+  (1) Philip B Crosby
+  (2) Mary Parker Follett
+  (3) Joseph M Juran
+  (4) W Edwards Deming
+  Answer: Option (2)
+
+Q.25 Arrange the steps of Data mining process in a proper logical sequence.
+  (1) Select suitable algorithm
+  (2) Prepare Data pattern
+  (3) Choose available analytical package
+  (4) Select of suitable databases from data warehouse Choose the correct answer from the options given below:
+  Answer: Option (1)
+
+Q.26 IIPA stands for:
+  (1) Indian Intellectual Property Administration
+  (2) International Institute of Public Administration
+  (3) International Intellectual Property Alliance
+  (4) International Independent Property Administration
+  Answer: Option (3)
+
+Q.27 Given below are two statements:
+Statement (l): Modern library has to cater to the societal information needs
+Statement (11): Library is a social institution
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct but Statement 11 is incorrect
+  (4) Statement I is incorrect but Statement 11 is correct
+  Answer: Option (1)
+
+Q.28 Which of the following are true of categorization of users?
+(A) Potential user is the one who needs information which cannot be provided by specific
+services
+(B)	Expected user is the one who is known to have intention of using certain information
+services
+(C) Actual user is the one who has actually used an information service
+(D) Beneficiary user is the one who derives measurable advantage from information services
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (C), (D) only
+  (3) (A), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (2)
+
+Q.29 Which of the following are true for Chicago Style manual of style?
+(A) Chicago style manual was published first in the year 1896
+(B) It is published by university of Chicago press
+(C) It uses notes and bibliography style
+(D) Title of the first edition was, "Manual of Style"
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (C), (D) only
+  (3) (A), (B), (D) only
+  (4) (A), (C), (D) Only
+  Answer: Option (2)
+
+Q.30 When the sender and the receiver of an e-mail are on different systems, in order to send
+message over internet we need
+(A) Two UAs
+(B) Pair of MTAs
+(C) MAA
+(D) NIME
+Choose the correct answer from the options given below:
+  (1) (A) and (C) Only
+  (2) (A) and (B) Only
+  (3) (B) and (D) Only
+  (4) (C) and (D) Only
+  Answer: Option (2)
+
+Q.31 Which of the following does take the pride of the becoming the first medical periodical in India
+not sponsored by any society or association?
+  (1) Indian Journal of Medical Science
+  (2) Indian Medical Record
+  (3) Medical Record
+  (4) The Indian Medical Gazette
+  Answer: Option (1)
+  Explanation: The Indian Journal of Medical Sciences (IJMS) is an open access peer-reviewed journal committed to publishing high-quality articles in the field of Medicine and Allied Sciences and Publication of Scientific Investigation started in 1948.
+
+Q.32 translates a low-level language program into Machine code.
+  (1) Compiler
+  (2) Interpreters
+  (3) Assembler
+  (4) Virus
+  Answer: Option (3)
+  Explanation: The translator program, also called Assembler, uses the assembly language code as input and translates it into machine code as the output so the computer can understand.
+
+Q.33 The Report of the Advisory Committee for Libraries is also known as:
+  (1) Parry Committee Report
+  (2) Fyzee Report
+  (3) Sinha Committee Report
+  (4) Ekbote Committee Report
+  Answer: Option (3)
+  Explanation: The Report of the Advisory Committee for Libraries, also known as the Sinha Committee, is an extremely valuable document. For the first time, issues relating to public library development in the country as a whole have been dealt with thoroughly and many useful recommendations have been made. The report was submitted to the Government of India in November 1958 and in the following year it was published as an official document. The report has nine chapters; Historical, Present Position, Structure of Libraries, Auxiliary Services and Library Cooperation, Library Personnel, Training for Librarianship, Libraries and Social Education and Library Finance and Administration. In each chapter, specific recommendations have been made. The Sinha Committee made the following recommendations:
+
+Q.34 Match List - I with List- 11.
+List-I System	List-II Usage
+  (1) PERT (l) used for the physical and logical descriptions of system
+  (2) DFD (11) generally two pairs of time/cost estimates a normal cost/time schedule and a crash cost/time schedule
+  (3) CPM (Ill) Event, Activity, Dummy activity, Merge event
+  (4) Libual (IV) based on user's evaluation Choose the correct answer from the options given below: (2) (C)-OV),
+  Answer: Option (4)
+
+Q.35 A large number of manuscripts of different languages are found in Rampur Raza Library. Which
+are those languages?
+(A) Arabic
+(B) Pali
+(C) Bengali
+(D) Sanskrit
+(E) Urdu
+Choose the correct answer from the options given below:
+  (1) (A), (D), (E) only
+  (2) (B), (C), (D) only
+  (3) (C), (D), (E) only
+  (4) (B), (D), (E) only
+  Answer: Option (1)
+  Explanation: The Rampur Raza Library is one of the important libraries of South Asia. Besides works relating to different religions, traditions, it is a treasure house of Indo-Islamic learning and arts. This library was founded by Nawab Faizullah Khan in 1774. The Nawabs of Rampur were great patrons of learning and the learned ulema, poets, painters, calligraphers and musicians - enjoyed their patronage. After the independence of India and merger of the state in the union of India, the library was brought under the management of the trust, ﻿which was created on 6th April, 1951. Professor Saiyid Nurul Hasan, former Minister of Education, Government of India, brought this library under an Act of Parliament on 1st. July, 1975. It is having 17000 manuscripts in Arabic, Persian, Pashto, Sanskrit, Urdu, Hindi and Turkish languages. Moreover, it possesses a good collection of paintings and palm leaves in various Indian languages. A collection of around 60,000 printed books in various Indian and foreign languages are also available.
+
+Q.36 Objectives of resource sharing are:
+(A) Reduction in all round cost
+(B) Avoidance of duplication of resources, processing and maintenance costs
+(C) Satisfying a large group of users irrespective of their academic streams
+(D) Provision of greater access to information resources to a wide category of users.
+(E) Development of specialised areas of collection building
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C), (D) only
+  (2) (B), (C), (D) only
+  (3) (A), (B), (D), (E) only
+  (4) (B), (C), (D), (E) only
+  Answer: Option (3)
+
+Q.37 Arrange the following Academic Social Networks according to their first release.
+  (1) Research Gate
+  (2) ORCiD
+  (3) Publon
+  (4) Zotero Choose the correct answer from the options given below:
+  Answer: Option (4)
+
+Q.38 Given below are tee statements:
+Statement (I): Electronic reference sources are most frequently updated than print sources
+Statement (11): Use of electronic reference sources requires expensive infrastructure
+In the light of the above statements, choose the most appropriate answer from the options
+given:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct but Statement 11 is incorrect
+  (4) Statement I is incorrect but Statement 11 is correct
+  Answer: Option (1)
+
+Q.39 Which of the following is not the phase involved in development of a system in System Analysis?
+  (1) System Implementation
+  (2) System Design
+  (3) System Analysis
+  (4) System Monitoring
+  Answer: Option (4)
+
+Q.40 'Dr. S. R. Ranganathan: A Tribute' was published by:
+  (1) Indian Library Association
+  (2) The National Library, Kolkata
+  (3) IASLIC
+  (4) University of Madras
+  Answer: Option (2)
+
+Q.41 RRRLF took initiation to develop District Youth Resource Centre (DYRC) in the year:
+  (1) 2002-03
+  (2) 2005-06
+  (3) 2010-11
+  (4) 2015-16
+  Answer: Option (2)
+  Explanation: RRRLF is a central autonomous organization established and fully financed by the Ministry of Culture, Government of India. RRRLF is registered under the West Bengal Societies Registration Act, 1961. It is the nodal agency of the Government of India to support public library services and systems and promote public library movement in the country commensurate with the objectives as embodied in its Memorandum of Association. The supreme policy-making body of RRRLF is called the Foundation. It consists of 22 members nominated by the Government of India from amongst eminent educationists, librarians, administrators and senior officials. The Minister of the Department of Culture, Government of India or his nominee is the Chairman of RRRLF. The Foundation works in close association and active cooperation with different State Govts. and Union Territory Administrations through a machinery called State Library Planning Committee (SLPC/SLC) set up in each State at the instance of the Foundation. To participate in Foundation's programmes, a State Government/U.T. is required to contribute a certain amount fixed by the Foundation. Since 2005-06 the Foundation has also taken up the initiative to develop the District Youth Resource Centre (DYRC) 'in collaboration with Nehru Yuvak Kendra Sangathana, an autonomous organisation under the Ministry of Sports & Youth Affairs.
+
+Q.42 Match List- I with List - 11
+List-I Types of Abstracts	List-Il Explanation
+  (1) Descriptive abstract (l) Abstract of a paper which has not yet been written
+  (2) Listing abstract (11) General statement of the nature and scope of the document.
+  (3) Slanted abstract (Ill) List the content of the document
+  (4) Pseudo abstract (IV) Oriented to serve a special group of users Choose the correct answer from the options given below:
+  Answer: Option (2)
+
+Q.43 Match List I with List - 11.
+List - I Content Management System	List 11 Platform
+  (1) TYP03 (l) Ruby
+  (2) Magnolia (11) PHP
+  (3) Umbraco (Ill)
+  (4) Radiant (IV) Java Choose the correct answer from the options given below:
+  Answer: Option (2)
+
+Q.44 Match List - I with List-ll.
+List-I Centres/programs	List-II (Institute/campus where it was
+started initially)
+  (1) National Centre for Science Information (l) Gujarat University, Ahmedabad
+  (2) National Social Sciences Information Centre (11) SNUT Women's University, Bombay
+  (3) National Humanities Information Centre (Ill) M S University, Baroda
+  (4) Information and Library Network Centre (IV) Indian Institute of Science, Bangalore Choose the correct answer from the options given below: (2) (C)-OV),
+  Answer: Option (4)
+
+Q.45 S. R. Ranganathan's Long Range Reference Service can be inferred through.
+  (1) Preparation
+  (2) Service
+  (3) Assimilation
+  (4) Automation (E) Classification Choose the correct answer from the options given below: (1) (A), (B) and (C) Only (2) (B), (C) and (D) only (3) (A), (D) and (E) only (4) (A), (B) and (E) only
+  Answer: Option (1)
+
+Q.46 Who called Tertiary sources as sources of information which are last to appear and mostly do not
+contain subject knowledge?
+  (1) L Shores
+  (2) WA Katz
+  (3) CW Hanson
+  (4) Denis Grogan
+  Answer: Option (4)
+
+Q.47 Match List I with List 11.
+List-I Library Association	List 11 Year of establishment
+  (1) Madras Library Association (l) 1928
+  (2) Andhra Desa Library Association (11) 1939
+  (3) Bengal Library Association (Ill) 1914
+  (4) Delhi Library Association (w) 1925 Choose the correct answer from the options given below:
+  Answer: Option (1)
+  Explanation: Madras Library Association (1928); Andhra Desa Library Association (1914); Bengal Library Association (1925); Delhi Library Association (1939).
+
+Q.48 Sequence the following in the order of their year of release:
+  (1) Intute
+  (2) PLOS
+  (3) JISc
+  (4) SciCentral Choose the correct answer from the options given below:
+  Answer: Option (1)
+
+Q.49 The AR App "Timescape: Kolkata" is developed by
+(A) University of Liverpool
+(B) Jadavpur University
+(C) British Library
+(D) Calcutta University
+(E) Mellon foundation
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (C), (D) only
+  (3) (C), (D), (E) only
+  (4) (B), (D), (E) only
+  Answer: Option (1)
+  Explanation: The application, Timescape: Kolkata, put together by the University of Liverpool, the Jadavpur University and the British Library, creates an augmented reality that allows the users to imagine themselves in the environment. Photographs dating back to the 19th century were provided by the British Library.
+
+Q.50 Which of the following are true about the "R" Software?
+(A) R is an interpreted language
+(B) Users can access through a command line interpreter
+(C) R's capabilities are extended through user created package
+(D) R is a commercial software
+Choose the correct answer from the options given below:
+  (1) (B), (C), (D) only
+  (2) (A), (C), (D) only
+  (3) (A), (B), (D) only
+  (4) (A), (B), (C) Only
+  Answer: Option (4)
+
+Q.51 FRBR stands for:
+  (1) Functional Requirements for Bibliography Records
+  (2) Functional Requirements for Bibliographic Recordings
+  (3) Functional Requirement for Bibliographic Records
+  (4) Fundamental Requirements for Bibliographic Records
+  Answer: Option (3)
+
+Q.52 The name of the Scheme of RRRLF designed to run in Public Private Partnership (PPP) mode is:
+  (1) Development of Rural book deposit
+  (2) Establishment of RRRLF children comer
+  (3) Development of Library on wheel service
+  (4) Creation of Divyangjan facilities for readers
+  Answer: Option (3)
+
+Q.53 Given below are two statements:
+Statement (I): A website is a collection of webpages, images, videos and other digital assets and
+hosted on a particular domain
+Statement (11): All publicly accessible websites collectively constitute the world wide web
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct but Statement 11 is incorrect
+  (4) Statement I is incorrect but Statement 11 is correct
+  Answer: Option (1)
+
+Q.54 Which of the following is not a non-probability sampling method?
+  (1) Stratified Sampling
+  (2) Convenience Sampling
+  (3) Judgement Sampling
+  (4) Quota Sampling
+  Answer: Option (1)
+
+Q.55 The Chairman of the Advisory of Standard in IFLA is:
+  (1) Deanna White
+  (2) Pat Riva
+  (3) Victoria Owen
+  (4) Kalpana Dasgupta
+  Answer: Option (3)
+
+Q.56 Given below are two statements one is labelled as Assertion (A) and the other is labelled as
+Reason (R).
+Assertion (A): Delegation of authority involves the establishment of authority relationship that
+provide both horizontal and vertical coordination between working units in an institution
+Reason (R): Mere delegation of authority does not absolve the delegation of responsibility for
+the consequences of such delegation. The risk involved in the decision should be the major
+criterion for delegation
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+  (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+  (3) (A) a correct but (R) is not correct
+  (4) (A) is not correct but (R) is correct
+  Answer: Option (2)
+
+Q.57 uses unidirectional antennas that send signals in one direction.
+  (1) Fiber optics
+  (2) Radio waves
+  (3) Microwaves
+  (4) Infrared waves
+  Answer: Option (3)
+  Explanation: Microwaves need unidirectional antennas that send out signals in one direction.
+
+Q.58 Arrange the following concepts in the reverse order of their application:
+  (1) Wisdom
+  (2) Data
+  (3) Information
+  (4) Knowledge Choose the correct answer from the options given below:
+  Answer: Option (1)
+
+Q.59 Which of the following are advantages of stock taking?
+  (1) Helps librarian to replace the essential lost books
+  (2) Reveals the lest books
+  (3) Helps the library authorities to ascertain as to whether the library staff is dishonest, negligent and careless
+  (4) Cost of stock verification is not commensurate with the cost of books misplaced and is an added expenditure Choose the correct answer from the options given below: (C), (D) only (2) (A), (B), (C) only (3) (B), (C), (D) only (4) (A), (B), (D) Only
+  Answer: Option (2)
+
+Q.60 The reading range of UHF tags is
+  (1) 0 cm to 10 cm
+  (2) 1 feet to 1 Meter
+  (3) 3-5 Meter
+  (4) 7-10 Meter
+  Answer: Option (3)
+
+Q.61 In India computers were used in Library work for the first time by
+  (1) Indian Statistical Institute, Calcutta
+  (2) INSDOC, New Delhi
+  (3) Indian Institute of Science, Bangalore
+  (4) DRDO, New Delhi
+  Answer: Option (2)
+  Explanation: In India computers were used in library work for the first time possibly by INSDOC when they computerized the author and subject indexes of 'Indian Science Abstract' in 1965. The next experiment carried out at INSDOC in computerization was on preparing author and subject indexes to Indian Science Abstracts.
+
+Q.62 What are the requisite materials for Newark charging system for the book?
+(A) Date slip
+(B) Date label
+(C) Book pocket
+(D) Book card
+Choose the correct answer from the options given below:
+  (1) (A), (C), (D) only
+  (2) (A), (B), (C) only
+  (3) (B), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (1)
+
+Q.63 Match List - I with List-ll.
+List-I Explanation	List-ll Concept
+  (1) Information society (l) Seeks to overcome the problem of digital divide
+  (2) Knowledge society (11) Investigates the properties and behaviour of information
+  (3) Information studies (Ill) Information is seen as a commodity
+  (4) Information science (IV) Emerged from cross fertilization of ideas Choose the correct answer from the options given below: (2) (C)-OV), (3) (C)-OV),
+  Answer: Option (3)
+
+Q.64 The origin of the discipline of Information Studies could be traced to the founding of
+  (1) UNESCO
+  (2) International Institute of Bibliography
+  (3) The British Library
+  (4) American Library Association
+  Answer: Option (2)
+  Explanation: Evolution of Information Studies: The origins of the discipline of Information Studies could be traced to the founding of the International Institute of bibliography by Paul Otlet and Henri Lafontaine in the last decade of the 19th century in Europe with the objective of organizing scholarly literature in the sciences.
+
+Q.65 Arrange the following functional phases of SDI service in a logical sequence.
+  (1) Modification
+  (2) Notification
+  (3) Selection
+  (4) Feedback Choose the correct answer from the options given below:
+  Answer: Option (1)
+  Explanation: The four functional phases (major activity areas) of an SDI system may be said to be : i) selection, ii) notification, iii) feedback, and iv) modification.
+
+Q.66 While Medical Library Association (MLA) has fostered excellence in the professional practice to
+enhance health care education and research, which of the following is not correct?
+  (1) This association educates health information professional about how to handle health Information.
+  (2) This association supports its professionals in promoting health information research
+  (3) This association trans physicians
+  (4) This association promotes access the words health science information
+  Answer: Option (3)
+
+Q.67 The Calcutta Public Library was opened to the public in 1936 is the residence of
+  (1) J M Stoqueler
+  (2) John Macfarlane
+  (3) F. P. Strong
+  (4) J A Chapman
+  Answer: Option (3)
+  Explanation: The former Calcutta Public Library, founded in the first part of the 19th century, is where the National Library got its start. Mr. J. H. Stoqueler, the Editor of the Englishman, was mainly responsible for the establishment of the Calcutta Public Library. On March 21, 1936, the library, located on the ground level of Dr. F.P. Strong's home as a civil surgeon, opened to the public.
+
+Q.68 When the dependent variable is not free from the influence of extraneous variable (s), the
+relationship between the dependent and independent variables is said to be cofounded by
+  (1) Extraneous variable
+  (2) Discrete variable
+  (3) Continuous variable
+  (4) Non-continuous variable
+  Answer: Option (1)
+  Explanation: When the relationship between the dependent and independent variables is confounded by extraneous variables, it means that the observed effect on the dependent ﻿variable cannot be solely attributed to the independent variable. Extraneous variables introduce additional influences that can make it difficult to determine the true cause-and-effect relationship between the variables of interest.
+
+Q.69 Which of the Following are the challenges in adopting linked data in libraries?
+(A) Terminology disparity that exists between the library and web based standards
+(B) Complexity of linked data technologies such as RDF/XML
+(C) Metadata openness and sharing
+(D) Facet based navigation
+Choose the correct answer from the options given below:
+  (1) (A) and (B) Only
+  (2) (B) and (C) Only
+  (3) (C) and (D) Only
+  (4) (A) and (C) Only
+  Answer: Option (1)
+
+Q.70 Which of the following are true of telephonic interview?
+(A) Most suitable for intensive surveys
+(B) Faster than other methods of interview
+(C) Replies can be recorded
+(D) Questions have to be short and simple
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (A), (C), (D) only
+  (3) (A), (B), (D) only
+  (4) (B), (C), (D) only
+  Answer: Option (4)
+
+Q.71 National Digital Heritage Archive is a program that is a partnership between
+(A) National Library of New Zealand
+(B) Library of Congress
+(C) Ex Libris group
+(D) Mellon Foundation
+(E) Sun microsystems.
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (D), (E) only
+  (3) (A), (C), (E) only
+  (4) (C), (D), (E) Only
+  Answer: Option (3)
+  Explanation: The National Digital Heritage Archive (NDHA) Programme is a partnership between the National Library of New Zealand, Ex Libris Group and Sun Microsystems to ﻿develop 'Preservation' a digital archive and preservation management system. Established in 2004, the NDHA Programme is due to be completed in late 2009.
+
+Q.72 Which of the following are true of professional ethics in librarianship?
+(A) ALA adopted a professional ethical code in 1908
+(B) ILA has adopted a professional ethical code in 1957
+(C) UK Professional ethical code was adopted in 1989
+(D) ASIS American Association for Information Science has published a draft ethical code in 1990
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (A), (B), (D) only
+  (3) (A), (C), (D) only
+  (4) (B), (C), (D) only
+  Answer: Option (3)
+
+Q.73 Which of the following are true of Encyclopedia Americana?
+(A) First edition was published in 1903-04
+(B) Edition published in 2005 contains 34 volumes
+(C) Contains short articles on specific subjects
+(D) Most of the articles are signed by contributors
+Choose the correct answer from the options given below:
+  (1) (A), (B), (C) only
+  (2) (B), (C), (D) only
+  (3) (A), (C), (D) only
+  (4) (A), (B), (D) Only
+  Answer: Option (3)
+  Explanation: Encyclopaedia Americana. New York: Grolier, 2005. 30 volumes, (ISBN: 0-7172- 0138-4). The first edition was published in 1903-1904 as a 16 volume set. The 1912 edition carried its title only "Americana". The Encyclopaedia contains short articles on specific subjects. The Encyclopaedia is strong on American towns and cities with abundance of biographical sketches. A new revised edition was published in 1918-20. It is a good, comprehensive multi-volume encyclopaedia for general use. Most of the articles are signed and carry bibliographies. It has adopted the continuous revision policy. Every year some articles are revised but new editions are published at intervals. ﻿Reference: https://www.mkc.ac.in/pdf/study-materiaI/Iib-info-studies/2ndSem/1483074098P04 M-06. pdf
+
+Q.74 The form of revision adopted by DDC to resolve the conflict between change and stability is
+called:
+  (1) Abridged Schedule
+  (2) Phoenix Schedule
+  (3) Augmented Schedule
+  (4) Relative index
+  Answer: Option (2)
+
+Q.75 Which of the following is not a function of AGRIS?
+  (1) AGRIS is a co-operative system
+  (2) Participating countries input the bibliographical references to literature
+  (3) AGRIS processing Unit a: Vienna processes the collected information
+  (4) AGRIS follows decentralised processing of information for their purpose
+  Answer: Option (4)
+  Explanation: Operational since 1975, AGRIS is sponsored by the Food and Agricultural Organization (FAO) of the United Nations. Its primary purpose is to collect, store, and retrieve information pertaining to currently produced agricultural documents. AGRIS functions as a decentralized system with national and regional input centers worldwide, contributing bibliographic data to the coordinating center in Rome for integration and computer processing. The subject areas covered by AGRIS encompass agriculture, food, environment, animal science, fisheries, forestry, and all other facets related to agricultural sciences.
+
+Q.76 The collation area of ISBD (M) includes:
+(A) Pagination area
+(B) Illustration statement
+(C) Size
+(D) Price
+Choose the correct answer from the options given below:
+  (1) (A), (B), (D) only
+  (2) (A), (B), (C) only
+  (3) (B), (C), (D) only
+  (4) (A), (C), (D) Only
+  Answer: Option (2)
+
+Q.77 Match List - I with List - 11.
+List-I Types of firewall	List-II User
+  (1) Packet filtering firewall (l) used in a situation in which the system administrators trust internal user
+  (2) Stateful packet inspection (11) Applies a set of rules to each incoming and outgoing IP packet firewall
+  (3) Application level Gateway (Ill) Also called application proxy tends to be more secure than packet filters
+  (4) Circuit level Gateway (IV) Tighten up the rules for TCP traffic by creating a directory of outbound TCP connections Choose the correct answer from the options given below:
+  Answer: Option (2)
+
+Q.78 Arrange in sequence the 5 stages of the Disaster Management cycle:
+  (1) Mitigation
+  (2) Recovery
+  (3) Response
+  (4) Preparedness (E) Prevention Choose the correct answer from the options given below:
+  Answer: Option (4)
+
+Q.79 Who was not the founding member of ILA in 1933?
+  (1) S Bashiruddin
+  (2) Wali Mohammad
+  (3) T. C. Dutta
+  (4) S. R. Ranganathan
+  Answer: Option (4)
+  Explanation: Founding members of ILA: S. No. Name 1 C. Woolner 2 Mohammad Shafi 3 Abdul Majid 4 Mohammed Kasem Ali 5 Abnashi Ram Talwar 6 P. C. Neogi ﻿7 A.M.R. Montague 8 R. Gopalan 9 S. Ramasubbier 10 Ram Labhaya 11 Trivikrama Rao 12 S. Bashiruddin 13 Dr. M. O. Thomas 14 S. Mahendra Singh 15 Dr. Wali Mohammaed 16 S. R. Ranganathan 17 K. M. Asadullah 18 Sant Ram Bhatia 19 K. Sellaiah 20 Sarada Prasad Sinha 21 Kshitendra Dev Rai Mahasaya 22 T. C. Dutta 23 Kumar Munindra Dev 24 R. Mahasaya 25 Upendra Chandra Das 26 Labhu Ram 27 Ayyanki Venkata Ramanayya 28 Manchanda 29 Yousufuddin Ahmad ﻿LIS PAPER -8 ALIGARH MUSLIM UNIVERSITY Ph.D. ENTRANCE EXAM 2022-23
+
+Q.80 is a routine knowledge about which the expert is conscious and often resides in short term memory.
+  (1) Procedural knowledge
+  (2) Declarative knowledge
+  (3) Semantic knowledge
+  (4) Episodic knowledge <p id="
+  Answer: Option (2)
+
+Q.81 Best way to begin a search for information is :
+  (1) Search Google
+  (2) Define user’s information needs
+  (3) Search for sources
+  (4) Some how start searching <p id="
+  Answer: Option (2)
+
+Q.82 Dr. S. R. Ranganathan was the president of ILA in the year :
+  (1) 1950
+  (2) 1960
+  (3) 1925
+  (4) 1940 <p id="
+  Answer: Option (1)
+
+Q.83 Identify the phase relation for the given title “Rural and the Urban folk culture”.
+  (1) Influence phase relation
+  (2) Bias phase relation
+  (3) Difference phase relation
+  (4) General phase relation <p id="
+  Answer: Option (4)
+
+Q.84 _____ is a client server application that identifies each host on the internet with a unique user friendly name.
+  (1) Telnet
+  (2) DNS
+  (3) TCP
+  (4) IP <p id="
+  Answer: Option (2)
+
+Q.85 Match the following?
+List I List II
+(A) Information society (I) Seeks to overcome the problem of digital divide
+(B) Knowledge society (Il) Investigates the properties and behavior of information
+(C) Information studies (IlI) Information is seen as a commodity
+(D) Information science (IV) Emerged from cross fertilization of ideas
+  (1) (A)-(I),(B)-(II),(C)-(III),(D)-(IV)
+  (2) (A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (3) (A)-(III),(B)-(I),(C)-(IV),(D)-(II)
+  (4) (A)-(IV),(B)-(I),(C)-(II),(D)-(III) <p id="
+  Answer: Option (3)
+
+Q.86 Match the following?
+List I List II
+(A) Madras Library Association (I) 1928
+(B) Andhra Desa Library Association (II) 1939
+(C) Bengal Library Association (III) 1914
+(D) Delhi Library Association (IV) 1925
+  (1) (A)-(I),(B)-(III),(C)-(IV),(D)-(II)
+  (2) (A)-(IV),(B)-(III),(C)-(I),(D)-(II)
+  (3) (A)-(IV),(B)-(II),(C)-(I),(D)-(III)
+  (4) (A)-(II),(B)-(III),(C)-(IV),(D)-(I) <p id="
+  Answer: Option (1)
+
+Q.87 Match the following?
+List I List II
+(A) Platform that focuses on the client through personalised access point (I) Information Portal
+(B) For use within the company or organization (II) E-Commerce Portal
+(C) Through which marketing can be promoted (II) Customer Portal
+(D) Provides type of specialized information (IV) Corporate Portal
+  (1) (A)-(I),(B)-(II),(C)-(III),(D)-(IV)
+  (2) (A)-(I),(B)-(IV),(C)-(III),(D)-(II)
+  (3) (A)-(III),(B)-(II),(C)-(IV),(D)-(I)
+  (4) (A)-(III),(B)-(IV),(C)-(II),(D)-(I) <p id="
+  Answer: Option (4)
+
+Q.88 Match the following?
+List I List II
+(A) NISCAIR (I) ICSSR
+(B) DESIDOC (II) Ministry of Small Scale Industries
+(C) NASSDOC (III) CSIR
+(D) SENDOC (IV) DRDO
+  (1) (A)-(I),(B)-(II),(C)-(III),(D)-(IV)
+  (2) (A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (3) (A)-(III),(B)-(IV),(C)-(I),(D)-(II)
+  (4) (A)-(IV),(B)-(I),(C)-(II),(D)-(III) <p id="
+  Answer: Option (3)
+
+Q.89 Match the following?
+List I List II
+(A) Descriptive abstract (I) Abstract of a paper which has not yet been written
+(B) Listing abstract (II) Generalstatement of the nature and scope of the document
+(C) Slanted abstract (III) List the content of the document
+(D) Pseudo abstract (IV) Oriented to serve a special group of users
+  (1) (A)-(I),(B)-(III),(C)-(II),(D)-(IV)
+  (2) (A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (3) (A)-(IV),(B)-(III),(C)-(II),(D)-(I)
+  (4) (A)-(III),(B)-(II),(C)-(I),(D)-(IV) <p id="
+  Answer: Option (2)
+
+Q.90 List I List II
+(A) PERT (I) used for the physical and logical descriptions of system
+(B) DFD (II) generally two pairs of time/cost estimates a normal cost/time schedule and a crash cost/time schedule
+(C) CPM (III) Event, Activity, Dummy activity, Merge event
+(D) Libual (IV) based on users evaluation
+  (1) .(A)-(III),(B)-(IV),(C)-(I),(D)-(II)
+  (2) .(A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (3) .(A)-(I),(B)-(II),(C)-(III),(D)-(IV)
+  (4) .(A)-(III),(B)-(I),(C)-(II),(D)-(IV) <p id="
+  Answer: Option (2)
+
+Q.91 List I List II
+(A) Packet filtering firewall internal user (I) used in a situation in which the system administrators trust
+(B) Stateful packet inspection firewall packet (II) Applies a set of rules to each incoming and outgoing IP
+(C) Application level Gateway packet filters (III) Also called application proxy tends to be more secure than
+(D) Circuit level Gateway (IV) Tighten up the rules for TCP traffic by creating a directory of outbound TCP connections
+  (1) .(A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (2) .(A)-(II),(B)-(IV),(C)-(III),(D)-(I)
+  (3) .(A)-(III),(B)-(IV),(C)-(I),(D)-(II)
+  (4) .(A)-(III),(B)-(IV),(C)-(II),(D)-(I) <p id="
+  Answer: Option (2)
+
+Q.92 List I List II
+(A) National Centre for Science Information (I) Gujarat University, Ahmedabad
+(B) National Social Sciences Information Centre (Il) SNDT Women’s University, Bombay
+(C) National Humanities Information Centre (II) MS University, Baroda
+(D) Information and Library (IV) Indian Institute of Science, Bangalore
+  (1) (A)-(I),(B)-(II),(C)-(III),(D)-(IV)
+  (2) (A)-(II),(B)-(III),(C)-(IV),(D)-(I)
+  (3) (A)-(III),(B)-(IV),(C)-(I),(D)-(II)
+  (4) (A)-(IV),(B)-(III),(C)-(II),(D)-(I) <p id="
+  Answer: Option (1)
+
+Q.93 Arrange in sequence the steps of Browne Charging System.
+(A) due date is stamped on the due date slip
+(B) the call no. and borrower number are recorded in the daily circulation work
+(C) Book card coupled with the readers pocket is filled in the charging tray behind the respective
+due date card by call number
+(D) Counter assistant takes the book card out of the book pocket and slips it into the borrower's
+ticket
+  (1) .(B),(D),(A),(C)
+  (2) .(D),(A),(C),(B)
+  (3) .(A),(B),(D),(C)
+  (4) .(C),(A),(D),(B) <p id="
+  Answer: Option (1)
+
+Q.94 Arrange the following steps in planning an Experimental Research in a logical order.
+(A) Pilot study
+(B) Conducting the experiment
+(C) Research design
+(D) Selecting the problem
+(E) Selection of setting
+  (1) .(D), (E), (A), (B), (C)
+  (2) .(D), (E), (C), (A), (B)
+  (3) .(D), (E), (A), (C), (B)
+  (4) .(E), (D), (B), (A), (C) <p id="
+  Answer: Option (3)
+
+Q.95 Arrange the following Commissions/Committees that was setup for library development in a logical order.
+(A) Mehrotra Committee
+(B) Review Committee on Library Science
+(C) Committee on National Network System for Universities / Libraries
+(D) Education Committee
+  (1) .(A), (B), (C), (D)
+  (2) .(B), (D), (A), (C)
+  (3) .(C), (D), (A), (B)
+  (4) .(D), (A), (B), (C) <p id="
+  Answer: Option (2)
+
+Q.96 Assertion (A): Archiving and preserving digital information resources are complex resource intensive process
+Reason (R) : This applies to both ie born digital and digitized information
+  (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+  (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+  (3) (A) is correct but (R) is not correct
+  (4) (A) is not correct but (R) is correct <p id="
+  Answer: Option (2)
+
+Q.97 Statement (I): Modern library has to cater to the societal information needs
+Statement (II) : Library is a social institution
+  (1) Both Statement I and Statement II are correct
+  (2) Both Statement I and Statement II are incorrect
+  (3) Statement I is correct but Statement II is incorrect
+  (4) Statement I is incorrect but Statement II is correct <p id="
+  Answer: Option (1)
+
+[PASSAGE]
+Read the following passage and answer the questions (1-5) :
+India has a long and venerable history in the field of higher education. In ancient times, the country was known to have been home to the oldest formal universities in world. These ancient universities were rich with library of contemporary reading materials like manuscripts. The nature of higher education in ancient India was considered as religious. The basic religions were Hinduism, Buddhism and Jainism. Religion based education in ancient India had a outstanding role in creating, transforming and transmitting knowledge to the people in society. The more striking of these ancient universities were Takshashila (Now in Pakistan), Nalanda (in the modern state of Bihar) and Ujjaini (in modern Madhya Pradesh). These were in the early times of Indian Civilization and attracted students from all parts of India, Central Asia, China and South East Asia. The Hindu Buddhist University of Takshashila, the oldest one, was probably established in 6 century BC. The role of Takshashila as a knowledge centre grew stronger day by day for nurturing students. Unfortunately, Takshashila University was destroyed by the White Huns (Ephthalites) around 460 AD. In 1193, Nalanda University and its library with 9 million manuscripts was sacked and burnt and totally destroyed by Bakhtiyar Khilji. This event not only ended the University, but was also followed by a rapid decline in the practice of Buddhism in India. In 1235, Sultan Iltutmish completely destroyed Ujjaini, a major knowledge centre for Mathematics, Literature, Philosophy and Astronomy. History of higher education in India and its library system had thus begun its journey quite with a bang, which had to face temporary hindrance in the form of outside invasion. It is significant that at exactly the same time, half way across the world, Oxford University was being established. The libraries of Institutions of higher education are recognised as a most important agency of social change involved in the Human Resource Development of the Country. The socio historical journey of higher education has been started with an ancient system of education in the Vedic period.
+In pre British days Hindus and Muslims were educated through Patthsala and Madrassa respectively. The ideas and pedagogical methods of education during the colonial period from 1757 to 1947, were contested terrain. The commercial British East India Company ruled parts of India from 1764 to 1858. In 18 century a few company officials became Scholars of Sanskrit, Persian and Tamil and promoted ‘Oriental’ learning which was classical, devotic learning in indigenous languages. However, they were outnumbered by Anglicists, those who denegrated ‘Oriental’ learning and advocated the introduction of institutions of western learning based upon the British curriculum with English as the medium of instruction. By the early 19 century, when English was made the official language of Government business, British policy promoted a cheap, frickle-down model for colonial education. When the British crown abolished company rule in 1858, Government universities existed at Bombay (Mumbai), Calcutta (Kolkata), and Madras (Chennai); about two thousand students studied at thirteen government colleges in all of British India, and another 30,000 students were in Government Secondary Schools.
+
+Q.98 Which of the following was not practiced in religion-based education in Ancient Indian Universities ?
+  (1) Jainism
+  (2) Hinduism
+  (3) Christianity
+  (4) Buddhism <p id="
+  Answer: Option (3)
+
+Q.99 The higher education and library system of Ancient India had venerable history that :
+  (1) had faced a kind of impediment in the form of outside invasion
+  (2) had witnessed attracting students restricted from Indian territory only
+  (3) had promoted education with the financial support from ephthalities
+  (4) had witnessed the non-religion based education for Indian students only <p id="
+  Answer: Option (1)
+
+Q.100 Which of the following is correct in respect of three universities and their libraries of Ancient India ?
+  (1) Sultan [tutmish had demolished the Nalanda, Bakhtiyar Khilji had knocked down the Takshashila and White Huns destroyed the Ujjaini
+  (2) Ujjaini was destroyed by Bakhtiyar Khilji, Nalanda was demolished by White Huns and Takshashila was ruined by Sultan [ltumish
+  (3) Sultan Iltutmish designed and created Ujjaini, White Huns developed Takshashila and Bakhtiyar khilji established Nalanda
+  (4) Sultan Itutmish had destroyed Ujjaini, White Huns had destroyed Takshashila and Bakhtiya Khilji had destroyed totally Nalanda <p id="
+  Answer: Option (4)
+
+Q.101 Find the correct geographical location of the three universities of Ancient India ?
+  (1) Nalanda is in the modern state of Madhya Pradesh, Ujjaini is in modern Pakistan and Takshashila is in modern Bihar
+  (2) Nalanda is in modern Rajasthan, Ujjaini is in modern Chhatisgarh and Takshashila is in Modern Bihar
+  (3) Nalanda is in modern Bihar, Ujjaini is in modern Madhya pradesh and Takshashila is in Pakistan
+  (4) Nalanda is in modern Jharkhand, Ujjaini is in modern Uttarakhand and Takshashila is in modern Odisha <p id="
+  Answer: Option (3)
+
+Q.102 British policy promoted a cheap model for colonial education in India in nineteenth century.
+  (1) by introducing an ancient system of Vedic education in the British Curriculum
+  (2) by nurturing more the nature of the religion based higher education in ancient India.
+  (3) by making English as the official language for government business in addition to making English as medium of instruction
+  (4) by establishing Oxford university in UK <p id="
+  Answer: Option (3)
+
+Q.103 Today Internet is possibly the most widely used information source in the world. With an aim to reach Internet to those who are still unreached, several tech farms have come forward with novel ideas. Google Sundar Pichai CEO started experimenting with project Loon, which plans to launch a series of balloons that can help people get connected by beaming Internet signals down to base stations in 2013. One year later, the north-eastern Brazil, it ran its first test, using Long-Term Evolution (LTE), also known as 4 G, to connect a school computer in a rural village to the Internet. And in March 2014, Facebook announced plans to make internet available to regions of the developing world by using drones and an array of low Earth orbiting satellites. Facebook founder and CEO Mark Zuckerberg also helped to create internetorg, a consortium of companies, working towards the same goal.
+(The man who conceived the innovative idea of Outernet is Syed Karim, a library science drop-out and founder CEO of Outernet.) Then came up Outernet Inc., a Chicago based datacast company, being incubated by a New York City- based non-profit organization, the Media Development Investment Fund, with a plan to launch hundreds of low-cost miniature satellites, known as cubesats (cube satellites), into orbit around the Earth to create the Outernet, a wireless connection to the web available for free to every person in the world. Each cubesat receives data from a network of ground stations around the world and transmits this information ona loop until new information is received. This means using the Outernet will be more like watching a programme broadcast on TV. Outernet users will build a priority list for the information they want and make suggestions for new contents. In addition to providing free access, the Outernet will also be universally available, allowing people to bypass censorship laws prevalent in many countries. The Outernet, as envisioned, would effectively be a one-way connection data would flow from feeders to the sattellites which would broadcast to all below. As such, it would not provide e-mail or other chat facilities. But Internet-less users would be able to request for specific content by sending its operators an SMS text message or letter. Net-connected organizations can, however, pay a free to have their own materials added to broadcasts at specific times, providing a source of revenue.
+6. Who among the following had conceived the innovative idea of outernet ?
+  (1) Mark Zukerberg
+  (2) Syed Karim
+  (3) Sundar Pichai
+  (4) Harlan Mandel <p id="
+  Answer: Option (2)
+
+Q.104 The outernet is envisioned to be effective for internet-less users.
+  (1) by establishing a two way realtime connection effectively
+  (2) by providing e-mail or other chat facilities as such
+  (3) by sending an SMS text message or a letter to its operators to request for specific content
+  (4) by establishing whatsapp connection <p id="
+  Answer: Option (3)
+
+Q.105 Which of the following is an initiative to provide internet facilities to the people who are unable to derive the benefit of it ?
+  (1) A plan of google to make internet available to regions of the developing world by using drones
+  (2) A plan to connect a school computer in a rural village by Media Development Investment Fund
+  (3) An initiative to launch computers more in numbers in different regions
+  (4) An initiative of google that plans to launch a series of balloons to help people get connected by beaming internet signals down to base station <p id="
+  Answer: Option (4)
+
+Q.106 The plan of launching hundreds of low cost miniature satellites that would create outernet is to
+  (1) establish a wireless connection to the web available for free to every person in the world
+  (2) use Long Term Evolution (LTE) to connect computers of rural village
+  (3) find Google's digitisation to provide access to millions of books
+  (4) scan millions of books and send them using e-mail facilities <p id="
+  Answer: Option (1)
+
+Q.107 Which of the following is true as far as functionalities of cubesats is concerned ?
+  (1) Outernet cubesat functions just opposite to watching a broadcast in television
+  (2) Outernet users need not to build a priority list of their desired information
+  (3) Data are received from a network of a ground station and transmitted on a loop until new information is received
+  (4) Outernet will not be available universally by passing censorship laws prevalent in many countries <p id="
+  Answer: Option (3)
+

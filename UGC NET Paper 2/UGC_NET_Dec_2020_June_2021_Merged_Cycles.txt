@@ -1,0 +1,949 @@
+UGC NET Dec 2020 & June 2021 (Merged Cycles) — Complete Combined Question Paper (100 Questions)
+========================================================================
+
+Q.1 According to the Copyright (Amendment) Act, 2012, in the case of photographs, the term of copyright is revised to:
+  (1) 10 years
+  (2) 20 years
+  (3) Omitted
+  (4) 60 years
+  Answer: Option (3)
+
+Q.2 According to the UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018, if any person suspects plagiarism in any document, to whom should it be reported?
+  (1) DAIP (Departmental Academic Integrity Panel)
+  (2) IAIP (Institutional Academic Integrity Panel)
+  (3) HHEI (Head of the Higher Education Institution)
+  (4) UGC (University Grants Commission)
+  Answer: Option (1)
+
+Q.3 Under the RTI Act, 2005, which person cannot submit a complaint to the Central Information Commission (CIC) or State Information Commission (SIC), as the case may be?
+  (1) A person who approaches the CIC/SIC directly without first approaching the CPIO/SPIO.
+  (2) A person who has been required to pay a fee considered unreasonable.
+  (3) A person who has been refused access to information under the Act.
+  (4) A person who believes they have been given incomplete, misleading or false information.
+  Answer: Option (1)
+
+Q.4 "Edanz", a journal suggester service, is associated with which leading publisher?
+  (1) Wiley
+  (2) SAGE
+  (3) Springer
+  (4) Elsevier
+  Answer: Option (2)
+
+Q.5 In UNESCO's conceptual model of Media and Information Literacy (MIL), 2013, which circle represents:
+'The information resources and the means by which information is communicated...'
+?
+  (1) Centre Circle
+  (2) Second Circle from the Centre
+  (3) Third Circle from the Centre
+  (4) Final Circle
+  Answer: Option (1)
+
+Q.6 Which one of the following digital collections is
+not
+provided by the Library of Congress?
+  (1) Treasures in Full
+  (2) Chronicling America
+  (3) Stereograph Cards
+  (4) Civil War Glass Negatives and Related Prints
+  Answer: Option (1)
+
+Q.7 Which one of the following acts as the Nodal Agency for the National Mission on Libraries (NML) for administrative, logistics, planning and budgeting purposes?
+  (1) Delhi Public Library
+  (2) RRRLF
+  (3) National Library of India
+  (4) NISCAIR
+  Answer: Option (2)
+
+Q.8 According to UNESCO, what was the slogan for the World Book and Copyright Day 2020?
+  (1) Globalisation of Reading Material during COVID-19
+  (2) Books: A Window into the World during COVID-19
+  (3) Books are for Use
+  (4) Improve the Reading Habit
+  Answer: Option (2)
+
+Q.9 Who devised the 'Role Based Model of Digital Reference'?
+  (1) R. D. Lankes
+  (2) J. M. Wasik
+  (3) M. McClennen
+  (4) G. G. Chowdhury and S. Chowdhury
+  Answer: Option (3)
+
+Q.10 Indian Standard IS 1553:1989 is related to:
+  (1) Design of Library Buildings
+  (2) Design of Library Furniture
+  (3) Design of Library Van
+  (4) Design of Administrative Buildings
+  Answer: Option (1)
+
+Q.11 Who was the Chief Editor of 'Webster's Third New International Dictionary of the English Language: Unabridged'?
+  (1) M. R. Gould
+  (2) Philip Babcock Gove
+  (3) Edmund Herry
+  (4) Michael Gorman <p id="
+  Answer: Option (2)
+
+Q.12 Who was the founder of Project Gutenberg?
+  (1) M. Gutenberg
+  (2) Michael Hart
+  (3) Joan M. Reitz
+  (4) Edmund Herry <p id="
+  Answer: Option (2)
+
+Q.13 Who among the following called "Reference Service" as a "personal intercourse between librarians and readers"?
+  (1) Samuel Swett Green
+  (2) William A. Katz
+  (3) S. R. Ranganathan
+  (4) Melvil Dewey <p id="
+  Answer: Option (1)
+
+Q.14 Who said, "a number of basic human needs can be identified from the social and psychological functions of the mass
+media"?
+  (1) Sull H. Lee and Celia Hales Mabry
+  (2) M. Sandelowski and H. Haas
+  (3) E. Katz, M. Gurevitch and H. Haas
+  (4) William Katz and Bill Katz <p id="
+  Answer: Option (3)
+
+Q.15 "Reference and User Services Association" is a division of:
+  (1) Association for Information Science and Technology
+  (2) American Library Association
+  (3) Medical Library Association
+  (4) Society of American Archivists <p id="
+  Answer: Option (2)
+
+Q.16 Mobile App, "BARD" is meant for people with :
+  (1) Hearing Impairment
+  (2) Visual Impairment
+  (3) Speech and Language Disability
+  (4) Mental Illness <p id="
+  Answer: Option (2)
+
+Q.17 According to S. R. Ranganathan, "Spot Subject" is a
+  (1) Subject of small extension and great intention
+  (2) Subject of great extension and enormous intention
+  (3) Subject formed by coupling two or more subjects
+  (4) Subject of great extension and small intention <p id="
+  Answer: Option (1)
+
+Q.18 "The structure of a classification system on the basis of materials to be classified rather than on purely theoretical
+considerations" is known as:
+  (1) Literary warrant
+  (2) Taxonomy
+  (3) Literal mnemonics
+  (4) Literature Search <p id="
+  Answer: Option (1)
+
+Q.19 Which of the following is not a high‐level class or entity in the BIBFRAME model?
+  (1) BIBFRAME Work
+  (2) BIBFRAME Instance
+  (3) BIBFRAME Item
+  (4) BIBFRAME Title <p id="
+  Answer: Option (4)
+
+Q.20 Who gave the concept of 'Mental Revolution'?
+  (1) Peter F. Drucker
+  (2) Henry Fayol
+  (3) F. W. Taylor
+  (4) Philip Crosby <p id="
+  Answer: Option (3)
+
+Q.21 Who authored the book Practice of Management?
+  (1) Peter Drucker
+  (2) Henry Mintzberg
+  (3) Henry Fayol
+  (4) Frederick Taylor <p id="
+  Answer: Option (1)
+
+Q.22 Which among the following is NOT a 'Process Theory' of motivation?
+  (1) Goal‐setting theory
+  (2) Expectancy theory
+  (3) Content theory
+  (4) Equity theory <p id="
+  Answer: Option (3)
+
+Q.23 LibQUAL+ is a web‐based survey offered by:
+  (1) Association of Research Libraries
+  (2) Library Administration and Management Association
+  (3) College and Research Libraries Association
+  (4) Special Libraries Association <p id="
+  Answer: Option (1)
+
+Q.24 A device that interconnects two or more networks and selectively interchanges packets of data between them is
+known as
+  (1) Gateway
+  (2) Hub
+  (3) Router
+  (4) Switch <p id="
+  Answer: Option (3)
+
+Q.25 __________ is a suite of protocols that were developed by the Department of Defence to provide a highly reliable and
+fault‐tolerant network infrastructure.
+  (1) DHCP
+  (2) VPN
+  (3) PPPoE
+  (4) TCP/IP <p id="
+  Answer: Option (4)
+
+Q.26 Lycos is a search engine which was originally started as a research project at‐
+  (1) Carnegie Mellon University
+  (2) Stanford University
+  (3) Harvard University
+  (4) Virginia Tech <p id="
+  Answer: Option (1)
+
+Q.27 Theodor Holm Nelson founded Project Xanadu in the year
+  (1) 1960
+  (2) 1972
+  (3) 1958
+  (4) 1979 <p id="
+  Answer: Option (1)
+
+Q.28 The first version of Unicode was
+  (1) 64 bit encoding
+  (2) 32 bit encoding
+  (3) 16 bit encoding
+  (4) 8 bit encoding <p id="
+  Answer: Option (3)
+
+Q.29 ____an attack that uses a fake identity, to gain unauthorized access to personal computer information through legitimate access identification.
+  (1) Masquerading
+  (2) Sniffing
+  (3) Phishing
+  (4) Spooling <p id="
+  Answer: Option (1)
+
+Q.30 The first virus recorded, the Creeper virus was written by
+  (1) Whitman Diffie
+  (2) Bob Thomas
+  (3) Martin Hellman
+  (4) Fred Cohen <p id="
+  Answer: Option (2)
+
+Q.31 The first US patent for an active RFID tag with rewritable memory was awarded to
+  (1) Kevin Ashton
+  (2) Mario Cardullo
+  (3) Sanjay Sharma
+  (4) David Brock <p id="
+  Answer: Option (2)
+
+Q.32 In the context of the spiral of Scientific Method, the verification phase is represented between which two cardinal
+points?
+  (1) Ascendent and Zenith
+  (2) Nadir and Ascendent
+  (3) Descendent and Zenith
+  (4) Descendent and Nadir <p id="
+  Answer: Option (4)
+
+Q.33 A researcher "X" published 5 manuscripts. Arranging the manuscripts in the descending order of their citations, the
+sequence of the citations appears as 21; 15; 13; 3; 2. What will be the h‐Index of the researcher?
+  (1) 3
+  (2) 21
+  (3) 13
+  (4) 2 <p id="
+  Answer: Option (1)
+
+Q.34 A publisher offers free access to articles for a week's or a month's time. Under which Open Access (OA) License will the
+accessibility option fall?
+  (1) Platinum OA
+  (2) Golden OA
+  (3) Bronze OA
+  (4) Green OA <p id="
+  Answer: Option (3)
+
+Q.35 'Uptodate' (Kluwer) is:
+  (1) A digital repository for health science researches in Europe
+  (2) A directory of open access journals in health sciences
+  (3) A resource for clinical decision support for health science professionals
+  (4) An alert service from journals covered in a journal database <p id="
+  Answer: Option (3)
+
+Q.36 The International Council on Archives was founded in the year
+  (1) 1948
+  (2) 1943
+  (3) 1952
+  (4) 1956 <p id="
+  Answer: Option (1)
+
+Q.37 The term 'Internet of Things was first used by:
+  (1) Jian Qin
+  (2) Kevin Ashton
+  (3) W. Lewis
+  (4) Bob Thomas <p id="
+  Answer: Option (2)
+
+Q.38 National Centre for Children's Literature (NCCL) is related to
+  (1) CBSE
+  (2) RRRLF
+  (3) NBT
+  (4) NCERT <p id="
+  Answer: Option (3)
+
+Q.39 Which princely state passed Public Library Act prior to independence?
+  (1) Kolhapur
+  (2) Rajputana
+  (3) Kashmir
+  (4) Hyderabad <p id="
+  Answer: Option (1)
+
+Q.40 "The special library must, for instance, make much more use of what has come to be known as documentation than the
+general library" stated by whom
+  (1) Paul Otlet
+  (2) Aksel G.S. Josephson
+  (3) Richard H. Johnson
+  (4) John Cotton Dana <p id="
+  Answer: Option (2)
+
+Q.41 Identify the recommendations made by National Knowledge Commission, 2005 to ensure sustained attention to the
+development of libraries.
+A. Implementation of Public Libraries Act in all states and UTs
+B. Reassess staffing of libraries
+C. Set up a central library fund
+D. Prepare a roadmap for holistic development of citizens
+  (1) B and C only
+  (2) A and D only
+  (3) B and D only
+  (4) A and C only <p id="
+  Answer: Option (1)
+
+Q.42 As per UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Education Institutions) Regulations
+2018, which penalties in case of plagiarism in academic and research publications shall be imposed?
+A. Similarity above 10% to 40%: Shall be asked to withdraw the manuscript
+B. Similarity above 30% to 40%: Shall be asked to withdraw the manuscript
+C. Similarity above 40% to 60%: Shall be denied a right to one annual increment
+D. Similarity above 40% to 60%: Shall be denied a right to two annual increments
+  (1) A and C only
+  (2) A and D only
+  (3) B and C only
+  (4) C and D only <p id="
+  Answer: Option (1)
+
+Q.43 Which of the following Public Libraries Acts have the provision of library cess?
+A. Kerala
+B. Manipur
+C. Haryana
+D. Orissa
+  (1) A and B only
+  (2) B and C only
+  (3) A and C only
+  (4) B and C only <p id="
+  Answer: Option (1)
+
+Q.44 Identify Mac Operating System of Apple
+A. Sierra
+B. Mojave
+C. Catalina
+D. Debian
+E. Big Sur
+  (1) A, C, D and E only/
+  (2) B, C, D and E only
+  (3) A, B, C and E only
+  (4) A, B, C and D only <p id="
+  Answer: Option (3)
+
+Q.45 Which among the following are the examples of "Descriptive Metadata"?
+A. Finding aids
+B. Specialized Indexes
+C. Selection criteria for digitization
+D. Curatorial Information
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and D only <p id="
+  Answer: Option (4)
+
+Q.46 Semantic web is based on which of the following types of technologies:
+A. Resources Description Framework (RDF)
+B. Uniform Resource Identifier (URT)
+C. Ontologies
+D. Indentions
+  (1) A, C and D only
+  (2) A, B and D only
+  (3) A, B and C only
+  (4) B, C and D only <p id="
+  Answer: Option (3)
+
+Q.47 Which of the following are the Product and Services of OCLC?
+A. E Z Proxy
+B. Librarians yellow pages
+C. Green Glass
+D. Cataloguing Distribution Service
+  (1) A and B only/
+  (2) B and C only
+  (3) A and C only
+  (4) C and D only/ <p id="
+  Answer: Option (3)
+
+Q.48 Which among the following options are true about the concept "Folksonomy"?
+A. It was coined by Thomas Vanderwal
+B. It was coined in 2009
+C. It was coined in 2004
+D. It was coined by Brian Acton
+E. It was coined by Jan Koum
+  (1) A and C only
+  (2) B and D only/
+  (3) D and E only
+  (4) A and B only <p id="
+  Answer: Option (1)
+
+Q.49 An important Academic Social Networking site, 'ResearchGate' was founded by
+A. Ijad Madisch
+B. Soren Hofmayer
+C. Horst Fickenscher
+D. Brian Acton
+E. Jan Koum
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) B, C and D only
+  (4) C, D and E only <p id="
+  Answer: Option (1)
+
+Q.50 In the context of dialogue between a user and computer through an interface, Tefko Saracevic's Stratified Model
+(1997) when viewed from the human side represents which strata:
+A. Content levels
+B. Processing
+C. Cognitive
+D. Affective
+E. Situational
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) B, D and E only
+  (4) C, D and E only <p id="
+  Answer: Option (4)
+
+Q.51 Which of the following are true about the Z 39.50?
+A. It is an international (ISO 23950) standard
+B. The contextual Query Language is not based on Z 39.50 semantics
+C. It was originally approved by the National Information Standards Organisation (NISO) in 1988
+D. It is maintained by IFLA
+  (1) A and B only
+  (2) A and C only
+  (3) B and C only
+  (4) C and D only <p id="
+  Answer: Option (2)
+
+Q.52 Which of the following are not Posteriorising Common Isolates according to Colon Classification (sixth revised edition)?
+A. Institution
+B. Learned Society
+C. Bibliography
+D. Table
+  (1) B, C and D only
+  (2) A, C and D only
+  (3) A, B and D only
+  (4) A, B and C only <p id="
+  Answer: Option (4)
+
+Q.53 Which of the following are the Data visualization software?
+A. Vosviewer
+B. Zotero
+C. Minitab
+D. NVivo
+  (1) B, C and D only
+  (2) A, C and D only
+  (3) A, B and D only
+  (4) A, B and C only <p id="
+  Answer: Option (2)
+
+Q.54 Which of the following are 'TQM' tools?
+A. Histogram
+B. Pie Chart
+C. Bar graph
+D. Pareto Chart
+  (1) A and B only
+  (2) B and C only
+  (3) A and D only
+  (4) C and D only <p id="
+  Answer: Option (3)
+
+Q.55 Identify web programming languages among the following
+A. Ruby
+B. PL/1
+C. SQL
+D. Python
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and D only <p id="
+  Answer: Option (3)
+
+Q.56 Which of these are based on Linux?
+A. Fedora
+B. Solaris
+C. Ubuntu
+D. Debian
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and D only <p id="
+  Answer: Option (3)
+
+Q.57 Identify open source library automation software
+A. OPALS
+B. LIBRARIAN
+C. KOHA
+D. Evergreen ILS
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and D only <p id="
+  Answer: Option (3)
+
+Q.58 Select expert systems from among the following
+A. DEEPIN
+B. PROSPECTOR
+C. REACTOR
+D. MYCIN
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and D only <p id="
+  Answer: Option (2)
+
+Q.59 An invitational metadata workshop organised at Dublin in 1995 and treated as the birthplace of contemporary
+metadata, was sponsored by
+A. National Centre for Super Computing Application (NCSA)
+B. Institute of Electrical and Electronics Engineering (IEEE)
+C. Online Computer Library Centre (OCLC)
+D. International Electrotechnical Commission (IEC)
+  (1) A and B only
+  (2) A and C only
+  (3) B and C only
+  (4) B and D only <p id="
+  Answer: Option (2)
+
+Q.60 Which of the following are examples of Non‐probability Sampling?
+A. Convenience Sampling
+B. Simple Random Sampling
+C. Quota Sampling
+D. Stratified Random Sampling
+  (1) A and B only
+  (2) A and C only
+  (3) B and C only
+  (4) C and D only <p id="
+  Answer: Option (2)
+
+Q.61 Who among the following were members of the Advisory Committee for Libraries (1957)?
+A. B S Kesavan
+B. S R Ranganathan
+C. P N Kaula
+D. A P Srivastava
+E. D R Kalia
+  (1) A and B only
+  (2) A and C only
+  (3) B and D only
+  (4) A and E only <p id="
+  Answer: Option (4)
+
+Q.62 Which among the following are examples of primary channels of communicating research?
+A. Journals
+B. Encyclopedias
+C. Theses
+D. Thesauri
+E. Biographies
+  (1) A and D only
+  (2) A and C only
+  (3) B and D only
+  (4) C and E only <p id="
+  Answer: Option (2)
+
+Q.63 Which of the following are true about the Special Libraries Association (SLA)?
+A. SLA was formed in the year 1909
+B. John Cotton Dana was the founder President
+C. It has its headquarters in Chicago
+D. Publishes Science and Technology Libraries, a journal
+  (1) A and D only
+  (2) B and C only
+  (3) A and B only
+  (4) C and D only <p id="
+  Answer: Option (3)
+
+Q.64 Which of the following are related to AGLINET?
+A. AGLINET is a voluntary network of agriculture libraries around the world
+B. AGLINET is consortia of agriculture university libraries of India
+C. AGLINET centres provide partner libraries with access to the literature originating in the country or the region
+D. AGLINET is a national network of agriculture libraries in India
+  (1) A and C only
+  (2) A and D only
+  (3) B and D only
+  (4) C and D only <p id="
+  Answer: Option (1)
+
+Q.65 Which among the following represent, "Asynchronous" reference transactions?
+A. E‐Mail
+B. Web Forms
+C. Video Conferencing
+D. Ask A Service
+E. Digital Reference Robots
+  (1) A, B and D only
+  (2) A, B and C only
+  (3) B, C and D only
+  (4) C, D and E only <p id="
+  Answer: Option (1)
+
+Q.66 ist I	ist 11
+. Khuda Baksh Oriental Library	. Tamil Nadu
+Rampur Raza Library	l. Bihar
+. Sarasvati Mahal Library	11. Uttar Pradesh
+. Nehru Memorial Museum & Librar V. Delhi
+Choose the correct answer from the options given below:
+2. A-	Ill, C-I,D-IV
+3. A-I, B-II,C- Ill, D-IV
+4. A- Ill, B-l, C- 11, D -IV
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (2)
+
+Q.67 ist 11
+nfe
+. 69th IFLA General Conference and Council . Access Point Library, Media - information culture
+IF LA General Conference and Council l. Connections, Collaboration, Community
+. 78th IF LA General Conference and Council 11. Libraries now-Inspiring, Surprising, Empowering
+. 82nd 'FOX General Conference and Counci IV. Libraries for the future P ess Development and Partnershi
+Choose the Correct answer from the options given below:
+1 A-I, Ill, IV,D
+4.
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (3)
+
+Q.68 ist I	List 11
+uthor	ource
+. A. K. Das Gupta l. The Rise of Current Composite Bibliograph
+AM Lewin Robinson 11. An Essay in Personal Bibliography
+. T. Besterman	Ill. Systematic Bibliography
+Le Roy Harold Linde IV. The Beginnings of Systematic Bibliograph
+Choose the correct answer from the options given below:
+2. A-I, B- Ill, C- D- 11
+3. A- 11, B-I,C- Ill, D-IV
+4. A- 11, B- Ill, C- IV, D-l
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (4)
+
+Q.69 ist I	ist 11
+. Strategic sharing . Maximising efficiency
+. Paradigmatic sharin 11. Sharing between teachers and students
+. Directive sharing 11. Establishing a novel distinguishable research approac
+. Social sharing	V. Relationship and community-based activities
+Choose the correct answer from the options given below:
+. A- 11, B -l, C- Ill, D-IV
+2.
+3. A-	Ill,D-ll
+4. A- Ill, B- 11, C- IV, D-l
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (2)
+
+Q.70 ist I	List 11
+etadata	Examples
+. Administrative Metadat l. Documentation of the physical condition of responses
+Preservation Metadata 11. Search Log
+. Technical Metadata	Ill. Tracking of system response time
+. Use Metadata	IV. Selection criteria for digitization
+Choose the correct answer from the options given below:
+2. A- IV, B-l,C- Ill, D -11
+3. A- 11, B- IV, c -l, D- Ill
+4. A- Ill, B- C- 11, D-l
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (2)
+
+Q.71 List I
+A. Member checking	l. Attitude Ratings
+8. Likert scale	11. Virtual conversation
+C. Thurstone Equal Appearing Interval Scale Ill. Bipolar scale
+D. Synchronous	IV. Reverification of collected data and interpretations
+  (1) A ‐ IV, B ‐ III, C ‐ I, D ‐ II
+  (2) A ‐ III, B ‐ IV, C ‐ II, D ‐ I
+  (3) A ‐ I, B ‐ II, C ‐ IV, D ‐ III
+  (4) A ‐ III, B ‐ II, C ‐ IV, D ‐ I <p id="
+  Answer: Option (1)
+
+Q.72 MARC T	Field
+A. 020 tag	l. Marks: a personal name main entry (author)
+8. 100 tag	11. Marks the physical description
+C. 300 tag	Ill. Marks a personal name added entry
+D. 700 tag	'V. Marks the International Standard Book Number (ISBN)
+  (1) A ‐ IV, B ‐ I, C ‐ II, D ‐ III
+  (2) A ‐ IV, B ‐ II, C ‐ I, D ‐ III
+  (3) A ‐ II, B ‐ III, C ‐ I, D ‐ IV
+  (4) A ‐ I, B ‐ II, C ‐ IV, D ‐ III <p id="
+  Answer: Option (1)
+
+Q.73 List I
+A. Quantitative Approach	l. Gantt Chart
+8. Scientific Management	11. Bureaucratic Structure
+"C. Behavioural Approach	Ill. PERT / CPM
+D. Organisational Approach	'V. Theory X and Theory Y
+  (1) A ‐ III, B ‐ II, C ‐ IV, D ‐ I
+  (2) A ‐ III, B ‐ IV, C ‐ II, D ‐ I
+  (3) A ‐ IV, B ‐ II, C ‐ I, D ‐ III
+  (4) A ‐ III, B ‐ I, C ‐ IV, D ‐ II <p id="
+  Answer: Option (4)
+
+Q.74 List I
+A, Alexandria	Cornell University
+8. arXiv	11. university of California
+c. UniversÅl bigitål Libra/v	Ill. Universitvöf Illinois
+D. Pro-ect Gutenber	'V. Carne ie Mellon Universi
+  (1) A ‐ I, B ‐ II, C ‐ III, D ‐ IV
+  (2) A ‐ III, B ‐ II, C ‐ I, D ‐ IV
+  (3) A ‐ II, B ‐ I, C ‐ IV, D ‐ III
+  (4) A ‐ IV, B ‐ III, C ‐ I, D ‐ II <p id="
+  Answer: Option (3)
+
+Q.75 List I
+  (1) Screen Magnification Software	l. Microsoft Narrator
+  (2) Screen Reading Software	11. Vaachak
+  (3) Speech Synthesizer Software	Ill. Megadots
+  (4) Braille Translation Software	'V. ChromeVis
+  Answer: Option (3)
+
+Q.76 Arrange the following software according to their year of origin in chronological order :
+A. DSpace
+B. EPrints
+C. GSDL
+D. Omeka
+  (1) C, B, A, D
+  (2) D, A, B, C
+  (3) B, C, D, A
+  (4) A, B, C, D <p id="
+  Answer: Option (1)
+
+Q.77 As per APA Reference Style (6 ed), for a journal article, which sequence of bibliographical elements is correct in the context of reference structure?
+A. Author of the article
+B. Title of the journal
+C. Title of the Article
+D. Year
+E. Pages
+  (1) A, D, C, B, E
+  (2) A, B, C, D, E
+  (3) A, D, B, C, E
+  (4) A, C, B, D, E <p id="
+  Answer: Option (1)
+
+Q.78 Arrange the following e‐learning initiatives related to higher education in India in chronological order:
+A. SWAYAM MOOCs
+B. e ‐ gyan kosh
+C. e ‐ PG Pathshala
+D. NPTEL
+  (1) A, B, C, D
+  (2) B, C, D, A
+  (3) B, D, C, A
+  (4) C, D, A, B <p id="
+  Answer: Option (3)
+
+Q.79 Arrange the steps of the "Digital Reference Model" derived from Lankes (1998) and Virtual Reference Desk Project (1998) in the correct sequence
+A. Triage
+B. Experts Answer Formulation
+C. Tracking
+D. Question Acquisition
+E. Resource creation
+  (1) A, C, B, D, E
+  (2) C, D, B, A, E
+  (3) E, B, C, A, D
+  (4) D, A, B, C, E <p id="
+  Answer: Option (4)
+
+Q.80 Arrange the following Public Libraries Acts according to their year of enactment in ascending order :
+A. Gujarat
+B. Chattisgarh
+C. Rajasthan
+D. Goa
+  (1) B, A, C, D
+  (2) D, A, C, B
+  (3) D, C, A, B
+  (4) A, D, C, B <p id="
+  Answer: Option (2)
+
+Q.81 Arrange in sequence the following books authored by S. R. Ranganathan in order of their first publication.
+A. Documentation Genesis and Development
+B. Library Manual
+C. Classified Catalogue Code
+D. Prolegomena to Library Classification
+  (1) C, D, B, A
+  (2) D, C, B, A
+  (3) D, B, C, A
+  (4) C, B, D, A <p id="
+  Answer: Option (1)
+
+Q.82 Arrange the following layers in their correct sequence in the OSI Model.
+A. Network Layer
+B. Physical Layer
+C. Presentation Layer
+D. Data Link Layer
+E. Application Layer
+  (1) D, A, C, B, E
+  (2) A, C, E, B, D
+  (3) B, D, A, C, E
+  (4) C, A, B, E, D <p id="
+  Answer: Option (3)
+
+Q.83 Arrange the following reference and information sources according to their first year of publication:
+A. Europa Year ‐ Book
+B. Whitaker's Almanac
+C. Guinness Book of World Records
+D. Statemen's Year ‐ Book
+  (1) B, D, C, A
+  (2) B, A, D, C
+  (3) D, A, B, C
+  (4) D, B, A, C <p id="
+  Answer: Option (4)
+
+Q.84 Arrange the following with their year of establishment in ascending order ‐
+A. American National Standards Institute
+B. International Telegraph Union
+C. Internet Engineering Task Force
+D. World Wide Web Consortium
+  (1) C, D, A, B
+  (2) D, A, B, C
+  (3) A, B, C, D
+  (4) B, A, C, D <p id="
+  Answer: Option (4)
+
+Q.85 Arrange the following by their year of creation in ascending order :
+A. Moris Worm
+B. Creeper Virus
+C. Storm Botnet
+D. Animal (Trojan)
+  (1) A, C, D, B
+  (2) C, B, A, D
+  (3) B, D, A, C
+  (4) D, A, C, B <p id="
+  Answer: Option (3)
+
+Q.86 Assertion A: e‐Granthalaya can be customised by the library.
+Reason R: Libraries opting for e‐Granthalaya have to pay NIC for hosting, maintenance etc.
+  (1) Both A and R are true and R is the correct explanation of A
+  (2) Both A and R are true but R is NOT the correct explanation of A
+  (3) A is true but R is false
+  (4) A is false but R is true <p id="
+  Answer: Option (4)
+
+Q.87 Assertion A: No need to have registration for the copyright works in India.
+Reason R: As per the Berne Convention, copyright protection is obtained automatically.
+  (1) Both A and R are true and R is the correct explanation of A
+  (2) Both A and R are true but R is NOT the correct explanation of A
+  (3) A is true but R is false
+  (4) A is false but R is true <p id="
+  Answer: Option (1)
+
+Q.88 Statement I: Yahoo can explore more count of web sites while searching a query than Metacrawler.
+Statement II: Meatcrawler is a Metasearch engine.
+  (1) Both Statement I and Statement II are correct
+  (2) Both Statement I and Statement II are incorrect
+  (3) Statement I is correct but Statement II is incorrect
+  (4) Statement I is incorrect but Statement II is correct <p id="
+  Answer: Option (4)
+
+Q.89 Assertion A: Federated search was developed to provide simplified access to electronic content that libraries acquire.
+Reason R: INFEED supports access to e‐resources in university libraries.
+  (1) Both A and R are true and R is the correct explanation of A
+  (2) Both A and R are true but R is NOT the correct explanation of A
+  (3) A is true but R is false
+  (4) A is false but R is true <p id="
+  Answer: Option (2)
+
+Q.90 Assertion A: A Web Portal is a specially designed website that brings information from diverse sources.
+Reason R: The majority of public libraries in India are using web portals.
+  (1) Both A and R are true and R is the correct explanation of A
+  (2) Both A and R are true but R is NOT the correct explanation of A
+  (3) A is true but R is false
+  (4) A is false but R is true <p id="
+  Answer: Option (3)
+
+[PASSAGE]
+Philosophy of science consists of epistemological problems as well as other kinds of philosophical problems related to science. Epistemology is an important philosophical subdiscipline concerned with the nature, sources and limits of knowledge. A crude classification of basic epistemologies is: Rationalism stresses the role of a priori theorising. Empiricism stresses observation. Historicism stresses the role of background knowledge. Pragmatism stresses the role of analysing values and goals.
+Pragmatic view is probably the most relevant to information science. This sees living and acting in the world as constituting the a priori of human knowledge. Value‐knowledge, factual knowledge and procedural knowledge are three types of knowledge. Having value‐knowledge means knowing what fulfils the criteria of good values. Having factual knowledge means having true beliefs about the three worlds in which one is living. Having procedural knowledge means knowing how to carry out a specific act or act sequence. Knowledge can be unarticulated or articulated. Unarticulated knowledge is, for instance, tacit knowledge, familiarity, knowledge by acquaintance. The pragmatic view of knowledge is of special importance to Library and Information Science because it is connected to the societal role of LIS institutions, whether they are scientific or commercial, or public libraries serving democracy and enlightenment.
+
+Q.91 Which of the following branches of Philosophy studies the nature, origin, and limits of human knowledge?
+  (1) Metaphysics
+  (2) Ethics
+  (3) Epistemology
+  (4) Logic <p id="
+  Answer: Option (3)
+
+Q.92 Which one of the following methods states that knowledge comes primarily from the sensory experience?
+  (1) Rationalism
+  (2) Historicism
+  (3) Pragmatism
+  (4) Empiricism <p id="
+  Answer: Option (4)
+
+Q.93 Which of the following is not a reason for the pragmatic view of knowledge of special importance to library and information science?
+  (1) Connected to the societal role of LIS institutions
+  (2) Public libraries serving democracy and enlightenment
+  (3) Living and acting in the world as constituting the 'a‐priori' of human knowledge
+  (4) Is a representation of reality or a 'Mirror of Nature <p id="
+  Answer: Option (4)
+
+Q.94 Knowledge exercised in the performance of some task' is a
+  (1) Procedural knowledge
+  (2) Factual knowledge
+  (3) Value knowledge
+  (4) Social knowledge <p id="
+  Answer: Option (1)
+
+Q.95 Which one of the following knowledge types is difficult to transfer to another person ?
+  (1) Articulated knowledge
+  (2) Social knowledge
+  (3) Declarative knowledge
+  (4) Tacit knowledge <p id="
+  Answer: Option (4)
+
+[PASSAGE]
+In higher degree research, it is expected that no significant work is left in the Literature Review. Undergraduate research
+would be expected to discuss all of the most prominent research. A literature review is a critical discussion of all the
+significant available literature that contributes to the understanding of a subject. A literature review is a written document
+that presents a logically argued case. There are six steps in the literature review process: topic selection, literature search;
+developing an argument; literature survey; critique and write a review. The literature review process requires four
+separate skills such as the ability to search appropriate sources and scan the literature efficiently, to use manual and online
+methods, to identify and obtain a set of useful articles, chapters and books; the ability to judge a source based on a number
+of criteria, including the source itself, the author and the subject; the ability to examine and analyse the content of the
+literature systematically; and the ability to synthesize the various concepts and evidence a researcher has found into a
+structured piece of discursive prose that provides context and background on the research in the area.
+
+Q.96 At which stage the "review of literature" is usually a representative of the most "prominent research"?
+  (1) Master's Level
+  (2) PhD Level
+  (3) Post Doc Level
+  (4) Undergraduate Level <p id="
+  Answer: Option (4)
+
+Q.97 Which among the following is not a characteristic of "Review of Literature"?
+  (1) Statistical Analysis
+  (2) Understanding of the subject
+  (3) In‐depth knowledge
+  (4) Arguments based on logic <p id="
+  Answer: Option (1)
+
+Q.98 The third step of the literature review process stresses on:
+  (1) Logical arguments
+  (2) Writing
+  (3) Topic selection
+  (4) Critique <p id="
+  Answer: Option (1)
+
+Q.99 Which among the following skills is required to synthesize concepts that can provide context and background of the research problem?
+  (1) Ability to examine and analyse the context
+  (2) Concept and evidence formulation
+  (3) Potential to search appropriate sources
+  (4) Judging a source <p id="
+  Answer: Option (2)
+
+Q.100 Evaluation of a source for the process of review does not depend on:
+  (1) Source
+  (2) Author
+  (3) Language
+  (4) Subject <p id="
+  Answer: Option (3)
+

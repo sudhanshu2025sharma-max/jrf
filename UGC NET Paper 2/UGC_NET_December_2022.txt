@@ -1,0 +1,800 @@
+UGC NET December 2022 — Complete Combined Question Paper (78 Questions)
+========================================================================
+
+Q.1 Which of the following are true of CILIP?
+A. CILIP is the library and information association of Europe
+B. Membership is open to everyone working with information, knowledge, data or libraries
+C. The president is elected by members directly for two years
+D. CILIP was formed by the merger of Library Association and Institute of Information Scientists
+E. It has its headquarters at London.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) B, D and E only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.2 Which	of- the	following	are	identified	categories	of documents	as	suggested	by	S.R.
+Ranganathan?
+A. Primary document
+B. Neo Conventional document
+C. Meta document
+D. Non-conventional document
+E. Secondary document
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) C, D and E only
+  (4) D, E and A only
+  Answer: Option (2)
+  Explanation: Based on the "physical characteristics" of documents S. R. Ranganathan classified documentary sources of information into four categories. These also reflect the chronological order of their development. They are: Conventional Documents: Examples: books, periodicals, maps, atlases, etc. In Conventional documents, the thought content is recorded in a natural language by means of ﻿writing, typing, printing, or by some near-printing process. These are the most popular documents in use. Neo-conventional Documents: Examples: standards, specifications, data and the like, etc. Neo- conventional documents are a new class of micro-document, such as standards, specifications, patents, data of properties in natural sciences and their applications, reaction formulae in chemistry, differential clinical data in medicine, and press cuttings of current opinion and news in the field of social sciences, etc. Non-conventional Documents: Examples: microcopy, audio, visual, and audio-visual documents, etc. Micro reproduction of "Conventional documents," Non-conventional documents are a record in non-conventional size, shape, or material. Meta-documents: Record of national or social phenomenon got through instrumental and mechanical devices--unmitigated by the human brain. A meta-document is an instrument record of natural and social phenomena made directly unmediated by the human mind even before it got transformed into thought and got into the human mind. Instrument technology, photography, radar, and various other elements have made such instrument-record of natural and social phenomena possible.
+
+Q.3 Tools used for RSS Feeds include:
+A. Feedity
+B. Web RSS
+C. Feed Fire
+D. Jot Spot
+E. Edit me
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) A, D and E only
+  (4) B, C and D only
+  Answer: Option (1)
+
+Q.4 Electronic Information Service is one that is
+A. generated on the basis of digital information resource
+B. received by the user in digital format
+C. when downloaded printouts are delivered to the users by the library
+D. available in the 'form of access' through internet.
+Choose the most appropriate answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) A, B and D only
+  (4) C, D and A only
+  Answer: Option (3)
+
+Q.5 Which of the following measures Lankes brought to assess the quality of digital reference
+services?
+A. Outcome measures
+B. Income measures
+C. Process measures
+D. Economic measures
+E. Electronic measures.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) A, C and E only
+  (4) B, C and D only
+  Answer: Option (2)
+  Explanation: Lankes has laid down the following measures/components for assessing the quality of digital reference services rendered by any library or information centre or organisation. Outcome Measures (Quality of Answers): Accuracy of response, appropriateness to user audience, opportunities for interactivity, instructiveness, and impacts resulting from the digital reference process. Process Measures (Effectiveness and Efficiency of Process): Service accessibility, timeliness of response, clarity of service procedures, service extensi veness (percentage of questions
+
+Q.6 Biotechnology Information System covers:
+A. Genetic Engineering
+B. Electrical Engineering
+C. Chemical Engineering
+D. Immunology
+E. Neuro Informatics.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) A, D and B only
+  (4) A, D and E only
+  Answer: Option (4)
+
+Q.7 Sears list of Subject Headings include:
+A. Narrow Term
+B. Related term
+C. Broader Term
+D. Nearer Term
+E. Important Term
+Choose the most appropriate answer from the options given below:
+  (1) A, D and E only
+  (2) B, D and E only
+  (3) A, B and C only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.8 George Wilhelm Friedrich Hegol described the triadic scheme of knowledge classification into?
+A. Natural Science
+B. Logic Science
+C. Mental Science
+D. General Science
+E. Humanities
+Choose the most appropriate answer from the options given below:
+  (1) A, B and D only
+  (2) B, C and E only
+  (3) A, B and C only
+  (4) A, B and E only
+  Answer: Option (3)
+
+Q.9 Which of the flowing are stages of Kurt Lewin's Change Management Model?
+A. Changing
+B. Unfreezing
+C. Preliminary Diagnosis
+D. Designing Autonomy
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) B and C only
+  (3) C and D only
+  (4) A and D only
+  Answer: Option (1)
+  Explanation: The Kurt Lewin model focuses on successfully implementing change by adjusting collective mindsets. The Kurt Lewin model follows a 3-stage process: The 'unfreeze' phase • The 'change' phase The 'refreeze' phase
+
+Q.10 Which of the following are basic components of any MBO system?
+A. Setting objectives
+B. Developing Action Plans
+C. Conducting periodic reviews
+D. Provision for jobs requiring trial operation
+Choose the most appropriate answer from the options given below:
+  (1) A, B and D only
+  (2) B, C and D only
+  (3) A, B and C only
+  (4) A, C and D only
+  Answer: Option (3)
+
+Q.11 Which of the following are principles of Scientific Management?
+A. Job Analysis
+B. Unity of Command
+C. Division of Labour
+D. Stability of Tenure
+E. Maximum profits
+Choose the most appropriate answer from the options given below:
+  (1) A, C and D only
+  (2) B. C and E only
+  (3) A, C and E only
+  (4) B, C and D only
+  Answer: Option (3)
+
+Q.12 Address space of the IP address is divided into following parts:
+A. Registry
+B. Type prefix
+C. Identifier
+D. Rest of Address
+E. Type identifier
+Choose the correct answer from the options given below:
+  (1) A and C only
+  (2) A and E only
+  (3) Band D only
+  (4) C and D only
+  Answer: Option (3)
+
+Q.13 The presentation layer of OSI model has following functions:
+A. Reduces number of bits to be sent over the network
+B. Translates Data into standard format to be sent on the network
+C. Acts as a window for end users
+D. Inserts check points
+E. Prevents unauthorized users.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) C, D and E only
+  (3) A, B and E only
+  (4) A, B and D only Answer: 3 Explanation: The presentation layer, being the 6th layer in the OSI model, performs several types of functions, which are described below- Presentation layer format and encrypts data to be sent across the network. This layer takes care that the data is sent in such a way that the receiver will understand the information (data) and will be able to use the data efficiently and effectively. This layer manages the abstract data structures and allows high-level data structures (example- banking records), which are to be defined or exchanged. This layer carries out the encryption at the transmitter and decryption at the receiver. This layer carries out data compression to reduce the bandwidth of the data to be transmitted (the primary goal of data compression is to reduce the number of bits which is to be transmitted). This layer is responsible for interoperability (ability of computers to exchange and make use of information) between encoding methods as different computers use different encoding methods. This layer basically deals with the presentation part of the data. Presentation layer carries out the data compression (number of bits reduction while transmission), which in return improves the data throughput. This layer also deals with the issues of string representation. The presentation layer is also responsible for integrating all the formats into a standardized format for efficient and effective communication. This layer encodes the message from the user-dependent format to the common format and vice-versa for communication between dissimilar systems. This layer deals with the syntax and semantics of the messages. This layer also ensures that the messages which are to be presented to the upper as well as the lower layer should be standardized as well as in an accurate format too. Presentation layer is also responsible for translation, formatting, and delivery of information for processing or display. This layer also performs serialization (process of translating a data structure or an object into a format that can be stored or transmitted easily). Reference: https://www.geeksforgeeks.org/presentation-layer-in-osi-model/ 57. Digital signature can provide for a message. A. Authentication B. Clarity C. Integrity D. Re-transmission E. Non-repudiation. Choose the most appropriate answer from the options given below: 1. A, B and D only 2. B, C and D only 3. C, D and E only 4. A, C and E only
+  Answer: Option (4)
+  Explanation: Digital signature ensure integrity, authentication and non-repudiation. Whereas, confidentiality can be achieved with the help of encryption.
+
+Q.14 Artificial Narrow Intelligence has the following features:
+A. Referred as weak Al
+B. Referred as strong Al
+C. Used in facial recognition
+D. Ability to solve any problem
+E. Used in cars.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) B, C and E only
+  (4) A, C and E only
+  Answer: Option (4)
+  Explanation: Artificial narrow intelligence (ANI), also referred to as weak Al or narrow Al, is the only type of artificial intelligence we have successfully realized to date. Narrow Al is goal- oriented, designed to perform singular tasks - i.e. facial recognition, speech recognition/voice assistants, driving a car, or searching the internet - and is very intelligent at completing the specific task it is programmed to do.
+
+Q.15 DEITY has awarded the project entitled "Centre of Excellence for Digital Preservation" to which of
+the following agencies?
+A. C-DAC, Pune
+B. C-DAC, Bangalore
+C. C-DAC, Noida
+D. C-DAC, Delhi
+E. IIT, Delhi
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) A and C only
+  (3) B and D only
+  (4) D and E only
+  Answer: Option (2)
+
+Q.16 DROMBORA was developed and released by?
+A. DCC
+B. DPE
+C. 11 T, Bombay
+D. C-DAC, Bangalore
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) B and C only
+  (3) C and D only
+  (4) A and D only
+  Answer: Option (1)
+
+Q.17 Webometric research includes longitudinal quantitative studies of
+A. Web citation analysis
+B. Blog analysis
+C. Web pages
+D. Search engine designing.
+Choose the most appropriate answer from the options given below:
+  (1) A, B and D only
+  (2) A, Cand D only
+  (3) A, B and C only
+  (4) B, C and D only
+  Answer: Option (3)
+  Explanation: According to Björneborn & Ingwersen (2004), the definition of webometrics is "the study of the quantitative aspects of the construction and use of information resources, structures and technologies on the Web drawing on bibliometric and informetric approaches." Thelwall, who has contributed immensely for the growth of webometric research, has identified key areas of webometrics. They are:
+
+Q.18 The important measures of dispersion are:
+A. Mean
+B. Standard Deviation
+C. Mean Deviation
+D. Range
+Choose the most appropriate answer from the options given below:
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) B, C and D only
+  (4) A, B and D only
+  Answer: Option (3)
+  Explanation: Standard Deviation, Variance, and Range are measures of dispersion, but the Mean, Mode, and Median are the measure of central tendency.
+
+Q.19 Which of the following are true of libraries of ancient India?
+A. Earliest written recorded materials found are the inscriptions on stone pillars of king Ashoka
+B. Nalanda library flourished till twelveth Century
+C. Ratna-Sagara is a seven-storied building D. Itsing visited Nalanda University
+E. Temple libraries existed before 10th Century A.D.
+Choose the correct answer from the options given below:
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) A, B and D only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.20 Which of the following constitute Marketing Mix?
+A. Product
+B. Promotion
+C. Price
+D. Purchasing power
+E. Portability
+Choose the correct answer from the options given below:
+  (1) A, B and D only
+  (2) B, C and E only
+  (3) C, D and E only
+  (4) A, B and C only
+  Answer: Option (4)
+  Explanation: The four Ps are the four essential factors involved in marketing a product or service ﻿to the public. The four Ps are the key considerations that must be thoughtfully reviewed and wisely implemented in order to successfully market a product or service. They are product, price, place, and promotion. The concept of the four Ps has been around since the 1950s. As the marketing industry has evolved, other Ps have been identified: people, process, and physical evidence.
+
+Q.21 Match List I with List 11
+LIST I (Library Acts)	LIST 11 (Features)
+A.	Manipur Public Libraries Act	l.	Bill drafted in 1959
+B.	Kerala Public Libraries Act	11.	No library cess
+C.	Mizoram Public Libraries Act	Creation of state Library Service
+D.	Karnataka Public Libraries Act	IV.	Recognizes 4 categories of library
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A-ill, B-l, c-IV, D-ll
+  (3) A-ll, B-l, c-IV, D-lll
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (3)
+
+Q.22 Match List I with List 11
+LIST I (Database/Sites)	LIST 11 (Features)
+A.	Expert database	l.	Scopus
+B.	Online database	1
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A-ll, B-lll, c-IV, D-l
+  (3) A-ill, B-lV, c-l, D-ll
+  (4) A-IV, B-l, c-lll, D-ll
+  Answer: Option (4)
+
+Q.23 Match List I with List 11
+LIST I (File/Format)	LIST 11 (Standards for Data Handling)
+A.	Page description	l.	SGML
+B.	Structured documents	11.	RAM/RM 2
+C.	Moving images	Post Script Level
+D.	Audio format	IV.	GIF89A
+Choose the correct answer from the options given below:
+  (1) A-I, B-lll, c-IV, D-ll
+  (2) A-I, B-lll, c-ll, D-lV
+  (3) A-ll, B-lll, c-l, D-lV
+  (4) A-ill, B-l, c-IV, D-ll
+  Answer: Option (4)
+
+Q.24 Match List I with List 11
+LIST I (Isolates/Facets)	LIST 11 (Fundamental categories) CC 7th ed.
+A.	Medicine	l.	p
+B.	Heart	11.
+C.	Morphology
+D.	Therapeutics	IV.	MP
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-l, D-lV
+  (2) A-ill, B-l, c-IV, D-ll
+  (3) A-I, B-ll, c-lll, D-lV
+  (4) A-IV, B-l, c-lll, D-ll
+  Answer: Option (2)
+
+Q.25 Match List I with List 11
+LIST I (Activities/Services)	LIST 11 (Types of libraries)
+A.	Story telling	l.	Public libraries
+B.	Community information services	11.	School libraries
+c.	Theses collection	Industrial libraries
+D.	R & D Activies	lv.	University libraries
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A-IV, B-lll, c-ll, D-l
+  (3) A-ll, B-l, c-IV, D-lll
+  (4) A-ill, B-lV, c-l, D-ll
+  Answer: Option (3)
+
+Q.26 Match List I with List 11
+LIST I (Theory)	LIST 11 (Propounders)
+E. Bureaucratic Organization	F. Henri Fayol
+B.	G. Change Management Theory	H. Peter Drucker
+c.	l.	Administrative Management	J.	Max Weber
+D.	K. Management by Objectives	L. Kurt Lewin
+Choose the correct answer from the options given below:
+  (1) A-IV, B-lll, c-l, D-ll
+  (2) A-I, B-lV, c-lll, D-ll
+  (3) A-ll, B-lll, c-IV, D-l
+  (4) A-ill, B-lV, c-l, D-ll
+  Answer: Option (4)
+
+Q.27 Match List I with List 11
+LIST I (Laws)	LIST 11 (Explanation)
+A.	Bradford's law	l.	Author productivity
+B.	Lotka's law	Sharing of one or more	references by two
+documents
+c.	Zip's law	Law of scattering
+D.	Bibliographic coupling	IV.	Usage of words by individuals
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-IV, D-lll
+  (2) A-ll, B-l, c-lll, D-lV
+  (3) A-ill, B-l, c-IV, D-ll
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (3)
+
+Q.28 Match List I with List 11
+LIST I (Cryptography related terms)	LIST 11 (Meaning)
+A.	Plain text	l.	Transforms the cipher text to plain text
+B.	Cipher text	11.	After the message is transformed
+C.	Encryption	111.	The	original	message	before	being
+transformed
+D.	Decryption	IV.	Transforms plain text to cipher text
+Choose the correct answer from the options given below:
+  (1) A-ll, B-lll, c-IV, D-l
+  (2) A-lil, B-ll, c-IV, D-l
+  (3) A-IV, B-lll, c-ll, D-l
+  (4) A-ll, B-lll, c-l, D-lV
+  Answer: Option (2)
+
+Q.29 Match List I with List 11
+LIST I (Questions pertaining to)	LIST 11 (Attributes)
+A.	Language	l.	Leading personalities specialists,	professionals,
+authors, less known persons
+B.	Background	11.	Location, description, distance, identification
+C.	People	Definition, spelling pronunciation, abbreviations,
+synonyms, antonyms, signs, symbols
+D.	Places	IV.	General	Information, self-education, all	about
+something about something on
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A-ill, B-lV, c-l, D-ll
+  (3) A-ll, B-lll, C- IV, D-l
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (2)
+
+Q.30 Match List I with List 11
+LIST I (Item)	LIST 11 (Explanation)
+A.	Budapest Treaty	l.	Unified procedure for filing patent application in
+each of its member countries.
+B.	Patent Cooperation Trea	11.	Common	Classification	for	patents	published,
+utility models and utility certificate.
+C.	International	Ill.	Internationally agreed number for identification
+Classification	of data.
+D.	INID	IV.	Applicants	deposits the	material	in	any one
+recognized	institution.	It is	not necessary to
+deposit again in other country.
+Choose the correct answer from the options given below:
+  (1) A-ill, B-ll, c-l, D-lV
+  (2) A-ll, B-l, c-lll, D-lV
+  (3) A-IV, B-l, c-ll, D-lll
+  (4) A-I, B-lll, c-ll, D-lV
+  Answer: Option (3)
+
+Q.31 Given below are two statements: One is labelled as Assertion A and the other is. labelled as
+Reason R.
+Assertion A: Conflict is a natural by-product of people's interactions in organizations and cannot
+be eliminated
+Reason R: Conflict arises because organizational members have common goals.
+In the light of the above statements, choose the most appropriate answer from the options
+given below.
+  (1) Both A and R are correct and R is the correct explanation of A
+  (2) Both A and R are correct but R is not the correct explanation of A
+  (3) A is correct but R is not correct
+  (4) A is not correct but R is correct
+  Answer: Option (3)
+
+Q.32 Given below are two statements:
+Statement I: UDC is developed on the basis of first edition DDC.
+Statement 11: UDC has both enumerative and analytic-synthetic characters.
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct but statement 11 is incorrect
+  (4) Statement I is incorrect but Statement 11 is correct
+  Answer: Option (4)
+
+Q.33 Given below are two statements:
+Statement I: Bacteria are programs that generally cause denial of service attack.
+Statement 11: Denial of service attack do not affect the existing files or programs.
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct but statement 11 is incorrect
+  (4) Statement I is incorrect but Statement 11 is correct
+  Answer: Option (1)
+
+Q.34 Given below are two statements: One is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion A: Libraries take part in consortia to get access to large number of electronic
+resources.
+Reason R: College libraries invest huge amount of money for getting large number of e
+collections.
+In the light of the above statements, choose the most appropriate answer from the options
+given below.
+  (1) Both A and R are correct and R is the correct explanation of A
+  (2) Both A and R are correct but R is not the correct explanation of A
+  (3) A is correct but R is not correct
+  (4) A is not correct but R is correct
+  Answer: Option (3)
+
+Q.35 is a non-profit organization that enables the sharing and use of creativity and
+knowledge through free legal tools.
+  (1) Creative Commons
+  (2) Sherpa
+  (3) Websites creation
+  (4) Derivative Creation
+  Answer: Option (1)
+  Explanation: Creative Commons is a non-profit organization that enables the sharing and use of creativity and knowledge through free legal tools.
+
+Q.36 Who said, "Where is the information lost in data, knowledge lost in information and wisdom lost
+in knowledge"?
+  (1) Richard Smiraglia
+  (2) Ackoff Russel
+  (3) Allan Frost
+  (4) T. S. Eliot
+  Answer: Option (4)
+
+Q.37 is the informal organizational communication network.
+  (1) Invisible network
+  (2) White Water Rapids
+  (3) Calm Waters
+  (4) Grapevine
+  Answer: Option (4)
+
+Q.38 On recommendations of National Knowledge Commission, which of the following is set up as the
+nodal agency for National Translation Mission?
+  (1) English and Foreign Languages University, Hyderabad
+  (2) Raja Rammohan Roy Library Foundation, Kolkata
+  (3) Central Institute of Indian Languages, Mysuru
+  (4) Raja Rammohan Roy National Agency for ISBN, New Delhi
+  Answer: Option (3)
+  Explanation: The National Translation Mission, or the NTM is (to be) set up by an executive order of the Government, where the nodal agency will be the Central Institute of Indian Languages (CIIL), which has its headquarters in Mysore but with a liaison office in Delhi. The Planning Commission had already granted a major project in the area of translation to the Central Institute of Indian Languages (CIIL), Mysore under the title 'Anukriti'. The translation website titled Anukriti: Translating India was designed to function as a translation service and information site in all the Indian languages. ﻿Reference: https://www.ntm.org.in/downIoad/dprs/NTM DPR-engIish.pdf
+
+Q.39 During the Mughal period the Head Librarian was known as:
+  (1) Darogha
+  (2) Muhatin
+  (3) Nizam
+  (4) Kitabdar
+  Answer: Option (3)
+  Explanation: In 1665, along with the throne, Aurangzeb took hold of the Imperial library. A staunch Muslim, intellectual man, and wise king, he was fond of reading and studying Islamic law. His keen interest in Islamic theology led him to collect books such as commentaries and s of Quran and Hadith which apparently augmented the imperial library collection. During his period, the library had a librarian or Nizam named Muhammad Shah.
+
+Q.40 First Public Library act enacted in the pre-independent India.
+  (1) Kolhapur Public Libraries Act (Karveer Vachan Mandir)
+  (2) Madras Public Libraries Act
+  (3) Baroda Public Libraries Act
+  (4) Travancore Public Libraries Act
+  Answer: Option (1)
+
+Q.41 The first library committee for a university library in India was constituted at?
+  (1) Madras University, Madras
+  (2) Bombay University, Bombay
+  (3) Banaras Hindu University, Varanasi
+  (4) University of Calcutta, Calcutta
+  Answer: Option (4)
+  Explanation: In the meantime, appointment of Calcutta University Commission in 1917 by the then British Government to look into the affairs of Calcutta University earmarked the importance of library in academic institutions. The Commission which under the Chairmanship of M. E. Sadler recommended that "libraries be strengthened, and that training be given to the students and occasionally to the teacher in the use of librarV'.
+
+Q.42 The first commercial full-text legal information service is known as:
+  (1) Manupatra
+  (2) Manusmriti
+  (3) Lexis Nexis
+  (4) National Legal Service Authority
+  Answer: Option (3)
+  Explanation: LexisNexis@ is a leading global provider of content-enabled workflow solutions designed specifically for professionals in the legal, risk management, corporate, government, law enforcement, accounting, and academic! markets. LexisNexis originally pioneered online information with its Lexis@ and Nexis@ services. Part of Reed Elsevier, LexisNexis Legal & Professional serves customers in more than 175 countries with 10,000 employees worldwide.
+
+Q.43 The abstracts in Indian Science Abstracts are arranged using:
+  (1) Dewey Decimal Classification
+  (2) Colon Classification
+  (3) Library of Congress Classification
+  (4) Universal Decimal Classification
+  Answer: Option (4)
+
+Q.44 In LISA database, what is the exact nomenclature used for the field representing the label 'NOFT'.
+  (1) Nowhere
+  (2) Anywhere
+  (3) Anywhere except full text
+  (4) Nowhere full text
+  Answer: Option (3)
+
+Q.45 The first abstracting periodical was published in the field of?
+  (1) Pharmaceutical Chemistry
+  (2) Mathematical Sciences
+  (3) Astrophysics and Atmospheric Services
+  (4) Legal Sciences
+  Answer: Option (1)
+
+Q.46 Motion box is a
+  (1) Knowledge sharing community
+  (2) Video-sharing community
+  (3) Audio-sharing community
+  (4) Document sharing community
+  Answer: Option (2)
+  Explanation: Michael Aubry, the founder of Motion box.
+
+Q.47 'Bibliophile" is a
+  (1) Cataloguer
+  (2) Classificationist
+  (3) Information Specialist
+  (4) Lover of books
+  Answer: Option (4)
+
+Q.48 GIS stands for:
+  (1) Geological Informative Survey
+  (2) Geographic Information System
+  (3) Geographic Information Services
+  (4) Geographic Information Software
+  Answer: Option (2)
+  Explanation: A Geographic Information System (GIS) is a computer system that analyzes and displays geographically referenced information. It uses data that is attached to a unique location. Most of the information we have about our world contains a location reference: Where are USGS stream gages located? Where was a rock sample collected? Exactly where are all of a city's fire hydrants?
+
+Q.49 Which of the following is not a form of index generally?
+  (1) Book index
+  (2) Periodical index
+  (3) Newspaper index
+  (4) Music index
+  Answer: Option (4)
+
+Q.50 Which one of the following is not a vocabulary control?
+  (1) Classified Catalogue Code
+  (2) Subject Headings
+  (3) Classaurus
+  (4) Thesaurus
+  Answer: Option (1)
+
+Q.51 Main entry in the catalogue contains:
+  (1) Minimum Information about a document
+  (2) Nascent Information about a document in brief
+  (3) Maximum Information about a document
+  (4) Specific Information about a document
+  Answer: Option (3)
+
+Q.52 Which one of the following formats is followed in PRECIS to prepare index entries?
+  (1) Two-Line-Three-Part
+  (2) One-Line-Two-Part
+  (3) Two-Line-One-Part
+  (4) Two-Line Two-Part
+  Answer: Option (1)
+
+Q.53 Who developed the idea of Facet Analysis?
+  (1) J. D. Brown
+  (2) Melvil Dewey
+  (3) Henri la Fontaine
+  (4) S. R. Ranganathan
+  Answer: Option (4)
+
+Q.54 CPM was developed by?
+  (1) Koontz and Weihrich
+  (2) United States Navy and Lockneed Aircraft Corporation
+  (3) Dupont Company
+  (4) Dale D. McConkey
+  Answer: Option (3)
+  Explanation: CPM (Critical Path Method) was the discovery of M. R. Walker of DuPont de Nemours & Co. and J. E. Kelly of Remington Rand, circa 1957. The computation was designed for the UNIVAC-I computer. The first test was made in 1958, when CPM was applied to the construction of a new chemical plant. In March 1959, the method was applied to maintenance shut-down at the Du Pont works in Louisville, Kentucky. Unproductive time was reduced from 125 to 93 hours.
+
+Q.55 Who among the following conducted a study at Hawthorne, Illinois plant related to human
+relations school?
+  (1) Chester Barnard
+  (2) Elton Mayo
+  (3) Frederick Herzberg
+  (4) Douglas McGregor
+  Answer: Option (2)
+  Explanation: The legend goes that Elton Mayo researched, theorized, and developed human relations theory based on a 1924—1932 experiment he conducted at the Hawthorne plant of the Western Electric Company in Cicero Illinois.
+
+Q.56 The collection development principle "The best reading for the largest number at the least cost"
+is given by?
+  (1) McColvin
+  (2) Ranganathan
+  (3) Melvil Dewey
+  (4) Drury
+  Answer: Option (3)
+
+Q.57 Who among the following introduced frequency modulation for mobile communication systems
+in 1935?
+  (1) Edwin Armstrong
+  (2) Albert Einstein
+  (3) Tim Burnerlee
+  (4) David Bohm
+  Answer: Option (1)
+  Explanation: In 1935, Edwin Armstrong demonstrated FM and it has been the primary modulation technique used for mobile communication systems throughout the world.
+
+Q.58 Cisa	type of high-level language.
+  (1) Procedural Language
+  (2) Non-procedural Language
+  (3) Scientific Language
+  (4) Business Language
+  Answer: Option (1)
+
+Q.59 Which of the "V" in big data is essential to have ways of detecting and correcting any false,
+incorrect or incomplete data?
+  (1) Variety
+  (2) Velocity
+  (3) Veracity
+  (4) Value
+  Answer: Option (3)
+  Explanation: Veracity is the fourth V in the 5 V's of big data. It refers to the quality and accuracy of data. Gathered data could have missing pieces, may be inaccurate or may not be able to provide real, valuable insight.
+
+Q.60 Which standard for data handling and interchange is used for structured documents?
+  (1) PDF
+  (2) XML
+  (3) JPEG
+  (4) GIF89A
+  Answer: Option (2)
+
+Q.61 In spss,	is in the form of a spread sheet grid into which data can be entered.
+  (1) Data Viewer
+  (2) Data Editor
+  (3) Data dialog box
+  (4) Chart Editor
+  Answer: Option (1)
+
+Q.62 Observing a group without interfering in its normal activities is referred as?
+  (1) Observation under controlled conditions
+  (2) Observation under unstructured conditions
+  (3) Observation under natural conditions
+  (4) Observation under structured conditions
+  Answer: Option (3)
+
+Q.63 Studies which are concerned with describing the characteristics of an individual or of a group is?
+  (1) Applied research
+  (2) Descriptive research
+  (3) Experimental research
+  (4) Historical research
+  Answer: Option (2)
+
+Q.64 FORSA is a
+  (1) Consortium
+  (2) Open Educational Resources Portal
+  (3) Automatic Abstracting Service
+  (4) Federation of Library Associations
+  Answer: Option (1)
+  Explanation: FORSA (Forum for Resource Sharing in Astronomy/ Astrophysics) In the early 1980s, librarians working in institutes where astronomy and astrophysics was one of the major research areas felt the need to establish a forum among the libraries to enable sharing of resources due to the following reasons: Very few institutes in the country were involved in research in astronomy and astrophysics; Considerable interaction already existed between astronomers of institutes doing research in astronomy and astrophysics; No library can be self-sufficient in the resources, and access to the holdings of the member libraries would help in minimising duplication; and The information resources should be used to the mutual advantage of the members as well as for optimum use. Based on the proposed plans made by the members of Forum, the first meeting of the Forum for Resource Sharing in Astronomy/Astrophysics (FORSA) held on July 29, 1981, at Raman Research Institute, Bangalore. Emphasis was placed on obtaining detailed information related to literature in Astronomy and Astrophysics for speedier dissemination of information.
+
+Q.65 Secretariat libraries are part of-
+  (1) Chief Executive Officer's Personal Office
+  (2) Government Secretariats
+  (3) Corporate Offices
+  (4) Public Libraries
+  Answer: Option (2)
+
+Q.66 Who defines hybrid library as "a cross breed which aims to meet the needs of new learning
+environment".
+  (1) Garrod and Oppenheim
+  (2) Oppenheim and Smithson
+  (3) Smithson and Garrod
+  (4) Garrod, Oppenheim and Smith Sen
+  Answer: Option (2)
+
+Q.67 In Satellite Communication, multiple repeaters are known as?
+  (1) Detectors
+  (2) Modulators
+  (3) Station
+  (4) Transponders
+  Answer: Option (4)
+  Explanation: A transponder receives and transmits radio signals at a prescribed frequency range. After receiving the signal, a transponder will at the same time broadcast the signal at a different frequency. The term is a combination of the word's transmitter and responder.
+
+Q.68 Basic requirements for copy rightability are:
+A. A work must be original
+B. A work must be reliable
+C. A work be fixed in a tangible form of expression
+D. A person must be a trustworthy
+E. A work must be a work of a authorship.
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, C and D only
+  (3) A, C and E only
+  (4) B, C and D only
+  Answer: Option (3)
+
+Q.69 MOSCOW declaration refers to-
+A. Media and Information Literacy
+B. Information Consolidation
+C. Raising advocacy programmes
+D. International Conference held in 2012
+E. Organized by UNESCO.
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) B, C and D only
+  (3) B, C and E only
+  (4) A, D and E only
+  Answer: Option (1)
+  Explanation: The International Conference Media and Information Literacy for Knowledge Societies that was held in Moscow on 24-28 June 2012 aimed at raising public awareness of the significance, scale and topicality of the tasks of media and information literacy advocacy among information, media and educational professionals, government executives, and the public at large; at identifying key challenges and outlining policies and professional strategies in this field; and at contributing to improving international, regional and national response to Media and Information Literacy (MIL) issues.
+
+Q.70 Who chaired the committee constituted to formulate NAPLIS tn 1985 ”
+  (1) P.B. Mangla
+  (2) P. Chattopadhyaya
+  (3) Neelameghan
+  (4) A A.C. Tikekar <p id="
+  Answer: Option (2)
+
+Q.71 GIS stands tor:
+  (1) Geological Informative Survey
+  (2) Geographic Information System
+  (3) Geographic Information Services
+  (4) Geographic Information Software <p id="
+  Answer: Option (2)
+
+Q.72 Which of the following is not a Human Resource Planning technique?
+  (1) Expert-Estimation Technique
+  (2) Ranking Technique
+  (3) Trend Projection Technique
+  (4) Modelling Technique <p id="
+  Answer: Option (2)
+
+Q.73 Which type of Barcode printing 1s not long lasting ?
+  (1) Photo Composition Method
+  (2) Laser Printing
+  (3) Thermal Transfer Printing
+  (4) Dot Matrix Printing <p id="
+  Answer: Option (3)
+
+Q.74 Position detection pattern are arranged at corners of OR code.
+  (1) 1
+  (2) 2
+  (3) 3
+  (4) 4 <p id="
+  Answer: Option (3)
+
+Q.75 provides a set of rules for assigning numerical values to answers obtained from respondents.
+  (1) Questionnaire
+  (2) Interview Schedule
+  (3) Research Proposal
+  (4) Code Book <p id="
+  Answer: Option (4)
+
+Q.76 Open Educational Resources and course on Engineering and Technology are available at
+  (1) e-pg pathshala
+  (2) Diksha
+  (3) NROER
+  (4) NPTEL <p id="
+  Answer: Option (4)
+
+Q.77 POST is performed by
+  (1) Operating System
+  (2) Assembler
+  (3) BIOS
+  (4) Linker <p id="
+  Answer: Option (3)
+
+Q.78 Which of the following can be treated as documentation lst ?
+A. Book review
+B. News index
+C. Current contents
+D. Treatise
+E. News digest
+  (1) A, B and C only
+  (2) D, E and A only
+  (3) B, C and E only
+  (4) B, C and D only <p id="
+  Answer: Option (3)
+

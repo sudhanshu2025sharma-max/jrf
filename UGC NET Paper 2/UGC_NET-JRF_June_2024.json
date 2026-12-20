@@ -1,0 +1,1705 @@
+{
+  "paper_id": "p2_volume_6_ugc_net_jrf_june_2024",
+  "title": "UGC NET-JRF June 2024",
+  "cycle": "UGC NET Official",
+  "exam_date": "2024-01-01",
+  "total_questions": 106,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Match the List —l with List- 11\nList —I (Concept/Method)\tList —11 (Explanation)\nA. TQM Tools\tl. Book repair and binding, Digitalization lab, Cafeteria\nB. Far end of the library\t11. Direct — Purchase of Periodicals\nC. The agency method\tIll. Newark charging system\nD. John Cotton Dana\tIV. Pareto Analysis charts\nChoose the correct answer from the options given below",
+      "options": [
+        "A- 11, B- Ill C- IV, D- I",
+        "A- l, B- IV, c-lll, D- 11",
+        "A-IV, B-l, C- 11, D- Ill",
+        "A- 11, B- l, C- Ill, D- IV"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Probability distribution of all the possible means of random samples of a given sample size refers\nto:",
+      "options": [
+        "Sampling distribution of mean",
+        "Distribution of sample",
+        "Distribution of population",
+        "Probability distribution of sample"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Two- way interaction\nC.f\tIll.\tRole definer\nIV. Author attributed action\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B- 11, C- IV, D- Ill",
+        "A- Ill, B- IV, c-l, D-ll",
+        "A-1, B-lll, c-l, D- IV",
+        "A- IV, 8-1, c-lll, D-ll"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Belkin is associated with:",
+      "options": [
+        "Cataloguing",
+        "Classification",
+        "Documentation",
+        "Information theory"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "CERL stands for:",
+      "options": [
+        "Consortium of European Research Libraries",
+        "Community for European Research Libraries",
+        "Consortium for East Asia Research Libraries",
+        "Collection of European Research Libraries"
+      ],
+      "correct_option": 1,
+      "explanation": "The Consortium of European Research Libraries (CERL) is the international focal point for the engagement with the historic printed books and manuscripts, the written heritage of Europe, represented by the collections of our members and beyond.",
+      "source_url": "https://www.cerl.org/ ﻿11. The word \"Data\" was originated from\tword. 1. Greek 2. Latin 3. Spanish 4. Persian"
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "In which year, Delhi Public Library had introduced the mobile service for readers?",
+      "options": [
+        "1951 AD",
+        "1953 AD",
+        "1972 AD",
+        "1996 AD"
+      ],
+      "correct_option": 2,
+      "explanation": "The Mobile Library service was started in the year 1953 to cater the needs of the people living in the rural areas and new colonies of Delhi due to expansion of the city. Library is providing library services at the doorsteps of the readers through mobile vans.",
+      "source_url": "https://dpI.gov.in/index.php/mobiIe-Iibrary-services#:N:text=The%20MobiIe%20Lib rary%20service%20was,the%20readers%20through%20mobiIe%20vans."
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true for Resource Description Framework (RDF)?\nA. RDF is a standard model for data interchange on the web\nB. XML syntax is allowed for RDF data model\nC. RDF cannot merge data\nD. RDF allows structured data only\nE. RDF extends the linking structure of the web to use URI\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only.",
+        "A, C and D only",
+        "A, B and E only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Tags in eXtensible Markup Language are sensitive because:",
+      "options": [
+        "these tags are fixed by the W3C",
+        "these tags are pre-defined",
+        "these tags are standardized already",
+        "these tags are user-defined"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "SHERNI of Information and Library Network is the expert profile network system that:",
+      "options": [
+        "Connects the knowledge, skills and expertise of women across the field of Science, Humanities, Engineering only",
+        "Connects the knowledge, skills and expertise of women across the field of Library and Information Science only",
+        "Connects the knowledge, skills and expertise of women across the various field of studies only",
+        "Connects the knowledge, skills and expertise of women across the Social Science and Engineering only"
+      ],
+      "correct_option": 3,
+      "explanation": "She Research Network in India (SheRNl) is the expert profile network system that connects and leverages the knowledge, skills, and expertise of women across various fields in India. This system aims to empower women by providing opportunities for collaboration, mentorship, and knowledge-sharing. ﻿Reference: https://sherni.infIibnet.ac.in/#:N:text=She%20Research%20Network%20in%201ndia%20(SheRN I)%20is%20the%20expert%20profiIe,mentorship%2C%20and%20knowIedge%2Dsharing.",
+      "source_url": null
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following is an analytical information source?",
+      "options": [
+        "Dictionary",
+        "Almanac",
+        "Directory",
+        "Monograph"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 11,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "An estimate of loss of a few stacks of a library that is made on the basis of thorough checking is\nknown as",
+      "options": [
+        "Stock taking by shelf register",
+        "Sample stock-verification",
+        "Stock taking by master record",
+        "Stock taking by Duplicate set of Book cards"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 12,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Match the List- I with List —11\nList- I\tList- 11\nLibrary Association\tyears of establishment\nA. Gujarat Pustakalays Mandal\tl. 1925\nB. Maharashtra Library Association\t11. 1926\nC. Baroda State Library Association\tIll. 1921\nD. Bengal Library Association\tlv. 1923\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- l, B-ll, c-IV, D- Ill",
+        "A- IV; B-lll, C- 11, D-l",
+        "A- Ill, B-l, C- IV, D- 11",
+        "A-lil, B-lV, c-ll, D-l"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 13,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "In early 1980s, the IJCG established National Information Centres and Inter-University Centers to\nrender\treference\tand\tdocumentation\tservices\tfor\tpromoting\tresearch\tin\texisting\nInstitutes/Universities. Which of the following Universities had got inter university centre?",
+      "options": [
+        "Indian Institute of Science, Bangalore",
+        "Maharaja Sayajirao University, Baroda",
+        "SNDT Women's University, Bombay",
+        "Jawaharlal Nehru University, New Delhi"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 14,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following is not a principle of library expenditure?",
+      "options": [
+        "Principle of Economy",
+        "Principle of Maximum aggregate benefit",
+        "Principle of Advance Planning",
+        "Principle of Demand and Supply"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 15,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following are metadata harvesting service providers?\nA. Udacity (http://www.udacity.com)\nB. Google Scholar (http://scholar/google.com)\nC. NCSTRL (http://www.ncstrl.org)\nD. NPTEL (http://www.nptl.iitm.ac.in)\nE. Search Digital Libraries (http://drtc.isibang.ac.in/sde)\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and E only",
+        "A, B and C only",
+        "B, C and E only",
+        "B, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 16,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of Information?\nA. Information is a property of data\nB. Product of human brain\nC. Information may be abstract or concrete\nD. Information cannot be creative\nE. Information is personal knowledge\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C and D only",
+        "A, B and C only",
+        "A, C and D only",
+        "B, C and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 17,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Who is the author of Basic Reference Sources?",
+      "options": [
+        "S.R. Ranganathan",
+        "Louis Shores",
+        "Dennis Grogan",
+        "Margaret Hutchins"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 18,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of Nalanda University?\nA. Nalanda University was established in 4th century B.C.\nB. Area of library was called Dharma Ganja\nC. Library was housed in three grand buildings\nD. The buildings were named as Ratna-Sagar, Ratna Pithika and Ratna Ranjaka\nE. Ratna Ranjaka was a nine storied building\nChoose the correct answer from the on given below:",
+      "options": [
+        "A, C and D only",
+        "B, C and D only",
+        "A, B and E only",
+        "B, C and E only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 19,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following is a neo-conventional source of information?",
+      "options": [
+        "Atlas",
+        "Patent",
+        "Audio-visual",
+        "Microform"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 20,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Each surviving term of an Expressive Title is denoted by:",
+      "options": [
+        "Supportive Term",
+        "Apparatus Term",
+        "Kernel Term",
+        "Fanciful Term"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 21,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll:\nList-I (Departments of Industries)\tList-II (Purpose)\nA. Small\tIndustries\tDevelopment\tl.\tReceiving\tapplication\tfor\tmajor\nOrganisation (SIDO)\tassistance, examining technical feasibility\nand economic viability\nB. Small Industries Service Institute (SISI)\t11. Coordinating overall policy, planning and\nrendering assistance and advisory services\nC. National Small Industries Corporation\tIll.\tProviding techno- economic services,\n(Nisc)\tmanagement\tand\ttechnical\ttraining\nprograms\nD. Small Entrepreneurs\tIV.\tInfrastructure\tdevelopment\tand\nassistance in implementation of programs\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-ll, c-lll, D-lV",
+        "A-lil, B-lV, C- l, D- 11",
+        "A-1, B-lll, c-IV, D-l",
+        "A-IV, B-l, c-ll, D-lll"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 22,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The statistical test used to investigate the differences among the means of all the populations\nsimultaneously is",
+      "options": [
+        "T-test0",
+        "ANOVA",
+        "Correlation analysis",
+        "Chi- Square Test"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 23,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "The first ever library school in the world was started by?",
+      "options": [
+        "Charles Ammi Cutter",
+        "A.D. Dickinson",
+        "Melvil Dewey",
+        "James Kaiser"
+      ],
+      "correct_option": 3,
+      "explanation": "The first-ever library school in the world was started by Melvil Dewey in 1887 at Columbia College (now Columbia University), New York.",
+      "source_url": null
+    },
+    {
+      "q_number": 24,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Who was not a member of UCG panel on Library and Information Science for the Curriculum\nDevelopment Committee 2001 headed by Prof. C.R. Karisiddappa.",
+      "options": [
+        "Prof Harsha Parekh, SNDT Women's University",
+        "ProfT Vishwanathan, INSDOC",
+        "Prof PS G Kumar, RTM Nagpur University",
+        "Prof MKR Naidu, MS University"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 25,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll\nList-I (Languages)\tList-II (Examples)\nA. Logic Programming Language\tl. Prolog\nB. Front end programming language\t11.\nC. Back end programming Language\tIll. C\"SS\nD. Scripting Programming Language\tIV. Bash\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- l, B- IV, C- Ill, D-ll",
+        "A- l, B-lll, c-ll, D-lV",
+        "A-ll, B-lV, c-lll, D-l",
+        "A-ill, B-l, c-ll, D-lV"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 26,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are advantages of Mobile Library apps?\nA. Storage and display\nB. Quality assurance\nC. Allow users to set preferences\nD. Compatibility\nE. Load contents faster\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B, C only",
+        "B, C, D only",
+        "C, D, E only",
+        "A, D, E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 27,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the technology drives are not part of SMAC system?",
+      "options": [
+        "Social Media",
+        "Mobile Computing",
+        "Data Analytics",
+        "CMS"
+      ],
+      "correct_option": 4,
+      "explanation": "SMAC stands for Social, Mobile, Analytics, and Cloud—four interrelated technologies that are transforming the way businesses operate and innovate. The convergence of these technologies is driving a significant shift in how organizations interact with customers, manage data, and optimize their processes.",
+      "source_url": null
+    },
+    {
+      "q_number": 28,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Who coined the term \"Infoshere\"?",
+      "options": [
+        "Delphi",
+        "Likert",
+        "Luciano Floridi",
+        "Brophy"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 29,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of Librarianship as a profession?\nA. Needs a specialized knowledge\nB. Requires set of principles of professional ethics\nC. Information work is distinct from librarianship says Farradane\nD. Mainly an activity involving service against fee or fees\nE. The term information specialist does not include library professional\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "C, D and E only",
+        "B, D and E only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 30,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Laney described the characteristics of\tdata that cannot be processed by traditional data\nmanagement tools.",
+      "options": [
+        "Geospatial Data",
+        "Linked Data",
+        "Qualitative Data",
+        "Big Data"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 31,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following data collection tool is concerned with broad underlying feelings of\nindividual's life experience?",
+      "options": [
+        "Focused Interview",
+        "Non-directive Interview",
+        "Clinical Interview",
+        "Telephonic Interview"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 32,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following is not a digital library initiative?",
+      "options": [
+        "Google Books Library Project",
+        "Digital Library Federation (DLF)",
+        "Web Library Project",
+        "Million Book Project"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 33,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The first library act was enacted by",
+      "options": [
+        "Congress of the United States",
+        "British Parliament",
+        "Germany Parliament",
+        "Russian Governing Council"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 34,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Webcasting is an example of",
+      "options": [
+        "Internet Technology",
+        "Web Technology",
+        "Push Technology",
+        "Communication Technology"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 35,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The sources of information for the case study method includes:\nA. Confessions\nB. Observations\nC. Life histories\nD. Opinion polling\nE. Interview of individuals\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, D and E only",
+        "A, C, D and E only",
+        "A, B, C and D only",
+        "A, B, C and E only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 36,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll\nList-I (E-Resource)\tList-II (types)\nA. Samarth\tl. Subject gateway\nB. LIS- FORUM\t11. Web portal\nC. Intute\tIll. Bulletin Board\nD. CBBS\tIV. Discussion group\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-lV, c-l, D-lll",
+        "A-ill, B-l, c-ll, D-lV",
+        "A-1, B-lV, c-lll, D-l",
+        "A-IV, B-lll, c-l, D-ll"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 37,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of institutional source of information?\nA. No exclusive referral centre has been operating in India\nB. Clearing house cannot be considered as an institutional source of information\nC. A major part of information needed by social science researcher can he provided by\ninstitutional source\nD. A significant number of journals are published by leamed societies\nE Institutional sources may also be called an informal source\nChoose the most appropriate answer from the options given below:",
+      "options": [
+        "A, D and E only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, C and D only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 38,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "MARC-21 record communication format comprises of:\nA. Leader\nB. Directory\nC. Title\nD. Data Context\nE. Main Entry\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "A, B and D only",
+        "A, C and D only",
+        "A, B and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 39,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of multimedia?\nA. There are six basic elements in multimedia\nB. A mobile user may use multimedia through SMS\nC. CAD/CAM can be used for designing engineering application\nD. Photoshops can be used for network development\nE. Common file types for audio include MP3, WAV and WMA\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "C, D and E only",
+        "B, C and E only",
+        "A, C and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 40,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match the List- I with List-ll\nList-I (Source)\tList-II (Editors)\nA. MC Graw Hill Dictionary of scientific and technical Terms, 1964\tl. James Hastings\nB. ALA Glossary of Library and Information Science , 1963\t11. David R Sills\nC. Encyclopedia of Religion and Ethics 1908-27\tIll. Cybil P Parker\nD. International Encyclopedia of Social Science, 1967\tIV. Heartstill Young\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- IV, B-lll, c-ll, D-l",
+        "A-IV, B-l, c-lll, D-ll",
+        "A-ill, B-l, c-IV, D-ll",
+        "A-lil, B-lV, c-l, D-ll"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 41,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the List-ll with List-ll\nList-I (Information Package service)\tList —11 (contents)\nA. Product Information Brochure\tl.\tIs a study of the salient features of\nproducts processes of competitors\nB. Comparative product profile\t11.\tProvides the\tsalient features\tof the\nproducts relevant to the industries\nC. Patent Information service\tIll. Brings to the notice of the engineers the\nlatest inventions of products formally\nD. Product focus\tIV,\tProvides\texhaustive\tinformation\ton\nnewly developed products of interest to the\nindustry organisation\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- IV, B-l, c-lll, D-ll",
+        "A-I, B-ll, c-lll, D-lV",
+        "A-ll, B-l, c-lll, D-lV",
+        "A-ill, B-ll, c-IV, D- I"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 42,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Which of the following is not a limitation of chain indexing?",
+      "options": [
+        "Chain indexing depends only on class number",
+        "Only last link is specific",
+        "False or Unsought link",
+        "It provides alternative approach to the classified file through reverse rendering"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 43,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "A cyclic recurrence of fundamental categories in the facet analysis of a subject is called:",
+      "options": [
+        "Levels",
+        "Rounds",
+        "Devices",
+        "Isolates"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 44,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Who coined the term \"Invisible college\"?",
+      "options": [
+        "B.C. Brooks",
+        "Peter Drucker",
+        "J.H. Shera",
+        "Diana Crane"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 45,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true in connection with the Agricultural Network Information Centre\n(Ag NIC)\nA. AgNIC was started in 1973\nB. National Agricultural Library of USA was involved as an alliance partner\nC. AgNlC has been renamed as AGRINDEX\nD. AgNlC has a web gateway providing immediate access to a cross-section of evaluated\nagriculture resources\nE. C B Pest database of occurrence and distribution of pesticides is available through AgNlC\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and D only",
+        "B. Cand D only",
+        "A, B and C only",
+        "B. D and E only"
+      ],
+      "correct_option": 4,
+      "explanation": "Conceived in 1993 by George Strawn (National Science Foundation), Nancy L. Eaton (Iowa State University), and Pamela Andre (National Agricultural Library), AgNlC started as an idea for how libraries and other organizations could use the emerging Internet to share information across the broad agricultural community. Further developments in web services, institutional repositories, and portal technologies enabled deployment of the AgNlC Search, an innovative effort that was retired in 2013.",
+      "source_url": "https://agnic.org/history/"
+    },
+    {
+      "q_number": 46,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll.\nList-I (Citing indications)\tList-II (Description)\nA. Ibid.\tl. Refers to the reference listed earlier by the same author\nB. Op. cit.\t11. Refers to citation of sources with multiple authors\nC. Loc. Cit.\tIll. Refers to the same author and service in the immediately\npreceding reference\nD. Et.al.\tIV. Refers to foot note term used to repeat the title and\npage number for a given work\nChoose the correct answer from the option given below:",
+      "options": [
+        "A- l, B- IV, c-lll, D-ll",
+        "A-lil, B-l, c-IV, D- 11",
+        "A-1, B-lll, c-l, D-lV",
+        "A-IV, B-ll, C- Ill, D- I"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 47,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which of the following are types of MIS in an organization?\nA. Executive support systems\nB. Management support systems\nC. Personnel support systems\nD. Software support systems\nE. Decision support systems\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and E only",
+        "A, C and E only",
+        "B, C and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 48,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll:\nList-I (Metrics)\tList-ll ( Term coined by)\nA. Bibliometrics\tl. Vassiy and Mulchenko\nB. H-lndex\t11. Almind and Ingwersen\nC. Webometrics\tIll. Pritchard\nD. Scientometrics\tIV. J.E. Hirsh\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- l, B- 11, c-IV, D-lll",
+        "A-ll, B-lll, c-l, D-lV",
+        "A-IV, B-l, c-lll, D-ll",
+        "A-lil, B-lV, c-ll, D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 49,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following is an implication of the first law of library science?",
+      "options": [
+        "Compact shelving",
+        "Library extension service",
+        "Location of the library",
+        "Implementation of library act"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 50,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "A single schedule that lists all of the simple and compound subjects together with their ready-\nmade class number is called?",
+      "options": [
+        "Faceted Classification",
+        "Analytico Synthetic Classification",
+        "Knowledge Classification",
+        "Enumerative Classification"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 51,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following hold good with databases?\nA. CAS Registry is a factual database\nB. CAS react is a bibliographic database\nC. PubMed is a full text database\nD. ERIC is a numeric database\nE. SCOPUS is a citation database\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C and D only",
+        "A, C and E only",
+        "C, D and E only",
+        "A, B and D only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 52,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The preliminary part of the research report may not include:",
+      "options": [
+        "Table of Contents",
+        "List of tables",
+        "Preface",
+        "Importance of the problem under investigation"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 53,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "The term 'Reprography' was first introduced in:",
+      "options": [
+        "India",
+        "Italy",
+        "Turkey",
+        "Germany"
+      ],
+      "correct_option": 4,
+      "explanation": "The term reprography was coined and introduced as \"office printing\" at the First International Congress on Reprography (1963) in Cologne, Germany.",
+      "source_url": "https://irro.org.in/reprographics-and-its-importance/#:N:text=The%20term%20reprograp hy%20was%20coined,1963)%20in%20CoIogne%2C%20Germany."
+    },
+    {
+      "q_number": 54,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are promotional methods of marketing?\nA. Mailshots\nB. Personal visits\nC. Newsletters\nD. Capacity Building\nE. Rehabilitation\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C and D only",
+        "A, B and C only",
+        "A, B and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 55,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following is a computer program used to search website content and index, over\nthe internet?",
+      "options": [
+        "Search Engine",
+        "Web Browser",
+        "Web Crawler",
+        "Meta Search Engine"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 56,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "If all the non-critical activities start as early as possible, the spare time is the:",
+      "options": [
+        "Latest Finishing Time",
+        "Free Float",
+        "Total Float",
+        "Independent Float"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 57,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are related to INIS?\nA. Membership is open only to inter-governmental organizations that deal with Nuclear research\nB. has its own International Nuclear Library Network\nC. INIS is multi-lingual in nature\nD. INIS was established in 1964\nE. NUCLEUS is IAEA's information resource portal\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and E only",
+        "C, D, and E only",
+        "A, D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 58,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Library pilgrimages are an example of:",
+      "options": [
+        "Saraswati Pooja during Navaratri",
+        "Adult education program",
+        "Library cooperation",
+        "Library extension service"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 59,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-ll. Match the following sections of RTI act, 2015 with the description\nList-I\tList-II\nl. Third party Inspection\nB. 11\t11. Protection of action taken in good faith\nc. 15\tIll. Obligation of authority\nD. 21\tIV. Constitution of state Information Commission\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- l, B- 11, c-lll, D-lV",
+        "A-1, B-lll, c-IV, D- I",
+        "A- Ill, B-l, C- IV, D-ll",
+        "A-IV, B-lll, c-ll, D-l"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 60,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are described as penalty for researchers in UGC (Promotion of Academic\nIntegrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations 2018.\nA. Researchers shall be asked to submit a revised script\nB. Researchers be asked to pay a penalty of Rs.5000/-\nC. Researchers shall be debarred from submitting a revised script\nD. Researchers registration for the research degree shall be cancelled\nE. After there unsatisfactory plagiarism reports bailable arrest warrant will be issued.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "A. C and E only",
+        "A, Cand D only",
+        "B, C and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 61,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List —l with List-ll:\nList-I (Technology)\tList-Il (Function)\nA. Barcode Technology\tl. Is implemented through a federation of registration\nagencies to uniquely identify an object\nB. RFID\t11. Includes tolerance of mis- orientation and obscuration\nC. Flickering\tIll. Is allowing users to read information on the screen but\nnot capture it by screen dumping\nD. DOI\tIV. Is used for identification, location and tracking of items\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- IV, 8-11, c-lll, D-l",
+        "A-ll, B-lll, c-IV, D-l",
+        "A-I, B-lV, c-lll, D-ll",
+        "A-IV, B-ll, c-l, D-lll"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 62,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "'Readers Digest' is an example for:",
+      "options": [
+        "Scholarly journal",
+        "Trade journal",
+        "Popular/General interest periodical",
+        "Current source of information"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 63,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Who coined the term \"Infosphere\"?",
+      "options": [
+        "Delphi",
+        "Likert",
+        "Luciano Floridi",
+        "Brophy <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2024/10/ugc-net-june-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 64,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The word \"Data\" was originated from the word:",
+      "options": [
+        "Greek",
+        "Latin",
+        "Spanish",
+        "Persian <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2024/10/ugc-net-june-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 65,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Reader's Digest is an example of:",
+      "options": [
+        "Scholarly journal",
+        "Trade journal",
+        "Popular/General interest periodical",
+        "Current source of information <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 66,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The surviving term of an Expressive Title is denoted by:",
+      "options": [
+        "Supportive Term",
+        "Apparatus Term",
+        "Kernel Term",
+        "Fanciful Term <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 67,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following is a Social Networking Service primarily used for non-social interpersonal communication?",
+      "options": [
+        "Instagram",
+        "Reddit",
+        "LinkedIn",
+        "Twitter! X <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 68,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "In [job evaluation], actual incidents relevant to the work situation are taken into account, and each employee is made to answer each incident to his supervisor.",
+      "options": [
+        "Informal Plan Method",
+        "Self Rating Method",
+        "Mutual Rating Method",
+        "Critical Plan Method <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 69,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "One nibble equals to how many bits?",
+      "options": [
+        "6",
+        "4",
+        "8",
+        "2 <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 70,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "A bidirectional wireless system that transmits data via LED or infrared light is:",
+      "options": [
+        "Wi-Fi",
+        "Li-Fi",
+        "Mobile communication",
+        "V-SAT <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 71,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "What is the full form of ROMEO in Sherpa ROMEO?",
+      "options": [
+        "Record of Master file for Open Archiving",
+        "Rights of Master Metadata file for Open Archiving",
+        "Record Metadata for Open Archiving",
+        "Rights Metadata for Open Archiving <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 72,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Sequence the following Acts enacted by the Government of India logically from the date of their first enactment:\nA. The Geographical Indications of Goods (Registration and Protection) Act\nB. The Patents Act\nC. The Designs Act\nD. The Trade and Merchandise Act",
+      "options": [
+        "A, B, C, D",
+        "B, C, D, A",
+        "B, D, A, C",
+        "C, D, A, B <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 73,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "In what sequence should one consult the following information sources to understand about \"Referral Service\" with its increasing extension and intention:\nA. Library Science with a Slant to Documentation\nB. Reference Service by S.R. Ranganathan\nC. Harrod's Librarian's Glossary and Reference Book\nD. Encyclopedia of Library and Information Science",
+      "options": [
+        "A, C, D, B",
+        "B, C, D, A",
+        "C, D, B, A",
+        "D, B, A, C <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 74,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Arrange the following steps of the information literacy scope and sequence model in the logical sequence of their operation:\nA. Find\nB. Assess\nC. Create\nD. Question\nE. Gather",
+      "options": [
+        "A, B, C, D, E",
+        "D, A, E,C, B",
+        "D, E, A, B, C",
+        "B, D, A, C, E <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 75,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following Year Books and Directories in ascending order from oldest to latest of their first publication:\nA. Europa World Yearbook\nB. Demographic Yearbook\nC. World of Learning\nD. Commonwealth Universities Yearbook",
+      "options": [
+        "A, B, C, D",
+        "D, C, B, A",
+        "B, C, A, D",
+        "A, D, C, B <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 76,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Information communication processes can be classified broadly into the following four categories in terms of its level. Arrange them in decreasing level of involvement of the number of people in the process:\nA. Interpersonal Communication\nB. Intrapersonal Communication\nC. Group Communication\nD. Mass Communication",
+      "options": [
+        "A, B, C, D",
+        "D, C, A, B",
+        "D, C, A, B",
+        "B, A, C, D <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 77,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "With specific reference to the establishment year, arrange the following consortia in ascending order:\nA. INDEST\nB. FORSA\nC. National Knowledge Research Consortium (NERC)\nD. NGC-DAE Consortium",
+      "options": [
+        "A, B, C, D",
+        "B, C, D, A",
+        "B, D, A, C",
+        "D, B, A, C <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 78,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the steps used in POPSI in the logical sequence:\nA. Content Analysis\nB. Alphabetisation\nC. Modulation\nD. Preparation of entries\nE. Formalisation",
+      "options": [
+        "A, E, C, D, B",
+        "E, A, D, C, B",
+        "B, A, D, C, E",
+        "A, B, C, D, E <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 79,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Treatment for cancer in India arrange the concepts of this title using facet sequence formula of Dr. S.R Ranganathan\nA. Treatment\nB. Medicine\nC. India\nD. Disease\nE. Cancer",
+      "options": [
+        "A, B, D, E, C",
+        "D, A, E, C, В",
+        "E, C, D, B, A",
+        "B, D, E, A, C <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 80,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Arrange the steps of performance appraisal in proper sequence.\nA. Performance improvement planning\nB. Compensation and rewarding good performance\nC. Performance feedback and evaluation D. Potential appraisal\nE. Performance reviewing or progress review",
+      "options": [
+        "A, B, D, C, E",
+        "E, C, B, D, A",
+        "D, C, A, B, E",
+        "B, C, A, D, E <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 81,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the steps of PERT/CPM tn chronological order.\nA. Determine the earliest and latest feasible event times\nB. Identify the precedence relationships among the activities\nC. Identify activities required by the project D. Determine the expected time requirement for each activity\nD. Develop a network diagram of activities and events or nodes showing precedence relationships",
+      "options": [
+        "E, B, D, A, C",
+        "C, B, D, E, A",
+        "B, C, E, D, A",
+        "D, A, E, B, C <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 82,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Arrange the following Web browsers based on their year of invention\nA. Netscape Navigator\nB. Mozilla Firefox\nC. Mosaic\nD. Google Chrome",
+      "options": [
+        "C, A, B, D",
+        "A, B, D, C",
+        "B, A, C, D",
+        "A, B, C, D <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 83,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the layers of Semantic Web Architecture in proper sequence from lower to higher\nA. RIF and SWRL\nB. UNICODE and URI\nC. OWL\nD. XML\nE. RDF",
+      "options": [
+        "C, B, A, D, E",
+        "A, D, B, E, C",
+        "B, D, E, C, A",
+        "D, B, A, E, C <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 84,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange the sample size of population (N=100) according to degree of accuracy with 0.05, 0.035, 0.025, 0.01 and 0.00 respectively.\nA. 80\nB. 94\nC, 89\nD. 100\nE. 99",
+      "options": [
+        "B. D, E, A, C",
+        "D, B, A, C, E",
+        "C, A, E, B, D",
+        "A, C, B, E, D <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 85,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Arrange the typical sections of a research paper in logical order\nA. Brief summary\nB. Statistical analysis\nC. Areas for future research\nD. Research procedure\nE. Objective of the study",
+      "options": [
+        "E, B, D, A, C",
+        "C, A, B, E, D",
+        "A, E, D, B, C",
+        "B, C, A, D, E <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 86,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The following have major initiatives in enhancing education and academic library system in India. Arrange them in reverse chronological order of their foundation\nA. All India Council for Technical Education (AICTE)\nB. National Council of Educational Research and Training (NCERT)\nC. National Institute of Educational Planning and Administration (NIEPA)\nD. State Council of Educational Research and Training (SCERT Delht) E. University Grants Commission (UGC)",
+      "options": [
+        "A, B, C, D, E",
+        "D, C, B, E, A",
+        "A, E, B, C, D",
+        "D, B, A, C, E <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/02/ugc-net-june-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 87,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following relations are found in subject headings?\nA. Subject relations\nB. Equivalence relations\nC. Hierarchical relations\nD. Phase relations\nE. Associative relations",
+      "options": [
+        "A, B, C only",
+        "C, D, E only",
+        "B, C, E only",
+        "B, C, D only <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p2-61-75.html"
+    },
+    {
+      "q_number": 88,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which of the following are types of MIS is an organisation?\nA. Executive support systems\nB. Management support systems\nC. Personnel support systems\nD. Software support systems\nE. Decision support systems",
+      "options": [
+        "A, B and E only",
+        "A, C and E only",
+        "B, C and D only",
+        "C, D and E only <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p2-61-75.html"
+    },
+    {
+      "q_number": 89,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The data security measures include:\nA. Book marking\nB. Antivirus protection\nC. Data encryption\nD. Firewall\nE. Data diddling",
+      "options": [
+        "B, C and D only",
+        "A, B and C only",
+        "A, C and D only",
+        "C, D and E only <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p2-61-75.html"
+    },
+    {
+      "q_number": 90,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The SPSS has three views namely\nA. Help view\nB. Data view\nC. Output view\nD. Variable view\nE. Input view",
+      "options": [
+        "A, B and E only",
+        "B, D and E only",
+        "B, C and D only",
+        "A, B and C only <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p2-61-75.html"
+    },
+    {
+      "q_number": 91,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true in the context of Development Science Information System (DEVSIS)\nA. DEVSIS is related to the field of Science and Technology\nB. Devindex is the principal published product of the DEVSIS\nC. DEVSIS publishes periodic compendia under the title Devprofile\nD. INFOPLAN, a Latin American Planning Information Network has founded some regional DEVSIS centre\nE. DEVSIS is a global decentralised mission-oriented information system",
+      "options": [
+        "A, B, C and D only",
+        "B, C, D and E only",
+        "A, C, D and E only",
+        "A, B, D and E only <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p2-61-75.html"
+    },
+    {
+      "q_number": 92,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-II\nMatch the following use and user studies with their investigations.\nLIST 1\tLIST 11\nA. Information metrics and user studies\tCrawford\nInfonnation Needs and uses\tIL\nOrganizational behavior and infonnation seeking IIL Carol Tenopir\nThe infonnation uses and needs of social scientists\tAuster Eithal\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-11, B-1, c-IV, D-111",
+        "A-111, B-lV, C-1, D-11",
+        "A-1, B-11, C-111, D-lV",
+        "A-111, B-1, c-IV, D-11"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-paper-2-76-90.html"
+    },
+    {
+      "q_number": 93,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-II\nIn respect of PRECIS, match the following role operators with respective descriptions.\nLIST 1\tLIST 11\nole operato\tDescription\nBound co-ordinate concept\n11. Two- way interaction\nIll. Role definer\nAuthor- attributed action\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-1, B-11, c-IV, D-111",
+        "A-111, B-lV, C-1, D-11",
+        "A-11, B-111, C-1, D-lV",
+        "A-IV, B-1, C-111, D-11"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-paper-2-76-90.html"
+    },
+    {
+      "q_number": 94,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-II\nLIST 1\tLIST 11\nFeatures of Information\tInformation service\nInter disciplinary nature of\t1. Indexing classification and storage systems: reference\ninformation scatter\ts er€lce\nB _ Multiplicity of Languages\tIL Information and data analysis and evaluation\nWide variation in quality and\nc.\tIll _ Translation service\nreliability\nCumulation of infonnation Into\tIndexing techniques to interlink subjects: Information\nvast quantities\tanalysis and enquiry service\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-1, B-11, C-111, D-lV",
+        "A-11, B-111, c-IV, D-l",
+        "A-Ili, B-lV, C-1, D-11",
+        "A-IV, B-111, C-11, D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-paper-2-76-90.html"
+    },
+    {
+      "q_number": 95,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-II\nLISTI\tLIST 11\nodes of Formation of Subjects\tDescription\nA. Dissection\tConstruction by overlaying fact on facet\nLammation\t11_ Connecting together two or more Isolate Ideas of same category\nD enudation\tIll _ Cutting a universe of entitles into parts of co-ordinate status\nSuper Imposition\tIV_ Progressive decrease of the extension and increase of the intension\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-lil, B-1, c-IV, D-11",
+        "A-1, B-11, C-111, D-lV",
+        "A-11, B-111, C-1, D-lV",
+        "A-IV, B-1, C-111, D-11"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-paper-2-76-90.html"
+    },
+    {
+      "q_number": 96,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Match the List-I with List-II\nIn case of corporate library', match the information Package Services with contents\nLIST 1\nLIST 11\nInformation Package\tContents\nServices\nProduct Information\nBrochure\tis a study ofthe salient features of products!processes of competitors\nComparative Product IL Provides the salient features of the products relevant to the industries\nProfile\nc. P atent Infonnation\t111. Brings to the notice of the engmeers the latest Inventions of products\nServices\tformal ly\nD. Product Focus\tProvides exhaustive information on newly developed products of\nInterest to the Industry organisation\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-IV, B-1, C-111, D-11",
+        "A-1, B-11, C-111, D-lV",
+        "A-11, B-1, C-111, D-lV",
+        "A-111, B-11, c-IV, D-l"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-paper-2-76-90.html"
+    },
+    {
+      "q_number": 97,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "What indicator of difficulty is used as parameter in readability measurement formulas?",
+      "options": [
+        "Difficulties in mechanical way of phonetics",
+        "Difficulties in text printing with clarity",
+        "Number of repeated editors of the written text",
+        "Length of word and sentences in the written text <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 98,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Which of the following is correct when readability formulas are arranged in reverse chronological order of their formation",
+      "options": [
+        "Dale-Chall Readability formula, PSK Readability Formula, FK Grade Level Formula, McApine EFLAN Formula.",
+        "McApine EFLAN Formula, PSK Readability Formula, FK Grade Level Formula, Dale- Chall Readability Formulas",
+        "McApine EFLAN Formula, FK Grade Level Formula, PSK Readability Formula, Dale- Chall Readability formula",
+        "McApine EFLAN Formula, Dale-Chall Readability formula, FK Grade Level Formula, PSK Readability Formula, <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 99,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Which of the following is not true in relation to the readability of written text?",
+      "options": [
+        "Most literacy works of very high quality pass the readability test",
+        "One of the main aspects of readability is easy flow of reading",
+        "Readability formulas aim to present an analysis of a particular text scientifically.",
+        "Readability formulas are relevant for textbooks <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 100,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u4",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "What does the readability signify for a written text?",
+      "options": [
+        "Readability of a written text signifies the style of printing",
+        "Readability signifies the ease in reading with which a reader can understand a written text",
+        "Readability signifies that all authors have equal capabilities to write or produce readable books",
+        "Readability signifies transforming an illegible text to legible text <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 101,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u5",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "What are the factors to be considered for the future success of readability to produce more readable books?",
+      "options": [
+        "Using mathematical calculations more and more mechanically towards bringing oversimplification in readability formulas",
+        "Making authors more alert to take pre-publication readability tests for their creations and improving accordingly",
+        "Publishing the criticism of the textbooks",
+        "Reading rapidly more and more books <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 102,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Before the printing press, books were incredibly scarce and precious. No technique of mass production being available, each book had to be carefully copied by hand, a process that took thousands of skilled man-hours in transcribing texts, handcrafting ornate covers, and illuminating colorful pages.\nThus, in publicly accessible libraries, books were often shelved with chains for safeguarding the library’s valuable collection from potential thieves while allowing the public to read simultaneously. The chains were fitted to the corner or cover of the books through ringlets and were long enough to allow the books to be taken from their shelves and read. The books were typically shelved with their fore-edges facing the reader, rather than their spines. Although this made finding the right book more challenging, it allowed books to be lifted and opened without needing to be turned around.\nWith the introduction of the printing press, when duplicates became more readily available and significantly affordable, the practice of chaining books to shelves died out. In England, the Francis Trigge Chained Library, established in Grantham in 1598, is claimed to be the first English public library. Wimborne Minster houses the second-largest chained library, founded in 1686 with a donation from Rev. William Stone.\nWorldwide, only a few chained libraries have survived with their original furniture, chains, and books. This includes the library built in the Church of Saint Walpurga in 1564, located in the small town of Zutphen in the Netherlands. The library is now part of a museum that allows visitors to tour and view the library’s original books, furniture, and chains.\nAnother chained library, the Biblioteca Malatestiana in Cesena, Italy, founded in 1454, is significant for being the first civil library in Europe open to the general public. In Ireland, Marsh’s Library in Dublin, built in 1701, is a non-institutional library still housed in its original building. Interestingly, in this case, it was not the books that were chained, but rather the readers were locked into cages to prevent rare volumes from ‘wandering’.\nThe oldest chained book, written in the eighth century, is the Hereford Gospels, found in the Mappa Mundi and Chained Library Museum located in Hereford, England. However, the largest surviving example of a chained library is Hereford Cathedral Library in the UK, established in 1611. It is now open to the public as a tourist attraction and museum with its chains and books intact.\nWhich of the following library 1s the oldest chained book of the eighth century is available?",
+      "options": [
+        "Mappa Mundiand Chained Library Museum, Hereford",
+        "Hereford Cathedral Library, UK",
+        "Chruch of Saint Walpurga Library, Zutphen",
+        "Francis Trigge Chained Library Grantham <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 103,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u2",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Which of the following is correct when chained libraries are arranged according to the reverse chronological order of their foundations",
+      "options": [
+        "Mash's Library, Hereford Cathedral Library, Church of Saint Walpurga Library, Francis Trigga Chained Library, Biblioteca Malatestiana Chained Library.",
+        "Biblioteca Malatestiana Chained Library, Church of Saint Walpurga Library, Francis Trigga Chained Library, Hereford Cathedral Library,Mash's Library.",
+        "Mash's Library, Hereford Cathedral Library, Francis Trigga Chained Library, Church of Saint Walpurga Library, Biblioteca Malatestiana Chained Library",
+        "Biblioteca Malatestiana Chained Library, Church of Saint Walpurga Library, Hereford Cathedral Library, Francis Trigga Chained Library, Mash's Library, <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 104,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u10",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Which of the following Chained Library is considered as the first English Public Library",
+      "options": [
+        "Mappa Mundiand Chained Library Museum, Hereford",
+        "Francis Trigge Chained Library, Grantham",
+        "Mash's Library, Dublin",
+        "Hereford Cathedral Library, UK <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 105,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u2",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Which one of the following is the oldest chained library in Europe ?",
+      "options": [
+        "Biblioteca Malatestiana, Casena",
+        "Francis Trigge Chained Library, Grantham",
+        "Church Saint Zutphen Walpurga",
+        "Marsh's Library, Dublin <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    },
+    {
+      "q_number": 106,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Readability signifies easy comprehension of the text by a reader. There are three main aspects of readability: legibility of the text, easy flow of reading, and easy comprehension. Thus, the readability of a book is dependent on many factors, such as clarity of presentation in terms of language and illustration, as well as the ability of a reader in terms of intellectual level, language proficiency, and mental alertness.\nAll authors may not have equal capability to produce ‘readable’ books. However, they can certainly improve the readability of their books if they understand the readability level of the manuscripts they have produced. Several experts have devised readability formulas to measure the readability of any text.\nMeasurement of readability refers to the process of assessing the extent of ease in reading and understanding a written text. Most readability formulas are based on one semantic factor, i.e., the difficulty of words, and one syntactic factor, i.e., the difficulty of sentences. These formulas assume that longer sentences are harder sentences and longer words are harder words.\nEach readability formula measures text differently, but each formula typically assesses text only at the level of individual words and sentences in a purely mechanical way. They measure certain attributes of words and sentences in isolation, ignoring other important attributes at the sentence level, including how a writer has connected sentences into paragraphs. By applying scientific and mathematical principles, readability formulas aim to present an objective analysis of the readability of a particular text.\nSome of the commonly used readability formulas are:\nDale-Chall Readability Formula (1948)\nPSK Readability Formula (1958)\nGunning’s FOG Index (1964)\nFK Grade Level Formula (1975)\nMcAlpine EFLAW Formula (2006)\nWord processors analyze the text supplied by a user, calculate the number of characters in sentences, words, and syllables, and determine the reading level and grade level of the text by applying any of the readability formulas used by them.\nReadability formulas have many advantages, but they are often criticized as an ‘over-simplification and a critique of creative writing.’ Indeed, most great literary works may fail to pass readability tests, though they are of very high quality. These formulas are more relevant for textbooks and subject books.\nWhile efforts should be made to develop readability formulas that provide more accurate results, authors should also be more alert in taking prepublication readability tests of their creations. This will ensure the availability of more readable books in the future.",
+      "question_stem": "Books, in a chained library, are shelved with chains because",
+      "options": [
+        "The owner of the library denied readers from reading books",
+        "2, The books are arranged with their spines facing the readers.",
+        "With the introduction of printing press, books cost were high due to beautifully printed or hate covers",
+        "Readers were allowed reading valuable collection safeguarding from potential thieves <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/03/ugc-net-june-2024-p291-100.html"
+    }
+  ]
+}

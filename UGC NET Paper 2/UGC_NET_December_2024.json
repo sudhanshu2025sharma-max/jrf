@@ -1,0 +1,1593 @@
+{
+  "paper_id": "p2_ugc_net_dec_2024",
+  "title": "UGC NET December 2024",
+  "cycle": "UGC NET Official",
+  "exam_date": "2025-01-06",
+  "total_questions": 99,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following stages of planning for retrospective conversion process.\nA. Carefully draw documents procedures for efficient workflow.\nB. Identify the necessary training for the staff.\nC. Clearly identify the objectives.\nD. Identify the equipment's requirements.\nE. Specify standards to be used.",
+      "options": [
+        "A, B, C, D, E",
+        "B, D, C, E, A",
+        "A, E, B, D, C",
+        "C, A, E, D, B <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following is an example of a secondary source?",
+      "options": [
+        "A court transcription",
+        "A biography of a famous scientist",
+        "A scientific experiment",
+        "A public speech by a political leader <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which statement is not true about the difference between Mendeley and Zotero?",
+      "options": [
+        "Mendeley has more extensive filtering options than Zotero",
+        "Mendeley offers broader accessibility options, Zotero is available as a website only",
+        "Mendeley provides more versatile support system including online chat, helping guides and a blog, Zotero mainly on its FAQ.",
+        "Mendeley's advantage over Zotero is direct reference formatting on the platform <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Abstract that provides important information about original, summerising the original, principal arguments and principal data, is known as:",
+      "options": [
+        "Critical abstract.",
+        "Indicative abstract",
+        "Informative abstract",
+        "Highlight abstract <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are serious issues of Internet?\nA. Obesity and depression\nB. Age-inappropriate content\nC. Social isolation\nD. Abundant information resources\nE. Global audience",
+      "options": [
+        "A, C and E only",
+        "B, C and D only",
+        "C, D and E only",
+        "A, B and C only <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Identify the correct option(s) among the following: A. The \"Deep Web\" and the \"Surface web\" are the same things.\nB. Deep Web refers to web contents not indexed by search engines like Bing.\nC. The Deep Web is legally used to protect personal information, whereas Surface Web is often used to engage in illegal activities.\nD. Data in Deep Web is stored in a database which is not coded in HTML\nE. SSRN is an example of Deep Web contents.",
+      "options": [
+        "A, C and D only",
+        "B, D and E only",
+        "B, C and D only",
+        "A, D and E only <p id=\""
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "If a significant increase in the use of digital resources and a decline in borrowing printed materials is observed in an academic library, what can be inferred?\nA. Library users prefer digital formats for convenience.\nB. The library's physical collection is useless.\nC. There is a lack of awareness among users about printed resources.\nD. The library has not focused on promoting its physical collection.\nE. Digital resources are more accessible and easier to use compared to printed materials.",
+      "options": [
+        "Only A, B, and D",
+        "Only A, C, and D",
+        "Only A, C, and E",
+        "Only A, B, and E <p id=\""
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "What protocol is specifically designed for secure HTTP communication by adding SSL/TLS encryption?",
+      "options": [
+        "FTP",
+        "SMTP",
+        "TCP/IP",
+        "SHTTP <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Presently International Federation of Library Associations and Institutions (IFLA) is having ongoing advisory committees as follows:\nA. Committee on Standards\nB. Committee on Public Libraries\nC. Committee on Cultural Heritage\nD. Committee on Copyright and other Legal Matters\nE. Committee on Open Science and Scholarship",
+      "options": [
+        "A, B, D and E only",
+        "B, C, D and E only",
+        "A, B, C and E only",
+        "A, C, D and E only <p id=\""
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Arrange the following Indexing Systems chronologically as per their inception.\nA. PubMed\nB. Google Scholar\nC. IEEXplore\nD. DOAJ\nE. Psycinfo",
+      "options": [
+        "E, A, C, D, B",
+        "A, E, B, D, C",
+        "C, E, D, A, B",
+        "B, C, A, D, E <p id=\""
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/06/ugc-net-december-2024-paper-2-1-10.html"
+    },
+    {
+      "q_number": 11,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Arrange the following in chronological order of their introduction: A. Twitter B. BlogSpot C. ResearchGate D. Linkedin E. Snapchat",
+      "options": [
+        "B, D, A, C, E",
+        "D, B, C, E, A",
+        "B, A, D, E, C",
+        "E, B, C, D, A"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 12,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following retrieval metrics is a harmonic mean of recall and precision?",
+      "options": [
+        "Cumulative gain",
+        "Discounted cumulative gain",
+        "Normalized discounted cumulative gain",
+        "F1 Score"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 13,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Which of the following models of scholarly publishing represents self-archiving?",
+      "options": [
+        "Traditional model",
+        "Subversive model",
+        "Alternative model",
+        "Automated model"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 14,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are the necessary elements of an information society? A. Confidentiality B. Vulnerability C. Integrity D. Personality E. Availability",
+      "options": [
+        "A, C and E only",
+        "B, C and D only",
+        "C, D and E only",
+        "B, D and E only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 15,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following platforms provide a mobile application for library patrons to track their book loans? A. Tidal B. Libby C. Spotify D. Overdrive E. Borrow Box",
+      "options": [
+        "A, C and E only",
+        "A, B and D only",
+        "B, D and E only",
+        "B, C and D only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 16,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the Digital Library Standards with their respective purpose.\nLIST-I (Digital Library Standard) LIST-II (Purpose)\nA. Dublin Core I. Digital Object Packaging\nB. OAI-PMH II. Persistent Identification\nC. METS III. Metadata Description\nD. DOI IV. Data Harvesting",
+      "options": [
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-IV, C-I, D-III",
+        "A-III, B-II, C-IV, D-I",
+        "A-III, B-IV, C-I, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 17,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange the following according to their year of emergence. A. ERNET B. NKN C. C-DOT D. C-DAC E. NMEICT",
+      "options": [
+        "C, A, D, E, B",
+        "D, E, C, A, B",
+        "A, C, D, B, E",
+        "E, B, D, A, C"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 18,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "SheRNI and Vidwan are the database services of",
+      "options": [
+        "DELNET",
+        "DESIDOC",
+        "INFLIBNET",
+        "NICNET"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 19,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Information technology used with human intelligence simulation is used in the creation of:",
+      "options": [
+        "Artificial Intelligence System",
+        "Machine Learning System",
+        "Learning Management System",
+        "Expert System"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 20,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the different network layers with their respective protocols/standards.\nLIST-I (Network Layer) LIST-II (Protocols/Standards)\nA. Application Layer I. TCP, UDP protocols\nB. Transport Layer II. API, Sockets\nC. Presentation Layer III. FTP, HTTP\nD. Session Layer IV. Encryption, decryption",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-III, B-II, C-IV, D-I",
+        "A-III, B-I, C-IV, D-II",
+        "A-IV, B-I, C-III, D-II"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-11-20.html"
+    },
+    {
+      "q_number": 21,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Identify right statements about Folksonomies.\nA. Folksonomy is a sub concept of social taxonomy.\nB. Folksonomies are form of reader advisory service that is easy to use.\nC. Folksonomy tagging and ranking have the same precision of professional cataloguing.\nD. Folksonomies are being used with Social Media platforms such as Flickr, Pinterest etc.\nE. Folksonomies are a form of reader advisory service for classifier and classificationist both.",
+      "options": [
+        "A, B and D only",
+        "B and D only",
+        "B, C and E only",
+        "A and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 22,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "In Colon Classification (Ed. 6, Revised Ed.) 'y8' is used for:\nA. Digest\nB. Dictionary\nC. Conference proceedings\nD. Manual\nE. Scope",
+      "options": [
+        "A and C only",
+        "B and E only",
+        "E and A only",
+        "A and D only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 23,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "The structure of DOI (Digital Object Identifier) consists of:",
+      "options": [
+        "A DOI consists only numeric code that uniquely identifies a document",
+        "A DOI consists alphanumeric code that uniquely identifies a document",
+        "A DOI is made up of a prefix and suffix. Prefix identifying the registrant and suffix is unique to the object",
+        "A DOI is a URL format and ends with a period"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 24,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Arrange the following layers of semantic web from bottom to top:\nA. Logic\nB. Ontology\nC. Proof\nD. RDF\nE. Trust",
+      "options": [
+        "A, D, C, B, E",
+        "D, B, A, C, E",
+        "E, C, D, B, A",
+        "D, A, C, B, E"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 25,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following acts according to their year of enactment:\nA. The Information Technology Act\nB. The Press and Registration of Books Act\nC. The Right to Information Act (RTI)\nD. Copyright Act\nE. The Patent Act",
+      "options": [
+        "B, C, D, E, A",
+        "D, B, A, C, E",
+        "E, D, B, A, C",
+        "B, D, E, A, C"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 26,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Arrange the following metrics in chronological order of their year of inception:\nA. SNIP\nB. CiteScore\nC. Eigenfactor\nD. Crindes\nE. Altmetric",
+      "options": [
+        "C, A, E, B, D",
+        "D, B, C, A, E",
+        "B, E, D, C, A",
+        "E, A, C, D, B"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 27,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Match the following databases with their metadata service provider.\nLIST-I (Database) LIST-II (Hosting Institutions/Body)\nA. Aminer I. Harvard University\nB. Astrophysics Data System II. DAI & University of Cologne\nC. ATLA Religion Database III. Tsinghua University\nD. Arachne IV. EBSCO",
+      "options": [
+        "A-III, B-II, C-I, D-IV",
+        "A-IV, B-III, C-I, D-II",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 28,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Which of the following organizations is responsible for managing 'Open DOAR'?",
+      "options": [
+        "The National Library of Medicine",
+        "University of Nottingham",
+        "The British Library",
+        "National Science Foundation"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 29,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "One criticism of h-index is that it can be biased in favour of:",
+      "options": [
+        "Early career researcher",
+        "Researcher in fields with high citation rates",
+        "Researchers with fewer publications",
+        "Researcher who publishes in low impact journals"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 30,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "The original issue of Oxford English Dictionary was issued under the title:",
+      "options": [
+        "New English Dictionary on Historical Principles",
+        "International Dictionary of the English Language",
+        "Dictionary of English Language on Historical Principles",
+        "Comprehensive English Dictionary on Historical Principles"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-21-30.html"
+    },
+    {
+      "q_number": 31,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match the Role Operators in PRECIS with the notations.\nLIST-I LIST-II\nA. Action I. 0\nB. Key System II. 1\nC. Location III. 2\nD. Performer IV. 3",
+      "options": [
+        "A-IV, B-III, C-I, D-II",
+        "A-II, B-I, C-III, D-IV",
+        "A-III, B-II, C-I, D-IV",
+        "A-IV, B-I, C-II, D-III"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 32,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match the different propounders of digital archive platforms with the respective platforms.\nLIST-I (Propounder) LIST-II (Platform)\nA. Herbert Van de Sompel I. ArXiv\nB. Paul Ginsparg II. Subversive Proposal\nC. Michael S. Hart III. Open Archive Initiative\nD. Steven Harnad IV. Project Gutenberg",
+      "options": [
+        "A-IV, B-II, C-III, D-I",
+        "A-III, B-I, C-II, D-IV",
+        "A-II, B-IV, C-III, D-I",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 33,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "CERT-In has been designated to perform the following: Which functions are included?\nA. Collection, analysis and dissemination of information on cyber incidents.\nB. Forecast and alert of cyber security incidents.\nC. Issue guidelines, activities, vulnerability notes and white papers relating to information security\nD. Emergence measures for handling national disaster management incidents.\nE. Co-ordination of cyber incidents response activities.",
+      "options": [
+        "A, C, D and E only",
+        "B, C, D and E only",
+        "A, B, C and E only",
+        "A, B, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 34,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following are true about Document Type Definition (DTD)?\nA. A DTD defines the structure and attributes of an XML document.\nB. With DTD, independent group of people can agree on a standard for interchanging data.\nC. If DTD is declared inside XML file, it must be wrapped inside the\ndefinition.\nD. The Library of Congress has made available a DTD to convert MARC records to XML.\nE. DTD is used to ensure the authenticity of data transmitted across the web.",
+      "options": [
+        "A, B and D only",
+        "A, C and E only",
+        "B, D and E only",
+        "B, C and D only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 35,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which is the correct sequence in chronological order of publication?\nA. Jewett's Code\nB. Cutter's Code\nC. AACR\nD. Classified Cataloguing Code\nE. Anglo-American/Joint Code",
+      "options": [
+        "A, B, E, D, C",
+        "B, E, D, A, C",
+        "D, E, A, C, B",
+        "A, D, C, E, B"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 36,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange the following according to \"Principle of Increasing Complexity\" (Colon Classification):\nA. Biogeography\nB. Anthropogeography\nC. Political geography\nD. Mathematical geography\nE. Economic geography",
+      "options": [
+        "A, C, D, B, E",
+        "B, C, E, A, D",
+        "D, A, B, C, E",
+        "A, B, C, D, E"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 37,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match institutions with their year of establishment.\nLIST-I (Institutions) LIST-II (Year of establishment)\nA. IAEA I. 1969\nB. ICSSR II. 1971\nC. WIPO III. 1957\nD. UNISIST IV. 1970",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-II, D-I",
+        "A-III, B-I, C-IV, D-II",
+        "A-II, B-III, C-IV, D-I"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 38,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Arrange these library associations in chronological order:\nA. Indian Library Association\nB. Bengal Library Association\nC. Punjab Library Association\nD. Maharashtra Library Association\nE. Madras Library Association",
+      "options": [
+        "D, E, B, C, A",
+        "E, D, C, B, A",
+        "B, C, D, A, E",
+        "A, B, C, D, E"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 39,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Which of the following is an example of utility software?",
+      "options": [
+        "MS PowerPoint",
+        "Adobe Illustrator",
+        "Disc Cleanup Tool",
+        "Skype"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 40,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Which of the following is another name for deliberate sampling?",
+      "options": [
+        "Random sampling",
+        "Purpose sampling",
+        "Stratified sampling",
+        "Snowball sampling"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-31-40.html"
+    },
+    {
+      "q_number": 41,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "How many entities does PREMIS data model have?",
+      "options": [
+        "Two",
+        "Three",
+        "Four",
+        "Five"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 42,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "In ISBD(M), bibliographical information is divided into how many areas?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 43,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following is not true about DIAS/DIANST as an architecture for digital library?",
+      "options": [
+        "It is a protocol for service communication in digital library architecture.",
+        "It has a structured document model.",
+        "It specifies operational characteristics of core digital services.",
+        "It provides centralized architecture for digital library."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 44,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Arrange books published by Dr. S. R. Ranganathan in chronological order:\nA. Elements of Library Classification\nB. Prolegomena to Library Classification\nC. Colon Classification\nD. Library Manual\nE. Classification and International Documentation",
+      "options": [
+        "C, D, B, A, E",
+        "C, A, B, D, E",
+        "C, B, A, E, D",
+        "E, D, C, B, A"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 45,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Who authored the book \"Towards Paperless Society\"?",
+      "options": [
+        "C. Vickery",
+        "W. Hanson",
+        "F.W. Lancaster",
+        "P.A. Atkinson"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 46,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "How many Indicator digits are used in Colon Classification, 7th ed. (Ed.2)?",
+      "options": [
+        "26",
+        "14",
+        "74",
+        "60"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 47,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match the Standard Sub-Divisions of DDC (19th ed.).\nLIST-I (Standard Sub-Division) LIST-II (Notation)\nA. Serials Publication I. -05\nB. Philosophy and Theory II. -01\nC. Collection III. -08\nD. Study and Teaching IV. -07",
+      "options": [
+        "A-I, B-IV, C-II, D-III",
+        "A-II, B-III, C-IV, D-I",
+        "A-IV, B-III, C-I, D-II",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 48,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match State Library Acts with Year of Enactment.\nLIST-I (State) LIST-II (Year of Enactment)\nA. Mizoram I. 1993\nB. Odisha II. 2001\nC. Bihar III. 2008\nD. Arunachal Pradesh IV. 2009",
+      "options": [
+        "A-I, B-II, C-III, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-II, B-IV, C-III, D-I",
+        "A-III, B-I, C-IV, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 49,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "What does the 'p'-value in hypothesis testing represent?",
+      "options": [
+        "The likelihood that the null hypothesis is true",
+        "The probability of rejecting the null hypothesis when it is true",
+        "The strength of the correlation between variables",
+        "The variance explained by the independent variable"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 50,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "What is the primary goal during the \"preservation\" phase of the information life cycle?",
+      "options": [
+        "To ensure information is made accessible and used effectively",
+        "To ensure that information is stored securely and backed up",
+        "To archive and protect information for long-term retention",
+        "To delete outdated and unnecessary information"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-41-50.html"
+    },
+    {
+      "q_number": 51,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "In Shannon and Weaver's communication model, what is the primary function of the 'encoder'?",
+      "options": [
+        "To interpret the message",
+        "To transmit the message",
+        "To convert the message into signals",
+        "To receive the message"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 52,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the institutions with the name of the person on whom the central libraries of these institutions are named:\nLIST-I (Institutions) LIST-II (Names)\nA. Indian Institute of Science, Bengaluru I. Vikram Sarabhai\nB. IIM, Ahmedabad II. Sayaji Rao Gaikwad\nC. Jawaharlal Nehru University, Delhi III. J. R. D. Tata\nD. BHU IV. Dr. B. R. Ambedkar",
+      "options": [
+        "A-IV, B-I, C-III, D-II",
+        "A-III, B-I, C-IV, D-II",
+        "A-III, B-IV, C-II, D-I",
+        "A-II, B-I, C-III, D-IV"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 53,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Who is the winner of IFLA Green Library Award 2024?",
+      "options": [
+        "Seoul Metropolitan Library, South Korea",
+        "West Vancouver Memorial Library, Canada",
+        "Missoula Public Library",
+        "Biblioteca EPM, Colombia"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 54,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange the following IPR-related international treaties in the order of their adoption:\nA. Berne Convention\nB. TRIPS Agreement\nC. Paris Convention\nD. WIPO Copyright Treaty\nE. Patent Cooperation Treaty",
+      "options": [
+        "A, C, E, B, D",
+        "C, A, E, B, D",
+        "A, B, C, D, E",
+        "C, A, E, D, B"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 55,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following statements about computer network topologies are correct?\nA. Star topology relies on a central communication point.\nB. Mesh topology eliminates the need for a central node.\nC. Bus topology is the most fault-tolerant topology.\nD. Ring topology connects devices in a closed loop.\nE. Tree topology is a hierarchical topology where multiple star networks are connected to a central hub.",
+      "options": [
+        "Only A, B, D, E",
+        "Only A, C, D, E",
+        "Only B, C, D, E",
+        "Only A, B, C, D"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 56,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "One characteristic of information is, 'It is diffusive'. It means:",
+      "options": [
+        "It can be condensed and concentrated",
+        "It tends to leak",
+        "It is sharable",
+        "It is not reduced by use and share"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 57,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "What is the role of AI in Web 3.0?",
+      "options": [
+        "AI is used only for improving user interfaces.",
+        "AI replaces the need for Blockchain in Web 3.0.",
+        "AI helps in understanding and processing unstructured data to deliver more personalized experiences.",
+        "AI is used only in search engine optimization."
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 58,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "What was the tenure of Dr. Ranganathan as ILA President?",
+      "options": [
+        "1937–1940",
+        "1940–1942",
+        "1944–1953",
+        "1953–1955"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 59,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "In Universal Decimal Classification (UDC), the connecting symbol square brackets [ ] is used for:",
+      "options": [
+        "Language",
+        "Place",
+        "Form",
+        "Subgrouping"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-51-60.html"
+    },
+    {
+      "q_number": 60,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Identify the key attributes of ephemeral literature from the following:\nA. Any transitory or printed matter\nB. Not intended to be retained or preserved\nC. Holding high archival value\nD. Shorter lasting value\nE. Materials with cultural importance",
+      "options": [
+        "A, B and C only",
+        "B, D and E only",
+        "A, C and D only",
+        "A, B and D only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 61,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the principles of Facet Sequence with their descriptions:\nLIST-I (Principles) LIST-II (Descriptions)\nA. Wall Picture Principle I. Entire body as one unit\nB. Whole-Organ Principle II. Visual representation\nC. Cow-Calf Principle III. Outcome leads to dependent facet\nD. Act and Action-Actor-Tool Principle IV. Relation between Action and Tool",
+      "options": [
+        "A-IV, B-III, C-II, D-I",
+        "A-II, B-IV, C-I, D-III",
+        "A-II, B-I, C-III, D-Iv",
+        "A-III, B-IV, C-II, D-I"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 62,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "According to Colon Classification, which ACI is used to form class number for \"Biography of Prime Minister\"?",
+      "options": [
+        "Wvγ7Y23",
+        "Wvγ7Y2",
+        "Wvγ7Y",
+        "WvγY23"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 63,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Even being a member of \"Advisory Committee for Libraries\", who could not participate in committee work at all?\nA. A. J. Mathai\nB. T. D. Waknis\nC. B. S. Kesavan\nD. S. S. Saith\nE. D. R. Kalia",
+      "options": [
+        "A and E only",
+        "B and D only",
+        "C and E only",
+        "B and C only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 64,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match the different types of storage technology with their unique characteristics:\nLIST-I (Storage Technology) LIST-II (Characteristics)\nA. SSD I. Uses magnetic platters\nB. RAM II. Non-volatile Flash memory\nC. HDD III. Volatile memory with quick access\nD. ROM IV. Permanent Firmware Storage",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-III, B-II, C-IV, D-I",
+        "A-I, B-III, C-II, D-IV",
+        "A-IV, B-I, C-III, D-II"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 65,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "A key challenge in scholarly communication today is the increasing concern about _______ in the academic publishing industry, particularly regarding access costs and \"pay wall\" model.",
+      "options": [
+        "Open Access",
+        "Profitability",
+        "Ethics",
+        "Sustainability"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 66,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Which of the following sources can be consulted to know the impact factor of journal publication?\nA. EBSCO\nB. Web of Science\nC. Science Direct\nD. SCOPUS\nE. JSTOR",
+      "options": [
+        "A, B and C only",
+        "B and E only",
+        "C and D only",
+        "B and D only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 67,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match the following theories of classification with their respective propounders:\nLIST-I (Theories) LIST-II (Propounders)\nA. Descriptive Theory I. J. D. Brown\nB. One Place Theory II. E. C. Richardson\nC. Criteria of Classification III. E. W. Hulme\nD. Literary Warrant IV. Henry Bliss",
+      "options": [
+        "A-IV, B-I, C-II, D-III",
+        "A-II, B-III, C-IV, D-I",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-II, D-I"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 68,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are ISDN interfaces?\nA. Asymmetric DSL Interface (ADSLI)\nB. Basic Rate Interface (BRI)\nC. Ultra-Advanced Rate Interface (UARI)\nD. Primary Rate Interface (PRI)\nE. Broadband-ISDN (B-ISDN) & ATM",
+      "options": [
+        "A, B and C only",
+        "B, D and E only",
+        "B, C and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 69,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The development of _______ technologies in scholarly communication is transforming how research is shared and archived, particularly in terms of security and accessibility.",
+      "options": [
+        "Artificial Intelligence",
+        "Blockchain",
+        "Internet of Things",
+        "Cloud computing"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-61-70.html"
+    },
+    {
+      "q_number": 70,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Arrange the steps of acquisition module of LMS:\nA. Received documents\nB. Duplicate checking\nC. Preparing and mailing orders\nD. Processing invoice and accessioning\nE. Verification and modification",
+      "options": [
+        "C, D, B, E, A",
+        "B, C, A, E, D",
+        "B, C, E, D, A",
+        "A, C, B, D, E"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 71,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "According to IFLA, a green library takes into account:",
+      "options": [
+        "B, C, D and E only",
+        "A, B, C and E only",
+        "A, C, D and E only",
+        "A, B, C and D only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 72,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Public library developments in chronological order:\nA. NAPLIS Report\nB. NML\nC. Tamil Nadu Act\nD. RRRLF\nE. Delhi Public Library",
+      "options": [
+        "C, E, A, B, D",
+        "D, A, C, B, E",
+        "C, E, D, A, B",
+        "D, C, A, B, E"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 73,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Year DOI was launched",
+      "options": [
+        "1996",
+        "1998",
+        "1999",
+        "2003"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 74,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match canons with purpose:\nCanon Purpose\nA. Canon of Enumeration I.Avoid unnecessary or excessive use of terminology\nB. Canon of Currency II.Notations should be simple and clear\nC. Canon of Reticence III.Terms based on latest developments\nD. Canon of Simplicity IV.Terms should denote concepts in a structured",
+      "options": [
+        "A-II, B-III, C-I, D-IV",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-IV, C-II, D-IV",
+        "A-IV, B-III, C-I, D-II"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 75,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Type of plagiarism combining phrases from sources without attribution",
+      "options": [
+        "Patch work plagiarism",
+        "Self-plagiarism",
+        "Verbatim plagiarism",
+        "Minimalistic plagiarism"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 76,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match paradigms with feature:\nParadigm Feature\nA. Object-oriented I.Based on mathematical functions\nB. Functional II.Sequential execution of instructions\nC. Procedural III. Encapsulation and inheritance\nD. Declarative IV.Describes what to do, not how to do it",
+      "options": [
+        "A-II, B-IV, C-I, D-III",
+        "A-IV, B-III, C-II, D-I",
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-II, C-III, D-IV"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 77,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Objective of West Bengal Public Libraries Act, 1979",
+      "options": [
+        "Libraries as educational resources",
+        "Introduce library automation",
+        "Library services in rural areas",
+        "Establish a public library network"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 78,
+      "question_pattern": "SEQUENCE",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Arrange databases by year (ascending):\nA. Hathi Trust\nB. DOAJ\nC. ScienceOpen\nD. SSRN\nE. NDLTD",
+      "options": [
+        "A, C, B, E, D",
+        "D, E, B, A, C",
+        "A, B, C, D, E",
+        "B, E, A, C, D"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 79,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match LIST-I with LIST-II:\nLIST-I LIST-II\nA. IIT Kanpur I.MANTRA\nB. C-DAC II.SHIVA and SHAKTI\nC. NCST III.VYKARTA\nD. CMU+IISC IV.ANGLABHARTI",
+      "options": [
+        "A-III, B-I, C-II, D-IV",
+        "A-I, B-III, C-IV, D-II",
+        "A-IV, B-II, C-III, D-I",
+        "A-II, B-IV, C-I, D-III"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-71-80.html"
+    },
+    {
+      "q_number": 80,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Who established Mysore Oriental Library?",
+      "options": [
+        "King Chamarajendra Wodeyar",
+        "King Krishnaraja Wodeyar",
+        "King Narasraj Wodeyar",
+        "King Devraj Wodeyar"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 81,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which is not true about OpenURL?",
+      "options": [
+        "Enables retrieving best copy of web doc",
+        "Works with CrossRef",
+        "SFX is OpenURL compliant",
+        "It's a protocol for communication"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 82,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Technique dividing bandwidth into time slots",
+      "options": [
+        "Wavelength Division Multiplexing",
+        "Code Division Multiplexing",
+        "Time Division Multiplexing",
+        "Frequency Division Multiplexing"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 83,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which statements do not describe digitization process?\nA. Metadata compliance,\nB. Analog to digital,\nC. Ensures permanent access,\nD. Choose hardware/software,\nE. Permission from NDLI",
+      "options": [
+        "A, C, D, E",
+        "B, C, D, E",
+        "A, B, C, D",
+        "A, B, D, E"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 84,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Difference between web portal and website",
+      "options": [
+        "Portal = personalized; website = not",
+        "Portal doesn't link externally",
+        "Portal = e-commerce only",
+        "Website needs login, portal doesn’t"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 85,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Organization promoting agricultural info systems globally",
+      "options": [
+        "World Bank",
+        "Int. Food Policy Research Inst.",
+        "FAO",
+        "WHO"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 86,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which are open access institutional repositories?\nA. ATREE,\nB. JSTOR,\nC. CSIR-NISCPR,\nD. Krishikosh,\nE. Manupatra",
+      "options": [
+        "A, B and D only",
+        "B, D and E only",
+        "A, C and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 87,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Awards given by CILIP:\nA. Hugh Atkinson,\nB. Yoto Carnegie,\nC. Beta Phi Mu,\nD. Library Change Lives,\nE. Mentor of Year",
+      "options": [
+        "A, B and C only",
+        "B, D and E only",
+        "C, D and E only",
+        "A, C and D only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 88,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Date of High-Level Committee of NML by Ministry of Culture",
+      "options": [
+        "2nd March 2012",
+        "4th May 2012",
+        "12th July 2012",
+        "21st December 2012"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 89,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Browsewrap and Clickwrap are methods used for",
+      "options": [
+        "Click & download",
+        "Browse & download via agreement",
+        "Copy-paste with save",
+        "License agreement between publisher & libraries"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-81-90.html"
+    },
+    {
+      "q_number": 90,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.",
+      "question_stem": "The passage claims that libraries are going to be a hub of information on AI and its applications. This is:",
+      "options": [
+        "stated",
+        "both stated and implied",
+        "stated, but not implied",
+        "neither stated, nor implied"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 91,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.",
+      "question_stem": "The opportunities of AI lie in almost all aspects of human lives. Which of the following is NOT true in this context?",
+      "options": [
+        "Many areas of AI application are yet to explored",
+        "Research is in progress to find out further areas of AI application",
+        "The use of AI will further expand",
+        "Many opportunities of AI are not yet known"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 92,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.",
+      "question_stem": "Which of the following areas of AI application has not been depicted in this paragraph?",
+      "options": [
+        "Business and finance",
+        "Health and medicine",
+        "Law and order",
+        "Education and research"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 93,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u9",
+      "passage_text": "Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.",
+      "question_stem": "According to this paragraph, for which of the following purposes users will turn up in libraries?",
+      "options": [
+        "To gather literature for research",
+        "To avail well maintained reading facilities",
+        "To upgrade their knowledge and skill",
+        "To connect other professionals in his domain"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 94,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "Artificial intelligence is the technology that drives robotics, driverless vehicles, drones, big data, and other technologies. AI is such an explosive revolution that companies are clamoring to spend billions of dollars of AI-related companies, because they know that AI is the future. It is in every facet of our lives from Siri and Cortana, to predicting diseases such breast cancer and multiple sclerosis. It is being used to determine who is likely to commit crime or default on a loan. It will continue to see expanded growth. It is used in every industry and its uses will continue to expand. There will be opportunities and challenges currently unheard of. Libraries will be more involved in AI through STEM (Science, technology, engineering, and maths) careers and collaborations with companies, university departments, workforce agencies, and others. As AI gains in popularity the general public will come to the library to obtain information on AI and what it means for their lives. They will also visit libraries to learn about retraining and other job-related opportunities.",
+      "question_stem": "Which of the following statement is NOT predicted in this paragraph?",
+      "options": [
+        "Libraries will engage more with AI",
+        "Libraries will promote careers in science and technology",
+        "Libraries will work in partnership with many organisations",
+        "Libraries will become more popular places for general public"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 95,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u5",
+      "passage_text": "The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.",
+      "question_stem": "Which of the following is NOT a reason why Manfredini stated libraries as democratic spaces?",
+      "options": [
+        "Freedom of choice",
+        "Equality in access",
+        "Pluralistic approach",
+        "Independence of power"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 96,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u8",
+      "passage_text": "The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.",
+      "question_stem": "As per the paragraph, what is the reason for extinction of libraries in future?",
+      "options": [
+        "Excessive use of technology",
+        "Excessive growth in collection",
+        "Inadequate man power",
+        "Digitization of library materials"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 97,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.",
+      "question_stem": "Which of the following would NOT have been a cause of destruction of libraries?",
+      "options": [
+        "Torpidity",
+        "Invasion",
+        "Imperialism",
+        "Antagonism"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 98,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.",
+      "question_stem": "The paragraph projected libraries both as utilitarian and counterproductive. Which of the following does NOT support this idea?",
+      "options": [
+        "Order and chaos",
+        "Print and digital",
+        "Old and new",
+        "Generator and destroyer"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    },
+    {
+      "q_number": 99,
+      "question_pattern": "COMPREHENSION",
+      "topic_id": "p2_u1",
+      "passage_text": "The library has become to emulate a space of distinction for what a city has to offer to its citizens in a democratic society, or as Manfrendini stated, public libraries epiotomize some of the few remaining genuine democratic spaces. Throughout history libraries have been affected by political shifts, changing power dynamics, growth and disintegration of empires, built up with gusto and enthusiasm, destroyed by wickedness and neglect. Libraries throughout history can be considered incredibly purposeful and anxiously useless, channel order and chaos, house both print and digital, old and new, they can control and liberate the knowledge they contain. Libraries can be both an instrument to liberate to oppress and a tool for imperial conquest, assimilation and control. Libraries aim to encompass the whole memory of humankind make them vulnerable to complete erasure. Building where collections are housed can also be demolished, re-designed, or eliminated.",
+      "question_stem": "Which of the following does NOT represent that libraries are instruments for oppression?",
+      "options": [
+        "Colonialism",
+        "Integration",
+        "Domination",
+        "Homogenization"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": "https://www.lisquiz.com/2025/09/ugc-net-december-2024-paper-2-91-100.html"
+    }
+  ]
+}

@@ -1,0 +1,1079 @@
+UGC NET June 2025 — Complete Combined Question Paper (115 Questions)
+========================================================================
+
+Q.1 Arrange the following occurrences in chronological ascending order (In year):
+  (1) Dr. S.R. Ranganathan was appointed as National Research Professor of Library Science.
+  (2) First time ILA became the member of IFLA.
+  (3) ASLIB was acquired by MCB group, the holding company for emerald group publishing.
+  (4) International Institute of Documentation changed to International Federation of Documentation. (E) Online Europa Year Book started. Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Chronological order of events (D, B, A, E, C) The dates are: IID+FID in 1937, ILA joins IFLA in 1957, Ranganathan as National Research Professor in 1965, Online Europa Year Book in 1985, ASLIB acquired by MCB in 2010.
+
+Q.2 Which Z39.50 protocol component ensures the searching and retrieval of bibliographic records?
+  (1) BER (Basic Encoding Rules)
+  (2) BIB-I Attribute set
+  (3) MARC 21 Format
+  (4) PURL (Persistent Uniform Resource Locator)
+  Answer: Option (None)
+  Explanation: The attributes of Attribute Set bib-I are used to indicate the characteristics of a search term in a Type-I query when the query is of the form AttributeList+term (as described in section 3.7.1 of Z39.50-1995). There are six types of attributes: Use, Relation, Position, Structure, Truncation, and Completeness.
+
+Q.3 Which of the following are the necessary elements of an information society?
+  (1) Confidentiality
+  (2) Vulnerability
+  (3) Integrity
+  (4) Availability (E) Dishonesty Choose the correct answer from the options given below: (a) (B), (C) and (D) Only Scanned with OKEN Scanner (b) (A), (D) and (E) Only (c) (B), (C) and (E) Only (d) (A), (C) and (D) Only
+  Answer: Option (None)
+  Explanation: Necessary elements of an information society: Confidentiality, Integrity, Availability
+
+Q.4 Name the similarity measure in which similarity of a document is adjusted such that the similarity
+of a document to itself is 1.
+  (1) Cosine measure
+  (2) Distance measure
+  (3) Swet's measure
+  (4) Normalised similarity measure
+  Answer: Option (None)
+
+Q.5 Match ancient Library (List l) with its country (List 11):
+List I (Ancient Library)	List 11 (Country)
+  (1) Bibliotheca Alexandria (i) Rome
+  (2) Library of Ashurbanipal (ii) Turkey
+  (3) The Library of Pergamum (iii) Iraq
+  (4) Bibliotheca Ulpia (iv) Egypt Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Alexandria—Egypt, Ashurbanipal—Iraq, Pergamum—Turkey, Ulpia—Rome
+
+Q.6 Which of the following databases are commonly used in Health Science academic libraries?
+(A) PubMed
+(B) CINAHL
+(D) (C) HeinOnline ASME Journals	cC1iÜL
+(E) Scopus
+Choose the correct answer from the options given below:
+  (1) (B), (C) & (D) only
+  (2) (A), (C) & (D) only
+  (3) (A), (B) & (E) only
+  (4) (A), (D) & (E) only
+  Answer: Option (None)
+
+Q.7 Arrange the following Acts in chronological order:
+  (1) Public Records Act
+  (2) Antiquities and Art Treasures Act
+  (3) Right to Information Act (RTI)
+  (4) Indian Treasure Trove Act (E) Ancient Monuments and Archaeological Sites and Remains Act Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Indian Treasure Trove Act 1878, Ancient Monuments and Archaeological Sites and Remains Act 1958, Antiquities and Art Treasures Act 1972, Public Records Act 1993, RTI Act 2005.
+
+Q.8 Arrange the correct order in which the following commissions were set up:
+  (1) K. Kasturirangan Committee
+  (2) Yashpal Committee
+  (3) Kothari Commission
+  (4) Acharya Ramamurti Committee (E) Hari Gautam Committee Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.9 Which of the following are functions of the National Knowledge Commission (NKC)?
+(A) Promote Open Access across the Nation
+(B) Library promotion in knowledge society
+(C) Generate revenue through paid memberships
+(D) Advise the Government on matters related to higher education
+(E) Develop a nationwide digital library infrastructure
+Choose the correct answer from the options given below:
+  (1) (A) and (B) Only
+  (2) (C) and (E) Only
+  (3) (B), (C) & (D) only
+  (4) (A), (B) & (D) only
+  Answer: Option (None)
+
+Q.10 Match the MARC format data (List l) with corresponding MARC TAG (List 11):
+List I (Format Data)	List 11 (MARC Tag)
+  (1) Physical Description Fixed Field (i) 887
+  (2) Patent Control Information (ii) 013
+  (3) Creation/Reference Note (iii) 007
+  (4) Non-MARC Information Field (iv) 510 Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.11 Select the correct combinations:
+(A) Wikipedia	Encyclopedia
+(B) Library Philosophy and Practice	e-journal
+(C) E-Granthalaya	e-book
+(D) E-PG Pathshala	Academic Source
+(E) SheRNl	Software
+Choose the correct answer from the options given below:
+  (1) (A), (B) and (D) Only
+  (2) (A), (B) and (E) only
+  (3) (B), (C) and (D) Only
+  (4) (B), (D) and (E) Only
+  Answer: Option (None)
+
+Q.12 Identify the principles for the implementation of the Canon of Helpful Sequence:
+(A) Principle of Spatial Contiguity
+(B) Principle of Increasing Literary Warrant
+(C) Principle of Modulation
+(D) Principle of Enumeration
+(E) Principle of Management
+Choose the correct answer from the options given below:
+  (1) (B) and (D) Only
+  (2) (C) and (E) Only
+  (3) (A) and (D) Only
+  (4) (A) and (B) Only
+  Answer: Option (None)
+
+Q.13 Arrange the steps of the 8 W's Literacy Model in correct order as given by Annettee Lamb
+  (1) Waving
+  (2) Weaving
+  (3) Watching
+  (4) Webbing (E) Wiggling Choose the correct order as given by Annettee Lamb
+  Answer: Option (None)
+
+Q.14 Identify Indian Patent databases from the list:
+  (1) Patentscope
+  (2) inPASS
+  (3) Patestate
+  (4) KIPO (E) The Lens Choose the correct answer from the options given below: Scanned with OKEN Scanner (a) (A) and (B) Only (b) (C) and (D) Only (c) (D) and (E) Only (d) (B) and (C) Only
+  Answer: Option (None)
+
+Q.15 In Goa Public Library Act, in the form of library cess, Rs. 0.50/- is levied as surcharge on:
+  (1) Per bulk liter of heer
+  (2) Per proof liter of beer
+  (3) Per bulk liter of India made foreign liquor
+  (4) Per over proof liter of India made foreign liquor
+  Answer: Option (None)
+
+Q.16 is an Al-powered app by Google that assists users with low or no vision by identifying
+food labels, images, text, and currency etc.
+  (1) JAWS
+  (2) Lookout
+  (3) AVA
+  (4) Voice Access
+  Answer: Option (None)
+
+Q.17 When the user requires almost all relevant literature on a subject such approach is called:
+  (1) Catching up approach
+  (2) Exhaustive approach
+  (3) Everyday approach
+  (4) Current approach
+  Answer: Option (None)
+
+Q.18 Sayers 'Canons of Classification' are simplified in	principles
+  (1) 28
+  (2) 24
+  (3) 26
+  (4) 29
+  Answer: Option (None)
+
+Q.19 Which is the fourth stage of Kuhlthau's model for information search process?
+  (1) Exploration
+  (2) Formulation
+  (3) Collection
+  (4) Closure
+  Answer: Option (None)
+  Explanation: Six stages of Kuhlthau's Information Search Process (ISP) Model: Initiation, Selection, Exploration, Formulation, Collection, Closure. Scanned with OKEN Scanner ﻿22. What is the annual subscription amount of Journal of India Library Association (JILA) for its individual online subscription? (a) 1,000 (b) 2,000 (c) 2,500 (d) 3,000
+
+Q.20 Match Milestone in the history of Open Source Software (List l) with the year (List 11):
+List I (OSS Milestone)	List 11 (Year)
+  (1) Richard Stallman formed GNU Project (i) 1998
+  (2) Creation of Free Software Foundation (ii) 1991
+  (3) Development of Linux Kernel by Linus Torvalds (iii) 1985
+  (4) Open Source Initiative formed by Eric Raymond (iv) 1983 Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.21 Arrange the following Open Access Initiative / Policy Statements according to the year of their
+adoption / declaration at international level:
+  (1) The Coalition of Open Access Policy Institutions
+  (2) The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities
+  (3) The Budapest Open Access Initiatives
+  (4) Scholarly Publishing and Academic Resources Coalition (E) Scottish Open Education Declaration Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Scholarly Publishing and Academic Resources Coalition — 1998; The Budapest Open Access Initiatives — 2002; The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities — 2003; The Coalition of Open Access Policy Institutions - 2011; Scottish Open Education Declaration — 2013 (The Scottish Open Education Declaration is a deliverable the Open Scotland Summit held in Edinburgh in June 2013. This declaration builds on the UNESCO 2012 Paris OER Declaration but the scope has been widened to focus on open education more generally, rather than OER specifically).
+
+Q.22 Mr. John Macfarlane	1901-1906
+2.	Mr. Hari Nath De	1907-1911
+3.	Mr. J. A. Chapman	1911-1930
+4.	Mr. K.M. Asadulla	1930- 1947
+5.	Mr. B.S. Kesavan	1948-1963, 1970-1971
+6.	Mr. Y M. Mulay	1963-1967
+7.	Mr. D.R. Kalia	1967-1970
+8.	Prof.T.K.Srinivasa Iyangar	1980-1980
+9.	Smt. Kalpana Dasgupta	1983-1995
+10.	.Mr. TA.V. Murthy	1986-1987
+11.	Dr. R. Ramachandran	2001- 2014
+12.	Shri H.P. Gedam	2006-2012
+13.	Shri Siva Prasad Senapathi	2021 June -
+Director's
+  (1) Dr.R.K.Dasgupta 1977-1980
+  (2) Prof.Ashin Dasgupta 1984- 1990
+  (3) Dr. D.N.Banerjee 1992-1997
+  (4) Dr.Ramanuj Bhattacharjee 1998 5. Mr.Harjit Singh 1998 6. Mr.A.R.Bandyopadhyay 1998-2000 7. Dr.ShyamalkantiChakravarti 2001-2003 8. Dr.Ramanuj Bhattacharjee 2003-2004 9. Sri.K.K. Banerjee 2004 10. Prof.Sudhendu Mandal 2004-2007 11. Dr.R. Ramachandran 2007-2008 12. Sri.K.K. Banerjee 2008-2010 13. Prof.Swapan Chakravorty 2010 Reference: https://www.nationallibrary.gov.in/home/history 26. The process of surrogating, repackaging and compaction of the primary literature that results in creation of secondary journals, is: Scanned with OKEN Scanner (a) Newsletter (b) House Journals (c) Electronic Journals (d) Abstracting and Indexing Periodical
+  Answer: Option (None)
+
+Q.23 While using incoming server in SSL/TLS encryption, what is the part for setting up Gmail with MS
+Outlook Express?
+  (1) 993
+  (2) 635
+  (3) 587
+  (4) 349
+  Answer: Option (None)
+
+Q.24 Match RSS feed components (List l) with their respective functions (List 11):
+List I (RSS Component)	List 11 (Function)
+  (1) Channel (i) Multimedia file (audio/video) attachment
+  (2) Item (ii) Unique ID for each entry
+  (3) Enclosure (iii) Container of overall feed metadata
+  (4) GUID (iv) Individual entry/article in a feed Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.25 Which of the following are review type services?
+  (1) Current Awareness
+  (2) Trend Reports
+  (3) News Clippings
+  (4) Geographical Sources (E) Subject Bibliographies Choose the correct answer from the options given below: (a) (C) and (D) Only (b) (A) and (E) Only Scanned with OKEN Scanner (c) (B) and (E) Only (d) (A), (B) and (E) Only
+  Answer: Option (None)
+
+Q.26 Select the correct combinations:
+  (1) Facts on File News Digest
+  (2) World of Learning Directory
+  (3) Concordance Abstract
+  (4) Willing's Press Guide Periodical Directory (E) Books in Print Index
+  Answer: Option (None)
+
+Q.27 Which of the following are Metadata Harvesting tools?
+(A) ON-PMH
+(B) Apache Solr
+(c) Z39.50
+(D) SRU/SRW
+(E) ON-ORE
+Choose the correct answer from the options given below:
+  (1) (A), (C) & (E) only
+  (2) (B), (C) & (D) only
+  (3) (C) & (D) only
+  (4) (A), (D) & (E) only
+  Answer: Option (None)
+
+Q.28 'Poole's Index to periodical Literature' was brought out by:
+  (1) H.P. Luhn
+  (2) William Frederick
+  (3) F.W. Lancaster
+  (4) Van Rijsbergen
+  Answer: Option (None)
+
+Q.29 An online search in which all aspects of the records in natural language may be used as sought
+term is:
+  (1) Multi aspect search
+  (2) Free text searching
+  (3) Streaming search
+  (4) Alphabetical collateral search
+  Answer: Option (None)
+
+Q.30 Match the Canons of Classification (List l) with the number of associated (List 11):
+List I (Name of Canon)	List 11 (No. of Canons)
+  (1) Canon of Idea Plane
+  (2) Canons of Verbal Plane
+  (3) Canons of Notation Plane (iii) 15
+  (4) Canons of Book Classification (iv) 24
+  Answer: Option (None)
+
+Q.31 How many enhancements and bugfixes are Koha 23.05.03?
+  (1) 3 enhancements and 44 bugfixes
+  (2) 3 enhancements and 41 bugfixes
+  (3) 4 enhancements and 44 bugfixes
+  (4) 4 enhancements and 43 bugfixes
+  Answer: Option (None)
+  Explanation: Koha 23.05.03 is a bugfix/maintenance release and includes 4 enhancements, 43 bugfixes.
+
+Q.32 The 'Cranefield Test' associated with evaluation of information retrieval system was carried
+under the direction of:
+  (1) C.W. Cleverdon
+  (2) B.C. Vickery
+  (3) D. Cattlan & M.E. Maron
+  (4) Brookes
+  Answer: Option (None)
+
+Q.33 Match the Knowledge Management Model (List-I) with its respective approach (List-11):
+List I (KM Model)	List 11 (Approach)
+  (1) Von Krogh and Roos (i) Sense-Making
+  (2) WIIG (iP Synchronize
+  (3) Nonaka and Takeuchi (iii) Organizational Epistemology
+  (4) Choo (iv) Socialization Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.34 Arrange the following bibliographic utilities/institutions according to their year of origin:
+  (1) Resource Description and Access
+  (2) Research Libraries Group
+  (3) Ohio College Library Centre
+  (4) Western Library Network (E) Library of Congress Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Library of Congress 1800; Ohio College Library Centre 1967; Western Library Network 1972; Research Libraries Group - 1974; Resource Description and Access - 2010.
+
+Q.35 Controlled vocabularies fall broadly into following categories:
+(A) Subject Heading Lists
+(B) Thesauri
+(C) Folksonomies
+(D) Ontologies
+(E) Information Society
+Choose the correct answer from the options given below:
+  (1) (A), (C) and (D) Only
+  (2) (A), (B) and (D) Only
+  (3) (B), (D) and (E) only
+  (4) (C), (D) and (E) only
+  Answer: Option (None)
+
+Q.36 Which of the following organisations has introduced the concepts of "Sister Libraries" for children
+and younger adults reading?
+  (1) UNESCO
+  (2) Library of Congress
+  (3) IFLA
+  (4) ILA
+  Answer: Option (None)
+
+Q.37 The Global Open Access Portal (GOAP) is an initiative of:
+(A) UNESCO
+Scanned with OKEN Scanner
+(B) IFLA-PAC
+(C) Indian Statistical Institute
+(D) Redalyc
+(E) WIPO
+Choose the correct answer from the options given below:
+  (1) (A), (B) & (D) only
+  (2) (A), (C) & (D) only
+  (3) (B), (D) & (E) only
+  (4) (C), (D) & (E) only
+  Answer: Option (None)
+  Explanation: The Global Open Access Portal (GOAP) offers worldwide access to open access resources, featuring country-wise OA profiles, publishing workflows for non-commercial journals, and curated content on emerging domains. It also provides OER-based OA learning resources for researchers and librarians. GOAP 2.0 is a joint initiative of UNESCO, Redalyc, Indian Statistical Institute, and AmeliCA.
+
+Q.38 An academic librarian is tasked with implementing Al-driven services in a university library. Which
+of the following tools or technologies should they prioritize?
+(A) Machine Learning models for circulation forecasting
+(B) Al-enabled virtual reference assistants
+(C) Facial recognition for access control of stacks
+(D) Auto-tagging of digital resources using NLP
+(E) Manual classification schemes like DDC
+Choose the correct answer from the options given below:
+  (1) (A), (B) & (D) only
+  (2) (B), (C) & (D) only
+  (3) (C), (D) & (E) only
+  (4) (A), (C) & (E) only
+  Answer: Option (None)
+
+Q.39 In Colon Classification P (Personality) facet of the Main Class 'J	Agriculture' is made of the
+following components:
+  (1) Part Array
+  (2) Geographical Device
+  (3) Genus/ Species Number
+  (4) Utility (E) Least Choose the correct answer from the options given below: (a) (D), (A) & (C) only (b) (A), (D) & (C) only (c) (B), (A) & (C) only Scanned with OKEN Scanner (d) (E), (D) & (C) only
+  Answer: Option (None)
+
+Q.40 How many core questions are provided in LibQUAL survey?
+  (1) 18
+  (2) 20
+  (3) 22
+  (4) 24
+  Answer: Option (None)
+
+Q.41 As per Annexure of Colon Classification, 6th Revision Edition, in which Main Classes the concept
+of Telescoped Facet was introduced?
+  (1) J-Agriculture and KX - Animal Husbandry
+  (2) D-Engineering and L- Medicine
+  (3) T-Education and V - History
+  (4) D - Engineering and S - Psychology
+  Answer: Option (None)
+
+Q.42 What is the principal purpose of ISO 25964-2?
+  (1) To define MARC fields for multilingual thesauri
+  (2) To improve the internal structure of monolingual thesauri
+  (3) To support interoperability by mapping between heterogeneous vocabularies
+  (4) To translate thesauri into XML format for digital libraries
+  Answer: Option (None)
+
+Q.43 Select the correct combinations:
+(A) William Martin — Information Society
+(B) Alvin Toffler — The Third Wave
+(C) S.C. Bradford — Classification
+(D) Karl Pearson — Webometrics
+(E) A.J. Walford — Guide to Reference Material
+Choose the correct answer from the options given below:
+  (1) (A), (B) and (E) Only
+  (2) (A), (B) and (D) Only
+  (3) (C), (D) and (E) Only
+  (4) (B), (D) and (E) Only
+  Answer: Option (None)
+
+Q.44 'Entropy' is a measure of:
+  (1) Degree of relationship of Information
+  (2) Quantity of relevant Information
+  (3) Degree of relevance of Information
+  (4) Degree of Uncertainty in Information
+  Answer: Option (None)
+
+Q.45 Which of the following elements are mandatory in a MARC 21 bibliographic record?
+(A) Leader
+(B) Central Field (008)
+(C) ISBN (020)
+(D) Title Statement (245)
+(E) Publisher Statement (260/264)
+Choose the correct answer from the options given below:
+  (1) (A) and (B) Only
+  (2) (A), (B) and (D) Only
+  (3) (C) and (D) Only
+  (4) (A), (B) and (E) Only
+  Answer: Option (None)
+
+Q.46 53.
+initiative as presented by the Library of Congress?
+  (1) To simplify cataloguing by reducing the number of MARC fields,
+  (2) To integrate RDA driven changes and enabling modelling linked data.
+  (3) To replace MARC completely with the BIBFRAME format
+  (4) To phase out electronic records in favor of printed only catalogue.
+  Answer: Option (None)
+
+Q.47 In Chain Procedure the link which does not represent a subject with definite name is known as:
+  (1) Missing
+  (2) Unsought
+  (3) False
+  (4) Sought
+  Answer: Option (None)
+
+Q.48 Identify the intellectual property related elements in Dublin Core Metadata.
+(A) Creator
+(B) Coverage
+(C) Publisher
+(D) Rights
+(E) Place
+Choose the correct answer from the options given below:
+  (1) (A), (C) and (D) Only
+  (2) (A), (C) and (E) Only
+  (3) (B), (C) and (D) Only
+  (4) (B), (D) and (E) Only
+  Answer: Option (None)
+
+Q.49 In modern library environments, CAS is increasingly integrated with:
+  (1) Linked Open Data and RSS feeds
+  (2) Traditional cataloging systems
+  (3) AACR2 descriptive cataloguing rules
+  (4) MARC21 bibliographic format
+  Answer: Option (None)
+
+Q.50 According to OCLC research report 'Know your community and its needs' is the rephrasing of
+which law of Ranganathan?
+  (1) First Law
+  (2) Second Law
+  (3) Third Law
+  (4) Fourth Law
+  Answer: Option (None)
+
+Q.51 A characteristic in which information tends to leak and the more it leaks, the more we have, is
+  (1) Synergetic characteristics
+  (2) Diffusive characteristics
+  (3) Compressible characteristics
+  (4) Shareable characteristics
+  Answer: Option (None)
+
+Q.52 Which of the following are non-parametric tests?
+  (1) Anova test
+  (2) Spearman correlation coefficient
+  (3) Z test
+  (4) Chi-square test (E) Kruskal-Wallis test Choose the correct answer from the options given below: (a) (A), (B) and (C) are correct (b) (B), (C) and (D) are correct Scanned with OKEN Scanner (c) (A), (D) and (E) are correct (d) (B), (D) and (E) are correct
+  Answer: Option (None)
+
+Q.53 In the financial year 2023-24, under which scheme Ministry of Finance, Government of India has
+allocated Rs. 5000 crores for development and strengthening of libraries at ward and village
+panchayat level?
+  (1) National Mission of Library (NML)
+  (2) Prashan Mantri Asarsh Gram Yojna (PMAGY)
+  (3) CAPEX
+  (4) Gramodya Vikas Yojana
+  Answer: Option (None)
+
+Q.54 Match the section of RTI Act (List l) with its Provision in (List 11):
+List I (Section of Act)	List 11 (Provision)
+  (1) Section 4 (i) Exemptions from Disclosure
+  (2) Section 6 (ii) Penalties for non-compliance
+  (3) Section 8 (iii) Procedure for requesting information
+  (4) Section 10 (iv) Obligation of public authorities Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.55 Approximately how many institutions (Indian both) are presently connected through DELNET?
+  (1) Less than 2,000
+  (2) Between 2,000 and 5,000
+  (3) Between 5,001 and 9,000
+  (4) More than 9,001
+  Answer: Option (None)
+
+Q.56 "Technology Focus' is a periodic publication of:
+  (1) BARC
+  (2) ISRO
+  (3) NIScPR
+  (4) DRDO
+  Answer: Option (None)
+
+Q.57 Which of the following are the component pillars of 'Knowledge Society as reflected in UNESCO's
+Building Knowledge Societies?
+(A) Freedom of expression
+(B) Internet Governance
+(C) Quality Education for All
+Scanned with OKEN Scanner
+(D) Respect for cultural and linguistic diversity
+(E) Information Society
+Choose the correct answer from the options given below:
+  (1) (B), (C) and (E) Only
+  (2) (A), (B) and (D) Only
+  (3) (A), (C) and (D) Only
+  (4) (B), (D) and (E) Only
+  Answer: Option (None)
+
+Q.58 Under the UGC Plagiarism Regulations, what is the penalty for Level 2 plagiarism (40%-60%)?
+  (1) Rejection of the thesis or dissertation
+  (2) Debarring the student from submitting a revised
+  (3) Cancellation of the student's registration year
+  (4) No penalty
+  Answer: Option (None)
+
+Q.59 Arrange the following communication models in chronological order of their introduction
+  (1) Schramm's Interactive Model
+  (2) Berlo's SMCR Model
+  (3) Riley and Riley
+  (4) Jakobsen's Model (E) Shannon and Weaver Model Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Shannon—Weaver (1949), Schramm (1954), Jakobson (1958), Riley & Riley (1959), Berlo (1960).
+
+Q.60 In the context of corporate libraries, what does the term 'Taxonomy' refer to?
+  (1) The classification of employees based on their roles
+  (2) A system for organizing and categorizing information and content
+  (3) The financial structure of the organization
+  (4) A method for calculating taxes
+  Answer: Option (None)
+
+Q.61 According to Edward Evans, which of the following are work analysis techniques?
+(A) PERT
+(B) GANTT Chart
+(C) Operation Research
+(D) Cost Effectiveness
+(E) Cost Benefit Analysis
+Scanned with OKEN Scanner
+Choose the correct answer from the options given below:
+  (1) (B) and (D) are correct
+  (2) (B) and (C) are correct
+  (3) (A) and (C) are correct
+  (4) (A) and (E) are correct
+  Answer: Option (None)
+
+Q.62 The project under which DSpace-CRlS was originally developed, was funded by?
+  (1) University of Illinois Urbana Champaign
+  (2) Harvard University
+  (3) Hong Kong University
+  (4) Singapore University
+  Answer: Option (None)
+  Explanation: Three DSpace Committers, Andrea Bollini (4Science) , Luigi Andrea Pascarelli (4Science) and Giuseppe Digilio (4Science), are also actively involved in the development and maintenance of DSpace-CRlS (originally developed at Cilea/Cineca as a project funded by the Hong Kong University).
+
+Q.63 Match National Library of different countries (List l) with its year of establishment (List 11):
+List I (National Library)	List 11 (Year of Establishment)
+  (1) Library of Congress (i) 1912
+  (2) National Diet Library (ii) 1948
+  (3) National Library of Germany (iii) 1800
+  (4) National Library of Australia (iv) 1960 Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: LC 1800, National Diet (Japan) 1948, National Library of Germany 1912, Australia 1960.
+
+Q.64 Match the description of research (List l) with its corresponding research methodology term (List
+List I (Description)	List 11 (Research Terms)
+  (1) In-depth exploration of a specific case or phenomenon (i) Quantitative Research
+  (2) Systematic investigation to establish relationships between (ii) Survey Research variables
+  (3) Gathering information from a population through (iii) Qualitative Research Scanned with OKEN Scanner questionnaires or interviews
+  (4) Using numerical data and statistical analysis to draw (iv) Case Study conclusions Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.65 According to S.R. Ranganathan "Wherever of array is done, the canon of hierarchy is violated.
+This is deliberately done to satisfy.
+  (1) Law of Symmetry
+  (2) Law of Osmosis
+  (3) Law of Parsimony
+  (4) Law of Impartiality
+  Answer: Option (None)
+
+Q.66 What is the primary purpose of the KBART recommended e by NISO?
+  (1) To standardize library cataloguing procedures
+  (2) To automate interlibrary loan requests
+  (3) To facilitate the transfer of holdings metadata suppliers and libraries tent providers to knowledge base
+  (4) To develop digital right management system for libraries
+  Answer: Option (None)
+
+Q.67 Which of the following names are associated with post-co-ordinate indexing?
+(A) Mortimer Taube
+(B) Eugene Garfield
+(C) Calvin Mooers
+(D) W.E. Batten
+(E) Jorge E. Hirsch
+Choose the correct answer from the options given below:
+  (1) (A), (C) and (E) Only
+  (2) (B), (C) and (D) Only
+  (3) (A), (C) and (D) Only
+  (4) (B), (D) and (E) only
+  Answer: Option (None)
+
+Q.68 Arrange the following Protocols chronologically in order of their origin:
+  (1) TCP/IP
+  (2) IPv6
+  (3) HTTP
+  (4) FTP Scanned with OKEN Scanner (E) HTTPS Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: FTP - 1971, TCP/IP 1974, HTTP - 1991, HTTPS - 1994, The IETF recognized that IPv4 could not support the rapid growth of the Internet, leading to the formation of the IPng working group. Among various proposals, Simple Internet Protocol Plus (SIPP) was selected, later renamed IPng, and finalized as RFC 1883 in December 1995.
+
+Q.69 Match the following e-governance initiative (List 11) made in promotion, development and
+delivery of information services in different sectors (List l):
+List I (Area)	List 11 (Initiative)
+  (1) Education (i) Compact
+  (2) Transport (ii) e-Choupal
+  (3) Agriculture (iii) Sarige
+  (4) Taxation & Revenue (iv) Gyandoot Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.70 Match the MARC 21 elements (List l) with corresponding tags (List 11):
+List I (Element)	List 11 (Tag)
+  (1) Personal Main Entry (i) 700
+  (2) Personal Subject Heading (ii) 245
+  (3) Personal Added Entry (iii) 100
+  (4) Bibliographic Title (iv) 600 Choose the correct answer from the options given below: (c) (A)-(iii), (B)-(iv), (C)-(i), (D)-(ii)
+  Answer: Option (None)
+  Explanation: 100 (personal main entry), 600 (personal subject), 700 (personal added entry), 245 (title).
+
+Q.71 Match the Library (List l) with its University/lnstitution of establishment (List 11):
+List I (Library)	List 11 (University/lnstitute)
+  (1) Saraswati Bhawan Library (i) Tata Institute of Social Science
+  (2) Sir Dorabji Tata Memorial Library (ii) University of Hyderabad
+  (3) Ratan Tata Library (iii) Sampoornanand Sanskrit University
+  (4) Indira Gandhi Memorial Library (iv) University of Delhi Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Saraswati Bhawan—Sampoornanand Sanskrit University, Sir Dorabji Tata—TISS, Ratan Tata—University of Delhi, Indira Gandhi Memorial—Hyderabad
+
+Q.72 Arrange the following steps in application of POPSI in logical Order:
+  (1) Standardization
+  (2) Formalisation
+  (3) Preparation of EOC
+  (4) Analysis (E) Modulation Scanned with OKEN Scanner Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.73 In an organization, where a local network uses a non TCP/IP protocol, what is the primary
+function of a gateway in interfacing with a TCP/IP network?
+  (1) To simply forward traffic without modifying any data
+  (2) To act as an interface between both the protocols
+  (3) To serve as a passive bridge, linking two networks without any data processing
+  (4) To provide additional network security by isolating segments without alerting protocols
+  Answer: Option (None)
+
+Q.74 Match the following technologies (List l) with their propounder (List 11):
+List-I (Technology)	List-II (Propounder)
+  (1) Bar Code Technology (i) Ray Theories Ray Tag
+  (2) RFID Technology (ii) Sir William Herschel
+  (3) QR Code (iii) Normen Joseph, Woodland and Bernard Silver
+  (4) Biometric Technology (iv) Denson Wave Choose the correct answer from the options given below:
+  Answer: Option (None)
+  Explanation: Bar code— Normen Joseph, Woodland and Bernard Silver; RFID—Ray Tag, QR code— Denso Wave, biometrics—Sir William Herschel.
+
+Q.75 Math the List I with List 11 in the context of Information Retrieval System:
+List-I	List-II
+  (1) Semantic Search Engine (i) Latent Semantic Indexing
+  (2) Boolean Operators (ii) Cognitive Model
+  (3) Knowledge Retrieval Systems (iii) Digital Logic
+  (4) Algebraic IR Model (iv) Wolfram/Alpha Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.76 Arrange the following in chronological order of occurrence year:
+  (1) Introduction of Zero-Base Budgeting system
+  (2) MARC project completed
+  (3) Publication of DDC 23rd edition
+  (4) Typological study towards mode of formation of subjects (E) Starting of Browne charging system Choose the correct answer from the options given below:
+  Answer: Option (None)
+
+Q.77 Which of the following network architectures is associated with IBM?
+  (1) TCP/IP
+  (2) Digital Network Architecture (DNA)
+  (3) System Network Architecture (SNA)
+  (4) Xerox Network System (XNS)
+  Answer: Option (None)
+
+Q.78 Which Section of AACR-II (R) deals with serial publications?
+  (1) Part-A, Section-12
+  (2) Part-B, Section - 12
+  (3) Part-A, Section - 3
+  (4) Part-B, Section-3
+  Answer: Option (None)
+
+Q.79 Which visualization feature in Web of Science helps identify relationship between citing and cited
+articles?
+  (1) Citation Network Graph
+  (2) Citation Report
+  (3) Research Impact Score
+  (4) Journal Metrics Map
+  Answer: Option (None)
+
+Q.80 In a client-server digital library architecture, what is a key function of the server?
+  (1) Controlling access to information, retrieving it, and sending it to the client.
+  (2) Analyse and Display the information retrieved from the client.
+  (3) Requesting and receiving information from the client.
+  (4) All data processing on the client's local machine.
+  Answer: Option (1)
+
+Q.81 The process of surrogating, repackaging and compaction of the primary literature that results in creation of secondary journals, is
+  (1) Newsletter
+  (2) House Journals
+  (3) Electronic journals
+  (4) Abstracting and Indexing Periodical <p id="
+  Answer: Option (4)
+
+Q.82 18.What is the primary purpose of the ALTO XML schema, which was used with the Library of Congress' Metadata Encoding and Transmission Schema (METS)?
+  (1) To encode audio metadata for digital libraries
+  (2) To manage video content in multimedia archives.
+  (3) To standardize bibliographic records in library catalogue.
+  (4) To describe the layout and content of physical text resources, such as pages of a book or newspaper. <p id="
+  Answer: Option (4)
+
+Q.83 21. Which of the following is an example of a Platform as a Service (PaaS)?
+  (1) Amazon Web Service (AWS)
+  (2) Google App Engine
+  (3) GoGrid
+  (4) 3 Tera <p id="
+  Answer: Option (2)
+
+Q.84 24. For implementing Single Pair Ethernet (SPE) in modern digital libraries for IoT devices, which IEEE 802.3 project would most appropriately be referenced?
+  (1) IEEE P802.3da
+  (2) IEEE P802.3dk
+  (3) IEEE P802.3dm
+  (4) IEEE 802.2a <p id="
+  Answer: Option (1)
+
+Q.85 31. What is the annual subscription amount of Journal of Indian Library Association (JILA) for its individual online subscription?
+  (1) 1,000/-
+  (2) 2,000/-
+  (3) 2,500/-
+  (4) 3,000/- <p id="
+  Answer: Option (1)
+
+Q.86 37.As per the Annexure of Colon Classification, 6th Revised Edition, in the Main Class 'V' (History), an Isolate whose number ends with '19' is designated as a Host Class. In the Facet Formula of Host Class 'V:19', '[P], [P2]' represent:
+  (1) [P] - Enumeration & (SD), [P2] - (GD)
+  (2) [P] - (GD), [P2] - Enumeration & (SD)
+  (3) [P] (CD), [P2] - (GD)
+  (4) [P] (CD), [P2] - Enumeration & (GD) <p id="
+  Answer: Option (2)
+
+Q.87 43. Arrange the following areas of access points in their proper sequence as given in ISBD:
+A. Edition
+B. Notes
+C. Title
+D. Publication
+E. Material specific details
+Choose the correct answer from the options given below:
+  (1) B, D, A, C, E
+  (2) D, A, B, E, C
+  (3) A, C, E, B, D
+  (4) C, A, E, D, B <p id="
+  Answer: Option (4)
+
+Q.88 44. Arrange the following open Access Initiatives / Policy Statements according to the year of their adoption / declaration at international level:
+A. The Coalition of Open Access Policy Institutions
+B. The Berlin Declaration on Open Access to Knowledge in the Sciences and Humanities
+C. The Budapest Open Access Initiatives
+D. Scholarly Publishing and Academic Resources Coalition
+E. Scottish Open Education Declaration
+Choose the correct answer from the options given below:
+  (1) A, D, C, E, B
+  (2) D, C, B, A, E
+  (3) C, A, D, E, B
+  (4) C, D, E, B, A <p id="
+  Answer: Option (2)
+
+Q.89 45. Arrange the following phases of disaster planning in appropriate sequence according to guidelines/principles of IFLA
+A. Preparedness
+B. Recovery
+C. Mitigation
+D. Prevention
+E. Response
+Choose the correct answer from the options given below:
+  (1) A, C, E, D, B
+  (2) D, C, A, E, B
+  (3) C, D, E, B, A
+  (4) B, C, D, A, E <p id="
+  Answer: Option (2)
+
+Q.90 47. Arrange the Directors of National Library, Kolkata in ascending order of their posting:
+A. Sudhendu Mandal
+B. A. R. Bandyopadhyay
+C. D. N. Banerjee
+D. Harjit Singh
+E. S. K. Chakravarti
+Choose the correct answer from the options given below:
+  (1) B, C, D, A, E
+  (2) D, A, C, E, B
+  (3) C, D, B, E, A
+  (4) B, C, A, D, E <p id="
+  Answer: Option (3)
+
+Q.91 49. Arrange the following facets of Colon Classification as per the sequence in Facet Formula of any Main Class:
+A. [P]
+B. Special
+C. [2E] [3P]
+D. System
+E. [E] [2P]
+Choose the correct answer from the options given below:
+  (1) E, B, D, A, C
+  (2) C, D, B, E, A
+  (3) D, B, A, E, C
+  (4) D, E, A, C, B <p id="
+  Answer: Option (3)
+
+Q.92 52. Sequence the actions for implementing a virtual reference service in a special library:
+A. Train the staff
+B. Launch service portal
+C. Identify user needs
+D. Monitor and improve service
+E. Select virtual reference software
+Choose the correct answer from the options given below:
+  (1) C, E, A, B, D
+  (2) A, C, E, B, D
+  (3) A, C, B, E, D
+  (4) D, A, C, E, B <p id="
+  Answer: Option (1)
+
+Q.93 76. Match ancient Library (List I) with its country (List II):
+List I (Ancient Library) List II (Country)
+A. Bibliotheca Alexandria I. Rome
+B. Library of Ashurbanipal II. Turkey
+C. The Library of Pergamun III. Iraq
+D. Bibliotheca Ulpia IV. Egypt
+Choose the correct answer from the options given below:
+  (1) A-IV, B-III, C-II, D-I
+  (2) A-I, B-II, C-III, D-IV
+  (3) A-II, B-IV, C-I, D-III
+  (4) A-III, B-I, C-IV, D-II <p id="
+  Answer: Option (1)
+
+Q.94 77. Match the Library (List I) with its University/Institution of establishment (List II):
+List I (Library) List II (University/Institution)
+A. Saraswati Bhawan Library I. Tata Institute of Social Science
+B. Sir Dorabji Tata Memorial Library II. University of Hyderabad
+C. Ratan Tata Library III. Sampoornanand Sanskrit University
+D. Indira Gandhi Memorial Library IV. University of Delhi
+Choose the correct answer from the options given below:
+  (1) A-II, B-IV, C-III, D-I
+  (2) A-III, B-I, C-IV, D-II
+  (3) A-IV, B-II, C-I, D-III
+  (4) A-II, B-III, C-I, D-IV <p id="
+  Answer: Option (2)
+
+Q.95 78. Match National Library of different countries (List I) with its year of establishment (List II):
+List I (National Library) List II (Year of Establishment)
+A. Library of Congress I. 1912
+B. National Diet Library II. 1948
+C. National Library of Germany III. 1800
+D. National Library of Australia IV. 1960
+Choose the correct answer from the options given below:
+  (1) A-II, B-I, C-IV, D-III
+  (2) A-IV, B-III, C-II, D-I
+  (3) A-III, B-II, C-I, D-IV
+  (4) A-I, B-IV, C-III, D-II <p id="
+  Answer: Option (3)
+
+Q.96 79. Match the List I with List II in the context of Information Retrieval System:
+List I List II
+A. Semantic Search Engine I. Latent Semantic Indexing
+B. Boolean Operators II. Cognitive Model
+C. Knowledge Retrieval Systems III. Digital Logic
+D. Algebraic IR Model IV. Wolfram/Alpha
+Choose the correct answer from the options given below:
+  (1) A-I, B-III, C-II, D-IV
+  (2) A-III, B-IV, C-II, D-I
+  (3) A-IV, B-III, C-II, D-I
+  (4) A-II, B-IV, C-III, D-I <p id="
+  Answer: Option (3)
+
+Q.97 80. Match the following e-governance initiatives (List-II) made in promotion, development and delivery of information services in different sectors (List-I):
+List I (Area) List II (Initiative)
+A. Education I. Compact
+B. Transport II. e-Choupal
+C. Agriculture III. Sarige
+D. Taxation and Revenue IV. Gyandoot
+Choose the correct answer from the options given below:
+  (1) A-IV, B-III, C-II, D-I
+  (2) A-III, B-IV, C-I, D-II
+  (3) A-I, B-II, C-III, D-IV
+  (4) A-II, B-I, C-IV, D-III <p id="
+  Answer: Option (4)
+
+Q.98 Match the MARC 21 elements (List-I) with corresponding tags (List-II):
+List I (Element) List II (Tag)
+A. Personal Main Entry I. 700
+B. Personal subject Heading II. 245
+C. Personal Added Entry III. 100
+D. Bibliographic Title IV. 600
+Choose the correct answer from the options given below:
+  (1) A-I, B-IV, C-II, D-III
+  (2) A-II, B-I, C-III, D-IV
+  (3) A-III, B-IV, C-I, D-II
+  (4) A-IV, B-II, C-III, D-I <p id="
+  Answer: Option (3)
+
+Q.99 Match the Information Seeking Behaviour Model (List-I) with corresponding theories (List-II):
+List I (Model) List II (Theories)
+A. Wilson Model of ISB I. Tailored to Electronic Environment-the process consists of eight sub-processes
+B. Derrin's Model of ISB II. Association of feelings, thoughts and actions but not cognitive
+C. Kuhlthous Model of ISB III. Sense making approach-based on situation, gap and outcome-three key elements
+D. Marchioninis Model of ISB IV. Three fold view on information seeking context, system and information sources
+Choose the correct answer from the options given below:
+  (1) A-IV, B-III, C-II, D-I
+  (2) A-III, B-II, C-I, D-IV
+  (3) A-I, B-III, C-IV, D-II
+  (4) A-II, B-IV, C-III, D-I <p id="
+  Answer: Option (1)
+
+Q.100 Match the Section of RTI Act (List I) with its Provision in (List II):
+List I (Section of Act) List II (Provision)
+A. Section 4 I. Exemptions from Disclosure
+B. Section 6 II. Penalties for non-compliance
+C. Section 8 III. Procedure for requesting information
+D. Section 10 IV. Obligation of public authorities
+Choose the correct answer from the options given below:
+  (1) A-IV, B-III, C-I, D-II
+  (2) A-III, B-II, C-IV, D-I
+  (3) A-I, B-III, C-II, D-IV
+  (4) A-II, B-IV, C-I, D-III <p id="
+  Answer: Option (1)
+
+Q.101 Match RSS feed components (List I) with their respective functions (List II):
+List I (RSS Component) List II (Function)
+A. Channel I. Multimedia file (audio/video) attachment
+B. Item II. Unique ID for each entry
+C. Enclosure III. Container of overall feed metadata
+D. GUID IV. Individual entry/article in a feed
+Choose the correct answer from the options given below:
+  (1) A-I, B-II, C-IV, D-III
+  (2) A-III, B-I, C-II, D-IV
+  (3) A-III, B-IV, C-I, D-II
+  (4) A-II, B-III, C-IV, D-I <p id="
+  Answer: Option (3)
+
+Q.102 Match the Canons of Classification (List I) with the number of associated Canons (List II):
+List I (Name of Canon) List II (No. of Canons)
+A. Canons of Idea Plane I. 4
+B. Canons of Verbal Plane II. 3
+C. Canons of Notational Plane III. 15
+D. Canons of Book Classification IV. 24
+Choose the correct answer from the options given below:
+  (1) A-II, B-III, C-I, D-IV
+  (2) A-III, B-I, C-IV, D-II
+  (3) A-IV, B-II, C-III, D-I
+  (4) A-III, B-IV, C-II, D-I <p id="
+  Answer: Option (2)
+
+Q.103 Match the following technologies (List I) with their propounder (List II):
+List I (Technology) List II (Propounder)
+A. Bar Code Technology I. Ray Theories Ray Tag
+B. RFID Technology II. Sir William Herschel
+C. Q.R. Code III. Normen Joseph, Woodland and Bernard Silver
+D. Biometric Technology IV. Denson Wave
+Choose the correct answer from the options given below:
+  (1) A-II, B-IV, C-I, D-III
+  (2) A-III, B-I, C-IV, D-II
+  (3) A-IV, B-III, C-I, D-II
+  (4) A-IV, B-I, C-II, D-III <p id="
+  Answer: Option (2)
+
+Q.104 Match the MARC format data (List I) with corresponding MARC TAG (List II):
+List I (Format Data) List II (MARC Tag)
+A. Physical Description Fixed Field I. 887
+B. Patent Control Information II. 013
+C. Creation/Reference Note III. 007
+D. Non- MARC Information Field IV. 510
+Choose the correct answer from the options given below:
+  (1) A-III, B-I, C-II, D-IV
+  (2) A-III, B-II, C-I, D-IV
+  (3) A-III, B-II, C-IV, D-I
+  (4) A-IV, B-II, C-III, D-I <p id="
+  Answer: Option (3)
+
+Q.105 Match the description of research (List I) with its corresponding research methodology Term (List II):
+List I (Description) List II (Research Term)
+A. In-depth exploration of a specific case or phenomenon. I. Quantitative Research
+B. Systematic investigation to establish relationships between variables II. Survey Research
+C. Gathering information from a population through questionnaires or interviews. III. Qualitative Research
+D. Using numerical data and statistical analysis to draw conclusions IV. Case Study
+Choose the correct answer from the options given below:
+  (1) A-III, B-I, C-II, D-IV
+  (2) A-I, B-III, C-IV, D-II
+  (3) A-II, B-IV, C-III, D-I
+  (4) A-IV, B-II, C-I, D-III <p id="
+  Answer: Option (1)
+
+[PASSAGE]
+Read the following passage and answer the question 91-95:
+The first significant date in the development of libraries for the public in India is 1808 when the Bombay Government initiated a proposal to register libraries which were to be given copies of books published from the "Funds for the Encouragement of Literature". By the middle of the 19th century, the three presidency towns of Bombay, Calcutta and Madras had their "public libraries", founded mostly with the active support and initiative of the Europeans in these towns. They were, of course, not public libraries in the full sense of the term. Founded in imitation of their western counterparts, the use of these libraries was confined to a thin upper layer of the society. Besides, they were subscription libraries and not free libraries, which alone can, now-a-days, lay claim to the title of public libraries. The movement spread to the vast "hinterland" beyond the metropolises and grew particularly strong in the last two decades of the 19th century.
+By the end of the century, all the provincial capitals and even many of the district towns, at least in the three Presidencies, had their "public libraries". Even some of the Princely States, like Indore and Travancore-Cochin, had the distinction of having public libraries in their capitals. The shortcomings of the libraries in the three metropolises, mentioned above, clung more or less to the provincial, suburban and "mofussil" libraries as well. Due to apathy and the prevailing illiteracy in the country, the people were not prepared to take advantage of these institutions.
+
+Q.106 91.What primary characteristic differentiated early libraries in the presidency towns from modern public libraries?
+  (1) They were funded by private donations.
+  (2) They were subscription based rather than free.
+  (3) They exclusively served Europeans.
+  (4) They were exclusively located in the hinterland. <p id="
+  Answer: Option (2)
+
+Q.107 92. What factor significantly contributed to the spread of libraries in the last two decades of the 19th century?
+  (1) Increased government funding for literature.
+  (2) Expansion beyond metropolitan areas.
+  (3) Decrease in illiteracy rates
+  (4) Direct imitation of western library models. <p id="
+  Answer: Option (2)
+
+Q.108 93. How did the early libraries in the presidency towns primarily serve the population according to the passage?
+  (1) They were open to all socio-economic classes without charges.
+  (2) They were accessible to a broad section of the society with subscription fee.
+  (3) They primarily catered to a narrower upper layer of society.
+  (4) They were managed by a local government and free of use. <p id="
+  Answer: Option (3)
+
+Q.109 94. According to the passage, what was a significant limitation faced by libraries in the provincial, suburban and 'mofussil' areas?
+  (1) They lacked government support.
+  (2) They were unable to attract European patrons.
+  (3) They mirrored the shortcomings of metropolitan libraries.
+  (4) They had an overabundance of library materials. <p id="
+  Answer: Option (3)
+
+Q.110 95.Which of the following statement is implied but not directly stated in the passage regarding public libraries in the 19th century?
+  (1) They were initially designed to cater to all social classes equally.
+  (2) The libraries in the Princely States were more advanced than those in metropolitan areas.
+  (3) The early libraries often struggled due to the prevailing apathy and illiteracy among the populace.
+  (4) Library usage increased significantly in the early years due to government intervention. <p id="
+  Answer: Option (3)
+
+Q.111 Integration of technology facilitates access to information and ideas by incorporating new digital technologies into the library environment. The public library today provides unprecedented community access to a wide variety of digital media, computer technology, and online services for reading, reference, research, entertainment, and communication.
+Historically, the technological development of traditional print media to meet an ever increasing market demand correlated directly with the problem of growing library collections, and how best to house them. The evolution of reading materials from scroll to codex to book, papyrus to vellum to paper, and manuscript to print, gave rise to the parallel development of the library facility itself, from carrel to lectern to alcove to hall, and beyond. Quantitatively, increases in the capacity of libraries over time were dramatic, with volumes in large collections numbering in the hundreds in medieval times, the tens of thousands in the Renaissance era, and millions today. In the late twentieth century, the introduction of new digital media continued to expand this capacity, while offering the potential of reducing the physical size of collections and, subsequently, the library facility itself.
+Today, the public library provides access to a combination of traditional print and new digital media, which are complementary of one another, rather than mutually exclusive. In addition to books, magazines, and newspapers, the library offers a wide selection of digital media available on disk or for downloading, including e-books, books on tape, CDs, and DVDs. For Internet access, personal computers are available to the public at dedicated stations, which are centrally located in open, common areas of the library. Wi-Fi services for laptop computers and other portable electronic devices provide additional remote access to the Internet in other non-dedicated areas of the library.
+96. Which of the following best describes the correlation between the evolution of reading materials and library facilities?
+  (1) The transition from scroll to codex led to the development of digital libraries.
+  (2) The shift from papyrus to vellum to paper influenced the design of carrels, lecterns, alcoves and halls.
+  (3) The advancement of manuscript to print media necessitated smaller library space.
+  (4) The increase in library volumes from hundreds to millions directly led to digital media usages. <p id="
+  Answer: Option (2)
+
+Q.112 97. What inference can be made about the relationship between traditional print media and digital media in modern libraries?
+  (1) Digital media has completely replaced traditional print media.
+  (2) Traditional media and digital media are considered complementary resources.
+  (3) Libraries have phased out traditional print media in favor of digital media.
+  (4) Digital media has reduced the importance of traditional print collection. <p id="
+  Answer: Option (2)
+
+Q.113 98. Considering the historic context provided, why might libraries have developed from smaller to larger facilities over time?
+  (1) The technological advancement in print media required more space for storage.
+  (2) The introduction of digital media led to the need for larger physical spaces.
+  (3) The increase in market demand for books decreased the need for larger facilities.
+  (4) The physical space required for scroll was significantly more than for books. <p id="
+  Answer: Option (3)
+
+Q.114 99.Why might the combination of WiFi services and dedicated computer stations be significant for modern library users?
+  (1) It ensures that only patrons with portable devices can access the internet.
+  (2) It allows users to access the internet from various locations within the library.
+  (3) It restricts internet access to specific area, ensuring quitter study zone.
+  (4) It replaces the need for any physical media collection within the library. <p id="
+  Answer: Option (2)
+
+Q.115 100. Based on passage, what might be a reason for the introduction of new digital media in libraries in the late twentieth century?
+  (1) To reduce the financial costs associated with maintaining large physical collections.
+  (2) To decrease the physical size of collections while expanding library capacity.
+  (3) To replace all traditional print media with digital alternatives.
+  (4) To limit public access to reading and research materials. <p id="
+  Answer: Option (2)
+

@@ -1,0 +1,1065 @@
+{
+  "paper_id": "p2_volume_1_ugc_net_june_2023",
+  "title": "UGC NET June 2023",
+  "cycle": "UGC NET Official",
+  "exam_date": "2023-01-01",
+  "total_questions": 66,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLIST I (Layers of OSI Model)\tLIST 11 (Function)\nA. Physical layer\tl. Responsible for the delivery of a message from one\nprocess to another\nB. Transport layer\t11. Responsible for dialog control and synchronization\nC. Session layer\tIll. Responsible for movement of individual bits from one\nnode to next\nD. Application layer\tIV. Responsible for providing services to user\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, c-l, D-lV",
+        "A-lil, B-l, c-ll, D-lV",
+        "A-lil, B-I,C-IV, D-ll",
+        "A—ll , B -Ill, c-IV, D-l"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of Open DOAR?\nA. Open DOAR service was launched in 2005\nB. Use Plan X repository self-assessment tool\nC. Account Registration is not required\nD. Japan is the second largest participant country.\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and B only",
+        "B and C only",
+        "C and D only",
+        "A and D only"
+      ],
+      "correct_option": 4,
+      "explanation": "OpenDOAR is the quality-assured, global Directory of Open Access Repositories. We host repositories that provide free, open access to academic outputs and resources. Each repository record within OpenDOAR has been carefully reviewed and processed by a member of our editorial team which enables us to offer a trusted service for the community. The service launched in 2005 as the product of a collaborative project between the University of Nottingham and Lund University, funded by OSI, Jisc, SPARC Europe and CURL.",
+      "source_url": "https://v2.sherpa.ac.uk/opendoar/about.htmI"
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following statement with reference to special libraries in India?\nA. There were no Scientific Libraries before World War 11.\nB. Library of the Anthropological Survey of India, Calcutta, is rich in maps and reprints.\nC. The National Forest Library and Information Center is situated at Dehradun.\nD. Indian Institute of Science Library is named after JRD Tata\nE. CSIR was formed after independence\nChoose the correct answer from the options given below:",
+      "options": [
+        "A. B and Conly",
+        "B. C and D only",
+        "C. D and E only",
+        "A, C and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "are classified as white hat or black hat.",
+      "options": [
+        "Attackers",
+        "Hackers",
+        "Spammers",
+        "Phishera"
+      ],
+      "correct_option": 2,
+      "explanation": "There are three well-known types of hackers in the world of information security: black hats, white hats and grey hats. These colored hat descriptions were born as hackers tried to differentiate themselves and separate the good hackers from the bad. The roots of the black and white hat labels are drawn from Western movies, where protagonists wore white hats and antagonists wore black hats.",
+      "source_url": "https://www.techtarget.com/searchsecurity/answer/What-is-red-and-white-hathc ﻿king"
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which of the following are subsystems of the library system, as identified by Hays and Becker?\nA. Acquisition Control\nB. Information Retrieval\nC. Serials Control\nD. Circulation Control\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and D only",
+        "A, C and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "correct_option": 2,
+      "explanation": "Library can infact be identified as a complex system. Seven basic subsystems that make up the library system, as identified by Hays and Becker, are acquisitions, serials control, circulation control, cataloguing, interlibrary loans, reference and administration and planning.",
+      "source_url": "https://egyankosh.ac.in/bitstream/123456789/11020/3/Unit-5.pdf"
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Who has recognised three theories of reference services, namely minimal, middling and\nmaximum?",
+      "options": [
+        "Samuel Wilson",
+        "Louis Shores",
+        "Denis Grogan",
+        "Samuel Rothstein"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which of the following functions of University Library are given by Wilson and Tauber?\nA. Conservation of Knowledge\nB. Teaching\nC. Leisure Study\nD. Publication\nE. Follow-up study\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and D only",
+        "B, C and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "MedlND is-",
+      "options": [
+        "Bibliographic database of Bio-medical literature",
+        "Full-text peer reviewed Indian Bio-medical journal database",
+        "Open access archive of case study reports of patient",
+        "Union Catalog of Biomedical Serials in India Answer: 2 10. Arrange the following Acts related to IPR in descending order of their year of enactment- A. The Patents Act B. The Biological Act C. The Copyright Act D. The Trademarks Act E. The Designs Act Choose the correct answer from the options given below:"
+      ],
+      "correct_option": 2,
+      "explanation": "The Biological Act (2002) The Designs Act (2000) The Trademarks Act (1999) The Patents Act (1970) The Copyright Act (1957)",
+      "source_url": null
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLIST I (Knowledge)\tLIST 11 (Epistemological propositions)\nA. Empiricism\tl.\tDerived from culture hermeneutics\nB. Rationalism\t11. Derived from consideration of goals and their consequences\nC. Historicism\tIll. Derived from observation, perception and experience\nD. Pragmatism\tIV.\tDerived\tfrom\temploying\tlogic\tand\treason\tover\tsensory\nexperience\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B- Ill, C- l, D-lV",
+        "A- Ill, B-lV, c-l, D-ll",
+        "A-IV, B-l, C-lll, D-ll",
+        "A-I, B-lll, c-ll, D-lV"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "ASTINFO stand for-",
+      "options": [
+        "Association for Technical Information",
+        "Asian Scientific Technical Information Forum",
+        "African Social Traditional Information Forum",
+        "Regional Network for Exchange of Information and Experience in Science and Technology in Asia and Asia Pacific"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 11,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are communication network?\nA. Public Data Network\nB. Integrated Services Digital Network\nC. Developing Library Network\nD. Public Telephone network\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and B only",
+        "C and D only",
+        "A and C only",
+        "B and D only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 12,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The term 'Webliography' was coined by?",
+      "options": [
+        "Robert Collison",
+        "James Frankel",
+        "Henry Connaway",
+        "Tim Robert"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 13,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "START and STOP bits are sent in\tmode of transmission.",
+      "options": [
+        "Asynchronous",
+        "Synchronous",
+        "Lower overhead",
+        "Higher throughput"
+      ],
+      "correct_option": 1,
+      "explanation": "The start and stop bits are used in asynchronous communication as a means of timing or synchronizing the data characters being transmitted. Without the use of these bits, the sending and receiving systems will not know where one- character ends, and another begins. Another bit used to separate data characters during transmission is the mark (or idle) RS bit. This bit, a binary 1, is transmitted when the communication line is idle, and no characters are being sent or received.",
+      "source_url": "https://www.ibm.com/docs/en/aix/7.2?topic=parameters-start-stop-mark-bits"
+    },
+    {
+      "q_number": 14,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A: A user is a systematic study of information requirements of users in which is now\npreferred over library survey. order to facilitate meaningful exchange between information\nsystem and users.\nReason R: Studies of information needs, or information use behaviour focus upon a wider range\nof information sources and channels rather than simply libraries.\nIn light of the above statements, choose the correct answer from the options given below",
+      "options": [
+        "Both A and R are true and R is the correct explanation of A",
+        "Both A and R are true but R is NOT the correct explanation of A",
+        "A is true but R is false",
+        "A is false but R is true"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 15,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Which was the following has created 'Bibsonomy\"?",
+      "options": [
+        "MIT",
+        "Institute of Knowledge and Data Engineering",
+        "Tata Consultancy Services",
+        "IBM"
+      ],
+      "correct_option": 2,
+      "explanation": "BibSonomy is offered by the KDE group of the University of Kassel, the DMIR group of the University of Würzburg, and the L3S Research Center, Germany.",
+      "source_url": "https://www.bibsonomy.org/gettingStarted"
+    },
+    {
+      "q_number": 16,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements:\nStatement I: History of libraries must be studied in relation to the educational, social, economic\nand political institutions of a society.\nStatement 11: The library kept itself abstained from developing on interlinked relationship with\nthe society.\nIn the light of the above statements, choose the most appropriate answer from the options\ngiven below:",
+      "options": [
+        "Both Statement I and Statement 11 are true.",
+        "Both Statement I and Statement il are false.",
+        "Statement I is true, but Statement 11 IS false.",
+        "Statement I is false, but Statement 11 is true."
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 17,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLIST I (Information Sources)\tLIST 11 (Examples)\nA. Subject Periodical\tl. Keesing's Record of World Events\nB. Digesting Periodical\t11. Knowledge Organisation\nC. Pamphlet\tIll. Library Literature\nD. Indexing Periodical\tIV. UNESCO's Alcohol & Substance Abuse: A Curse to\nSociety\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B-ll, c-lll, D-lV",
+        "A- 11, B-l, C- D -Ill",
+        "A- Ill, B- l, C-IV, D-ll",
+        "A- IV, B- Ill, c-l, D-ll"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 18,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Dynamic Library Web OPAC enables users to-\nA. Renew book\nB. Access the content page of the materials\nC. Ask for copy of a document\nD. Return book\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "A, B and D only",
+        "A, C and D only",
+        "B, C and D only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 19,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following internet protocols are used to connect to Internet through telephone\nlines?\nA. SLIP\nB. HTTP\nC. PPP\nD. HTTPS\nE. SSL\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and E only",
+        "A and C only",
+        "B and D only",
+        "C and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 20,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which one of the following theories is based on the notion that individual attitude towards risk\nwill vary?",
+      "options": [
+        "Preference Theory",
+        "Scientific Management Theory",
+        "Herzberg Two-Factor Theory",
+        "Hierarchy of Needs Theory"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 21,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following is not documentation list?",
+      "options": [
+        "Science Citation Index",
+        "Annual Review of Psychology",
+        "Fodor's Guide to India",
+        "Keesing's Record of World Events"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 22,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLIST I (Process)\tLIST 11 (Explanation)\nA. Mending\tl. Attaching of a new shelf back on a volume without binding\nB. Repairing\t11. Strengthening of the structure 11. of weekend volume\nC. Reinforcing\tIll. Major restoration not involving replacement\nD. Re-backing\tIV. Partial rehabilitation of a worn volume\nChoose the correct answer from the options given below:",
+      "options": [
+        "A- IV, B- Ill, c-l, D-ll",
+        "A-I, B-ll, c-lll, IV",
+        "A-ll, c-l, D-lV",
+        "A-lil, B-IV,C- D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 23,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Who among the following have distinguished \"Primary document\" as one of the type of\ndocuments?\nA. S. R. Ranganathan\nB. C. W. Hanson\nC. Denis Grogan\nD. F. W. Lancaster\nE. SC Bradford\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and B only",
+        "Band C only",
+        "C and D only",
+        "D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 24,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Which of the following belong to the category of Assigned Indexing?\nA. KWOC\nB. POPSI\nC. SCI\nD. PRECIS\nE. Chain Indexing\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and D only",
+        "B, D and E only",
+        "A, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 25,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "According to Botha, who is now using Facebook as an alternative to e-mail?",
+      "options": [
+        "Generation X",
+        "Generation Z",
+        "Generation Y",
+        "Generation W"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 26,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The survey of people to obtain insight to the relationship between variables and new ideas\nrelating to the research problem is known as-",
+      "options": [
+        "Population survey",
+        "Pilot survey",
+        "Experience survey",
+        "Census survey"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 27,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "EBSDIC stands for-",
+      "options": [
+        "Extended Binary Coded Decimal Interchange Code",
+        "Extensible Binary Code and Decimal Interchange Code",
+        "Extensible Binary Code Decimal Interchange Code",
+        "Extension Binary Coded Decimal Interchange Code"
+      ],
+      "correct_option": 1,
+      "explanation": "EBCDIC, in full extended binary-coded decimal interchange code, data-encoding system, developed by IBM and used mostly on its computers, that uses a unique eight-bit binary ﻿code for each number and alphabetic character as well as punctuation marks and accented letters and nonalphabetic characters.",
+      "source_url": "https://www.britannica.com/topic/EBCDIC#:N:text=EBCDIC%2C%20in%20fuII%20extended%20 binary,accented%201etters%20and%20nonaIphabetic%20characters."
+    },
+    {
+      "q_number": 28,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Which one of the following canons is not related to the verbal plane?",
+      "options": [
+        "Canon of Context",
+        "Canon of Enumeration",
+        "Canon of Array",
+        "Canon of Currency"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 29,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLIST I (Description)\tLIST 11 (Year)\nA. Press & Registration of Book Act\tl. 1979\nB. Raja Ram Mohan Roy Library Foundation\t11. 1919\nC. All India Public Library Association\tIll. 1972\nD. West Bengal Public Library Act\tIV. 1867\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ill, B-l, c-IV, D-ll",
+        "A-IV, 8-11, c-lll, D-l",
+        "A-IV, B-l, c-ll, D-lll",
+        "A-IV, B-lll, c-ll, D-l"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 30,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Which of the following are true for ACRL information Literacy Competency Standards?\nA. Applicable to higher education sector\nB. Rescinded in 2006\nC. Proposes five standards with 20 performance indicators\nD. The information literate student determines the nature and extent of information needs\nE. Bloom's Taxonomy of Educational objectives have been considered to map the outcomes\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, D and E only",
+        "B, C and D only",
+        "C, D and Eonly",
+        "A, B and C only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 31,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following are true in the case of Patent Lens-\nA. It is open access\nB. It is a free full-text database\nC. It cover patents only published in India\nD. It cover patents and applications of WIPO, USPTO and EPO\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 32,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The speed of DDS depends upon-\nA. Methods of receiving request for a document\nB. Methods of processing the request by DDS provider\nC. Mode of delivery of documents\nD. Urgency for demanded document by the users\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and D only",
+        "A, B and C only",
+        "B, C and D only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 33,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "The standards for Bibliographic Information Interchange and Communication are-\nA. ISO 2709\nB. ISO 2907\nc. Z39.50\nD. Z39.71\nE. Z39.70\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, Band E only",
+        "B, C and E only",
+        "A, C and D only",
+        "C, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 34,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Sinha Committee recommended the following Public Library System for India-\nA. National Library\nB. Parliament Library\nC. State Central Library\nD. Library of State Legislature\nE. District Central Library\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C, D only",
+        "A, C, E only",
+        "C, D, E only",
+        "A, B, c only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 35,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which type of Artificial Intelligence is treated as hypothetical Artificial Intelligence that surpasses\nhuman Intelligence and abilities?",
+      "options": [
+        "Artificial Neo Intelligence",
+        "Artificial General Intelligence",
+        "Artificial Super Intelligence",
+        "Artificial Specific Intelligence"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 36,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "FaaS stands for-",
+      "options": [
+        "Fix-as-a-Service",
+        "Fault repair-as-a-Service",
+        "Function-as-a-Service",
+        "FRBR-as-a-Service"
+      ],
+      "correct_option": 3,
+      "explanation": "Function as a Service (FaaS): It provides a platform allowing customers to develop, run, and manage application functionalities without the complexity of building and maintaining the infrastructure. AWS (Lamda), Google Cloud Function are some examples of FaaS.",
+      "source_url": "https://medium.com/@nnilesh7756/what-are-cIoud-computing-services-iaas-caas- paas-faas-saas-acOf6022d36e"
+    },
+    {
+      "q_number": 37,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Which of the following elements are involved in Scientific Management?\nA. Focus more on non-economic factors\nB. Science instead of rules of thumb\nC. Particular view of human behaviour\nD. Maximum output instead of restricted output\nE. The development of each person to his/her greatest efficiency\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and C only",
+        "B, C and E only",
+        "C, D and E only",
+        "B, D and E only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 38,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Given below are two statements:\nStatement\tl:\tKnowledge\tManagement\t(KM)\tis\ta\tmultidisciplinary\tapproach\tto\tachieve\norganizational objectives by making best use of knowledge.\nStatement 11: KM focuses on improved performances competitive advantage, innovation and\ncontinuous improvement of the organisations through knowledge.\nIn light of the above statements, choose the most appropriate answer from the sharing options\ngiven below:",
+      "options": [
+        "Both Statement I and Statement 11 are true.",
+        "Both Statement I and Statement 11 are false.",
+        "Statement I is true, but Statement 11 is false.",
+        "Both Statement I is false but Statement 11 is true."
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 39,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "From the view point of the unit of measurement, categorical variables are further categorized\ninto-\nA. Conceptual Variable\nB. Constant Variable\nC. Polytomous Variable\nD. Dichotomous Variable\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and D only",
+        "B, C and D only",
+        "A, C and D only",
+        "A, B and C only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 40,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following are true of Maharaj Sayaji Rao Gaekwad Ill?\nA. He is regarded as Apostle of Indian Library Movement.\nB. He invited WA Borden for organizing the library system in his state.\nC. He is one of the founder members of the Indian Library Association.\nD. He was instrumental in opening the National Library of India.\nE. He played a vital role in providing matching grants to start village library.\nChoose the correct answer from the options given below:",
+      "options": [
+        "B, C and D only",
+        "A, B and C only",
+        "A. B and E only",
+        "A. B and D only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 41,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Which of the following are true in relation of the Five Laws of Library Science?\nA. Ranganathan conceived the five laws in 1924\nB. First law was finalised only after the remaining four laws were framed\nC. Second law desires free book service for all\nD. Third law calls for closed access\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and C only",
+        "A, B and D only",
+        "B, C and D only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 42,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "What is exact fieldname corresponding to the label 'LOCI in relation to LISA database?",
+      "options": [
+        "Location",
+        "Library of Congress",
+        "Local Citation",
+        "Local Catalogue"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 43,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Who had used the term 'document bibliography' on a specialised subject to cover both\nbibliography and document list?",
+      "options": [
+        "G Bhattacharyya",
+        "S R Ranganathan",
+        "F W Lancaster",
+        "W CB Sayers"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 44,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "In which of method, jobs are evaluated by identifying specific compensable factors in job and\nassigning points to each factor according to its importance in fulfilling the objectives of the\norganisation?",
+      "options": [
+        "Ranking System",
+        "Classification Method",
+        "Factor Comparison Method",
+        "Point System"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 45,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLISTI (Methods)\tLIST 11 (Explanation / Relation)\nA. Stock taking method\tl. Per capita method\nB. Budgeting\t11. Shelf register or shelf list special columns\nC. Charging method\tIll. PPBS\nD. Method of assessment of financial needs\tIV. Browne system\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-I, B- IV, C- 11, D-lll",
+        "A- 11, B-lll, C- IV, D-l",
+        "A- Ill, B- IV, C- l, D- 11",
+        "A- IV, B- l, c-ll, D-lll"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 46,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "The first President of the Indian Library Association was?",
+      "options": [
+        "K M Asadullah",
+        "M O Thomas",
+        "Chaudhry Mohammad Walia",
+        "SR Ranganathan"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 47,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u4",
+      "passage_text": null,
+      "question_stem": "Which one of the following is a consortia in Agriculture Sciences?",
+      "options": [
+        "FORSA",
+        "CARLI",
+        "CeRA",
+        "NISH THA"
+      ],
+      "correct_option": 3,
+      "explanation": "Consortium for e-Resources in Agriculture (popularly known as CeRA) is an e- Consortium of Agricultural Libraries under the Indian Council of Agricultural Research for National Agricultural Research and Education System (NARES) Libraries. Established in November 2007.",
+      "source_url": "https://icar.org.in/content/consortium-e-resources-agriculture-cera"
+    },
+    {
+      "q_number": 48,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The most frequently occurring observation in the data set is-",
+      "options": [
+        "Median",
+        "Mean",
+        "Mode",
+        "Range"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 49,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u7",
+      "passage_text": null,
+      "question_stem": "Who has Conceptualised the term Change Management Iceberg?",
+      "options": [
+        "Kurt Lewin",
+        "Prosci",
+        "Wilfried Kruger",
+        "Beckhard and Harris"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 50,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "A hypothesis should be -\nA. Capable of verification of facts\nB. Related to the existing body of knowledge\nC. Changed at any time\nD. Operationalisable\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and D only",
+        "B, C and D only",
+        "A, B and C only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 51,
+      "question_pattern": "ASSERTION_REASON",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Given below are two statements: one is labelled as Assertion (A) and other is labelled as Reason\n(R)\nAssertion A: Al technology usage in the library can allow library resources to be virtually\nreimagined.\nReason R: Reimagination can't help the library to explore new ways to meet customer needs and\nsupport academic activities of anyone from anywhere\nIn the light of the above statements. Choose the correct answer from the options given below:",
+      "options": [
+        "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+        "Both (A) and Rare true but (R) is not the correct explanation of (A)",
+        "(A) is true but (R) is false",
+        "(A) is false but (R) is true"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 52,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which of the following web portals is not outcome of the recommendation of National\nKnowledge Commission?",
+      "options": [
+        "ntm.org.in",
+        "nisepr.res.in",
+        "nkn.gov.in",
+        "nhp.gov.in"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 53,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "KWIC index entries consist of-\nA. Key word\nB. Context\nC. Contest\nD. Concept\nE. Identification / location code\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, C and D only",
+        "A, B and E only",
+        "B, D and E only",
+        "C, D and E only"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 54,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Which of the following are related to Semantic web Technology?\nA. RDF\nB. Ontologies\nC. URL\nD. Cloud seedling\nE. RFID\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B and D only",
+        "B, C and D only",
+        "A, B and C only",
+        "C, D and E only"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 55,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Which device was developed by AG\tBell to demonstrate the use of electronic wireless\ncommunication through visible light media?",
+      "options": [
+        "Photo diode",
+        "Photo phone",
+        "Photo recorder",
+        "Smart phone"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 56,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u6",
+      "passage_text": null,
+      "question_stem": "Prenatal cataloguing is process in which-",
+      "options": [
+        "the catalogue cards are printed on the verso of the tile page",
+        "the catalogue entries can be prepared when the book is published",
+        "the catalogue cards are printed before the book is published",
+        "the catalogue cards can be printed after the book is released"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 57,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "In\twhich\tof the\tfollowing\tcategories,\tthe\tdocument\tentitled\t'Prolegomena\tto\tLibrary\nClassification' written by S R Ranganathan belong to-",
+      "options": [
+        "Reference book",
+        "Journal article",
+        "Monograph",
+        "Manual"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 58,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "In case of Li-Fi, which of the following are true-\nA. Distance of communication is greater than wi-fi\nB. The term Li-Fi was coined by Harold Haas\nC. Latest version of Li-Fi was released by Hedy Lamarr\nD. Li-Fi cannot work in high data density environment\nChoose the correct answer from the options given below:",
+      "options": [
+        "A and B only",
+        "B and C only",
+        "C and D only",
+        "A and D only"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 59,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "The sector device is a device for-",
+      "options": [
+        "Decreasing the capacity of an array with the aid of a digit",
+        "Increasing the capacity of a chain with the aid of an empty digit",
+        "Decreasing the capacity of a chain",
+        "Increasing the capacity of an array with the aid of an empty digit"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 60,
+      "question_pattern": "MULTI_STATEMENT",
+      "topic_id": "p2_u2",
+      "passage_text": null,
+      "question_stem": "Who among the following are the user community according to S R Ranganathan?\nA. Potential users\nB. Freshman\nC. Expected users\nD. Ordinary enquirer\nE. Specialist enquirer\nChoose the correct answer from the options given below:",
+      "options": [
+        "A, B, c only",
+        "B, C, D only",
+        "C, D, E only",
+        "B, D, E only"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 61,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Given below are two statements:\nStatements l: One of the important functions of R & D library is having a provision of reference\nservice\nStatements 11: the users have no time to use library as they are totally involved in research\nIn light of the above statements, choose the correct answer from the options given below:",
+      "options": [
+        "Both Statement I and Statement 11 are correct",
+        "Both Statement I and Statement 11 are incorrect",
+        "Statement I is correct, but Statement 11 is incorrect",
+        "Statement I is incorrect, but Statement 11 is correct"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 62,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "The term Knowledge-based Economy was coined by-",
+      "options": [
+        "World Summit on Information Society",
+        "National Knowledge Commission",
+        "Organization for Economic Cooperation and Development",
+        "The World Network Society"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 63,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11\nLISTI (Subject)\tLIST 11 (Modes of Formation)\nA. Astrophysics\tI Fission\nB. History and Economics\t11. Agglomeration\nC. The influence of Physics on Biology\tIll. Fusion\nD. Metaphysics\tIV. Loose Assemblage\nChoose the correct answer from the options given below:",
+      "options": [
+        "A-ll, B-IV,C-III, D-l",
+        "A- l, B- Ill, c-ll, D- IV",
+        "Ill, B- 11, C- D-l",
+        "A- IV, B- l, c-ll, D Ill"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 64,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Which of the following is not a designated National Library?",
+      "options": [
+        "National Library of India",
+        "Library of Congress",
+        "British Library",
+        "Kungliga Biblioteket"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 65,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "WIPO stand for-",
+      "options": [
+        "World Intellectuals Private Organisation",
+        "World Index Property Organ",
+        "World Intellectual Property Organisation",
+        "World Internal Programme Organisation"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 66,
+      "question_pattern": "MCQ",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Non-Sampling errors arise at state of-",
+      "options": [
+        "Collection of data only",
+        "Writing research report",
+        "Distributing Questionnaires",
+        "Collection and preparation of data"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    }
+  ]
+}

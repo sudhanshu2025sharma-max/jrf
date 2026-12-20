@@ -1,0 +1,690 @@
+UGC NET June 2023 — Complete Combined Question Paper (66 Questions)
+========================================================================
+
+Q.1 Match List I with List 11
+LIST I (Layers of OSI Model)	LIST 11 (Function)
+A. Physical layer	l. Responsible for the delivery of a message from one
+process to another
+B. Transport layer	11. Responsible for dialog control and synchronization
+C. Session layer	Ill. Responsible for movement of individual bits from one
+node to next
+D. Application layer	IV. Responsible for providing services to user
+Choose the correct answer from the options given below:
+  (1) A-ll, c-l, D-lV
+  (2) A-lil, B-l, c-ll, D-lV
+  (3) A-lil, B-I,C-IV, D-ll
+  (4) A—ll , B -Ill, c-IV, D-l
+  Answer: Option (2)
+
+Q.2 Which of the following are true of Open DOAR?
+A. Open DOAR service was launched in 2005
+B. Use Plan X repository self-assessment tool
+C. Account Registration is not required
+D. Japan is the second largest participant country.
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) B and C only
+  (3) C and D only
+  (4) A and D only
+  Answer: Option (4)
+  Explanation: OpenDOAR is the quality-assured, global Directory of Open Access Repositories. We host repositories that provide free, open access to academic outputs and resources. Each repository record within OpenDOAR has been carefully reviewed and processed by a member of our editorial team which enables us to offer a trusted service for the community. The service launched in 2005 as the product of a collaborative project between the University of Nottingham and Lund University, funded by OSI, Jisc, SPARC Europe and CURL.
+
+Q.3 Which of the following statement with reference to special libraries in India?
+A. There were no Scientific Libraries before World War 11.
+B. Library of the Anthropological Survey of India, Calcutta, is rich in maps and reprints.
+C. The National Forest Library and Information Center is situated at Dehradun.
+D. Indian Institute of Science Library is named after JRD Tata
+E. CSIR was formed after independence
+Choose the correct answer from the options given below:
+  (1) A. B and Conly
+  (2) B. C and D only
+  (3) C. D and E only
+  (4) A, C and E only
+  Answer: Option (2)
+
+Q.4 are classified as white hat or black hat.
+  (1) Attackers
+  (2) Hackers
+  (3) Spammers
+  (4) Phishera
+  Answer: Option (2)
+  Explanation: There are three well-known types of hackers in the world of information security: black hats, white hats and grey hats. These colored hat descriptions were born as hackers tried to differentiate themselves and separate the good hackers from the bad. The roots of the black and white hat labels are drawn from Western movies, where protagonists wore white hats and antagonists wore black hats.
+
+Q.5 Which of the following are subsystems of the library system, as identified by Hays and Becker?
+A. Acquisition Control
+B. Information Retrieval
+C. Serials Control
+D. Circulation Control
+Choose the correct answer from the options given below:
+  (1) A, B and D only
+  (2) A, C and D only
+  (3) B, C and D only
+  (4) A, B and C only
+  Answer: Option (2)
+  Explanation: Library can infact be identified as a complex system. Seven basic subsystems that make up the library system, as identified by Hays and Becker, are acquisitions, serials control, circulation control, cataloguing, interlibrary loans, reference and administration and planning.
+
+Q.6 Who has recognised three theories of reference services, namely minimal, middling and
+maximum?
+  (1) Samuel Wilson
+  (2) Louis Shores
+  (3) Denis Grogan
+  (4) Samuel Rothstein
+  Answer: Option (4)
+
+Q.7 Which of the following functions of University Library are given by Wilson and Tauber?
+A. Conservation of Knowledge
+B. Teaching
+C. Leisure Study
+D. Publication
+E. Follow-up study
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and D only
+  (3) B, C and D only
+  (4) C, D and E only
+  Answer: Option (2)
+
+Q.8 MedlND is-
+  (1) Bibliographic database of Bio-medical literature
+  (2) Full-text peer reviewed Indian Bio-medical journal database
+  (3) Open access archive of case study reports of patient
+  (4) Union Catalog of Biomedical Serials in India Answer: 2 10. Arrange the following Acts related to IPR in descending order of their year of enactment- A. The Patents Act B. The Biological Act C. The Copyright Act D. The Trademarks Act E. The Designs Act Choose the correct answer from the options given below:
+  Answer: Option (2)
+  Explanation: The Biological Act (2002) The Designs Act (2000) The Trademarks Act (1999) The Patents Act (1970) The Copyright Act (1957)
+
+Q.9 Match List I with List 11
+LIST I (Knowledge)	LIST 11 (Epistemological propositions)
+A. Empiricism	l.	Derived from culture hermeneutics
+B. Rationalism	11. Derived from consideration of goals and their consequences
+C. Historicism	Ill. Derived from observation, perception and experience
+D. Pragmatism	IV.	Derived	from	employing	logic	and	reason	over	sensory
+experience
+Choose the correct answer from the options given below:
+  (1) A-ll, B- Ill, C- l, D-lV
+  (2) A- Ill, B-lV, c-l, D-ll
+  (3) A-IV, B-l, C-lll, D-ll
+  (4) A-I, B-lll, c-ll, D-lV
+  Answer: Option (2)
+
+Q.10 ASTINFO stand for-
+  (1) Association for Technical Information
+  (2) Asian Scientific Technical Information Forum
+  (3) African Social Traditional Information Forum
+  (4) Regional Network for Exchange of Information and Experience in Science and Technology in Asia and Asia Pacific
+  Answer: Option (4)
+
+Q.11 Which of the following are communication network?
+A. Public Data Network
+B. Integrated Services Digital Network
+C. Developing Library Network
+D. Public Telephone network
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) C and D only
+  (3) A and C only
+  (4) B and D only
+  Answer: Option (1)
+
+Q.12 The term 'Webliography' was coined by?
+  (1) Robert Collison
+  (2) James Frankel
+  (3) Henry Connaway
+  (4) Tim Robert
+  Answer: Option (2)
+
+Q.13 START and STOP bits are sent in	mode of transmission.
+  (1) Asynchronous
+  (2) Synchronous
+  (3) Lower overhead
+  (4) Higher throughput
+  Answer: Option (1)
+  Explanation: The start and stop bits are used in asynchronous communication as a means of timing or synchronizing the data characters being transmitted. Without the use of these bits, the sending and receiving systems will not know where one- character ends, and another begins. Another bit used to separate data characters during transmission is the mark (or idle) RS bit. This bit, a binary 1, is transmitted when the communication line is idle, and no characters are being sent or received.
+
+Q.14 Given below are two statements: one is labelled as Assertion A and the other is labelled as
+Reason R.
+Assertion A: A user is a systematic study of information requirements of users in which is now
+preferred over library survey. order to facilitate meaningful exchange between information
+system and users.
+Reason R: Studies of information needs, or information use behaviour focus upon a wider range
+of information sources and channels rather than simply libraries.
+In light of the above statements, choose the correct answer from the options given below
+  (1) Both A and R are true and R is the correct explanation of A
+  (2) Both A and R are true but R is NOT the correct explanation of A
+  (3) A is true but R is false
+  (4) A is false but R is true
+  Answer: Option (1)
+
+Q.15 Which was the following has created 'Bibsonomy"?
+  (1) MIT
+  (2) Institute of Knowledge and Data Engineering
+  (3) Tata Consultancy Services
+  (4) IBM
+  Answer: Option (2)
+  Explanation: BibSonomy is offered by the KDE group of the University of Kassel, the DMIR group of the University of Würzburg, and the L3S Research Center, Germany.
+
+Q.16 Given below are two statements:
+Statement I: History of libraries must be studied in relation to the educational, social, economic
+and political institutions of a society.
+Statement 11: The library kept itself abstained from developing on interlinked relationship with
+the society.
+In the light of the above statements, choose the most appropriate answer from the options
+given below:
+  (1) Both Statement I and Statement 11 are true.
+  (2) Both Statement I and Statement il are false.
+  (3) Statement I is true, but Statement 11 IS false.
+  (4) Statement I is false, but Statement 11 is true.
+  Answer: Option (3)
+
+Q.17 Match List I with List 11
+LIST I (Information Sources)	LIST 11 (Examples)
+A. Subject Periodical	l. Keesing's Record of World Events
+B. Digesting Periodical	11. Knowledge Organisation
+C. Pamphlet	Ill. Library Literature
+D. Indexing Periodical	IV. UNESCO's Alcohol & Substance Abuse: A Curse to
+Society
+Choose the correct answer from the options given below:
+  (1) A-I, B-ll, c-lll, D-lV
+  (2) A- 11, B-l, C- D -Ill
+  (3) A- Ill, B- l, C-IV, D-ll
+  (4) A- IV, B- Ill, c-l, D-ll
+  Answer: Option (2)
+
+Q.18 Dynamic Library Web OPAC enables users to-
+A. Renew book
+B. Access the content page of the materials
+C. Ask for copy of a document
+D. Return book
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) A, B and D only
+  (3) A, C and D only
+  (4) B, C and D only
+  Answer: Option (1)
+
+Q.19 Which of the following internet protocols are used to connect to Internet through telephone
+lines?
+A. SLIP
+B. HTTP
+C. PPP
+D. HTTPS
+E. SSL
+Choose the correct answer from the options given below:
+  (1) A and E only
+  (2) A and C only
+  (3) B and D only
+  (4) C and E only
+  Answer: Option (2)
+
+Q.20 Which one of the following theories is based on the notion that individual attitude towards risk
+will vary?
+  (1) Preference Theory
+  (2) Scientific Management Theory
+  (3) Herzberg Two-Factor Theory
+  (4) Hierarchy of Needs Theory
+  Answer: Option (1)
+
+Q.21 Which of the following is not documentation list?
+  (1) Science Citation Index
+  (2) Annual Review of Psychology
+  (3) Fodor's Guide to India
+  (4) Keesing's Record of World Events
+  Answer: Option (3)
+
+Q.22 Match List I with List 11
+LIST I (Process)	LIST 11 (Explanation)
+A. Mending	l. Attaching of a new shelf back on a volume without binding
+B. Repairing	11. Strengthening of the structure 11. of weekend volume
+C. Reinforcing	Ill. Major restoration not involving replacement
+D. Re-backing	IV. Partial rehabilitation of a worn volume
+Choose the correct answer from the options given below:
+  (1) A- IV, B- Ill, c-l, D-ll
+  (2) A-I, B-ll, c-lll, IV
+  (3) A-ll, c-l, D-lV
+  (4) A-lil, B-IV,C- D-l
+  Answer: Option (4)
+
+Q.23 Who among the following have distinguished "Primary document" as one of the type of
+documents?
+A. S. R. Ranganathan
+B. C. W. Hanson
+C. Denis Grogan
+D. F. W. Lancaster
+E. SC Bradford
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) Band C only
+  (3) C and D only
+  (4) D and E only
+  Answer: Option (2)
+
+Q.24 Which of the following belong to the category of Assigned Indexing?
+A. KWOC
+B. POPSI
+C. SCI
+D. PRECIS
+E. Chain Indexing
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and D only
+  (3) B, D and E only
+  (4) A, D and E only
+  Answer: Option (3)
+
+Q.25 According to Botha, who is now using Facebook as an alternative to e-mail?
+  (1) Generation X
+  (2) Generation Z
+  (3) Generation Y
+  (4) Generation W
+  Answer: Option (3)
+
+Q.26 The survey of people to obtain insight to the relationship between variables and new ideas
+relating to the research problem is known as-
+  (1) Population survey
+  (2) Pilot survey
+  (3) Experience survey
+  (4) Census survey
+  Answer: Option (3)
+
+Q.27 EBSDIC stands for-
+  (1) Extended Binary Coded Decimal Interchange Code
+  (2) Extensible Binary Code and Decimal Interchange Code
+  (3) Extensible Binary Code Decimal Interchange Code
+  (4) Extension Binary Coded Decimal Interchange Code
+  Answer: Option (1)
+  Explanation: EBCDIC, in full extended binary-coded decimal interchange code, data-encoding system, developed by IBM and used mostly on its computers, that uses a unique eight-bit binary ﻿code for each number and alphabetic character as well as punctuation marks and accented letters and nonalphabetic characters.
+
+Q.28 Which one of the following canons is not related to the verbal plane?
+  (1) Canon of Context
+  (2) Canon of Enumeration
+  (3) Canon of Array
+  (4) Canon of Currency
+  Answer: Option (3)
+
+Q.29 Match List I with List 11
+LIST I (Description)	LIST 11 (Year)
+A. Press & Registration of Book Act	l. 1979
+B. Raja Ram Mohan Roy Library Foundation	11. 1919
+C. All India Public Library Association	Ill. 1972
+D. West Bengal Public Library Act	IV. 1867
+Choose the correct answer from the options given below:
+  (1) A-ill, B-l, c-IV, D-ll
+  (2) A-IV, 8-11, c-lll, D-l
+  (3) A-IV, B-l, c-ll, D-lll
+  (4) A-IV, B-lll, c-ll, D-l
+  Answer: Option (4)
+
+Q.30 Which of the following are true for ACRL information Literacy Competency Standards?
+A. Applicable to higher education sector
+B. Rescinded in 2006
+C. Proposes five standards with 20 performance indicators
+D. The information literate student determines the nature and extent of information needs
+E. Bloom's Taxonomy of Educational objectives have been considered to map the outcomes
+Choose the correct answer from the options given below:
+  (1) A, D and E only
+  (2) B, C and D only
+  (3) C, D and Eonly
+  (4) A, B and C only
+  Answer: Option (1)
+
+Q.31 Which of the following are true in the case of Patent Lens-
+A. It is open access
+B. It is a free full-text database
+C. It cover patents only published in India
+D. It cover patents and applications of WIPO, USPTO and EPO
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and D only
+  (3) B, C and D only
+  (4) A, B and C only
+  Answer: Option (2)
+
+Q.32 The speed of DDS depends upon-
+A. Methods of receiving request for a document
+B. Methods of processing the request by DDS provider
+C. Mode of delivery of documents
+D. Urgency for demanded document by the users
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and D only
+  (3) A, B and C only
+  (4) B, C and D only
+  Answer: Option (3)
+
+Q.33 The standards for Bibliographic Information Interchange and Communication are-
+A. ISO 2709
+B. ISO 2907
+c. Z39.50
+D. Z39.71
+E. Z39.70
+Choose the correct answer from the options given below:
+  (1) A, Band E only
+  (2) B, C and E only
+  (3) A, C and D only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.34 Sinha Committee recommended the following Public Library System for India-
+A. National Library
+B. Parliament Library
+C. State Central Library
+D. Library of State Legislature
+E. District Central Library
+Choose the correct answer from the options given below:
+  (1) B, C, D only
+  (2) A, C, E only
+  (3) C, D, E only
+  (4) A, B, c only
+  Answer: Option (2)
+
+Q.35 Which type of Artificial Intelligence is treated as hypothetical Artificial Intelligence that surpasses
+human Intelligence and abilities?
+  (1) Artificial Neo Intelligence
+  (2) Artificial General Intelligence
+  (3) Artificial Super Intelligence
+  (4) Artificial Specific Intelligence
+  Answer: Option (3)
+
+Q.36 FaaS stands for-
+  (1) Fix-as-a-Service
+  (2) Fault repair-as-a-Service
+  (3) Function-as-a-Service
+  (4) FRBR-as-a-Service
+  Answer: Option (3)
+  Explanation: Function as a Service (FaaS): It provides a platform allowing customers to develop, run, and manage application functionalities without the complexity of building and maintaining the infrastructure. AWS (Lamda), Google Cloud Function are some examples of FaaS.
+
+Q.37 Which of the following elements are involved in Scientific Management?
+A. Focus more on non-economic factors
+B. Science instead of rules of thumb
+C. Particular view of human behaviour
+D. Maximum output instead of restricted output
+E. The development of each person to his/her greatest efficiency
+Choose the correct answer from the options given below:
+  (1) A, B and C only
+  (2) B, C and E only
+  (3) C, D and E only
+  (4) B, D and E only
+  Answer: Option (4)
+
+Q.38 Given below are two statements:
+Statement	l:	Knowledge	Management	(KM)	is	a	multidisciplinary	approach	to	achieve
+organizational objectives by making best use of knowledge.
+Statement 11: KM focuses on improved performances competitive advantage, innovation and
+continuous improvement of the organisations through knowledge.
+In light of the above statements, choose the most appropriate answer from the sharing options
+given below:
+  (1) Both Statement I and Statement 11 are true.
+  (2) Both Statement I and Statement 11 are false.
+  (3) Statement I is true, but Statement 11 is false.
+  (4) Both Statement I is false but Statement 11 is true.
+  Answer: Option (1)
+
+Q.39 From the view point of the unit of measurement, categorical variables are further categorized
+into-
+A. Conceptual Variable
+B. Constant Variable
+C. Polytomous Variable
+D. Dichotomous Variable
+Choose the correct answer from the options given below:
+  (1) A, B and D only
+  (2) B, C and D only
+  (3) A, C and D only
+  (4) A, B and C only
+  Answer: Option (2)
+
+Q.40 Which of the following are true of Maharaj Sayaji Rao Gaekwad Ill?
+A. He is regarded as Apostle of Indian Library Movement.
+B. He invited WA Borden for organizing the library system in his state.
+C. He is one of the founder members of the Indian Library Association.
+D. He was instrumental in opening the National Library of India.
+E. He played a vital role in providing matching grants to start village library.
+Choose the correct answer from the options given below:
+  (1) B, C and D only
+  (2) A, B and C only
+  (3) A. B and E only
+  (4) A. B and D only
+  Answer: Option (3)
+
+Q.41 Which of the following are true in relation of the Five Laws of Library Science?
+A. Ranganathan conceived the five laws in 1924
+B. First law was finalised only after the remaining four laws were framed
+C. Second law desires free book service for all
+D. Third law calls for closed access
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and C only
+  (3) A, B and D only
+  (4) B, C and D only
+  Answer: Option (2)
+
+Q.42 What is exact fieldname corresponding to the label 'LOCI in relation to LISA database?
+  (1) Location
+  (2) Library of Congress
+  (3) Local Citation
+  (4) Local Catalogue
+  Answer: Option (1)
+
+Q.43 Who had used the term 'document bibliography' on a specialised subject to cover both
+bibliography and document list?
+  (1) G Bhattacharyya
+  (2) S R Ranganathan
+  (3) F W Lancaster
+  (4) W CB Sayers
+  Answer: Option (2)
+
+Q.44 In which of method, jobs are evaluated by identifying specific compensable factors in job and
+assigning points to each factor according to its importance in fulfilling the objectives of the
+organisation?
+  (1) Ranking System
+  (2) Classification Method
+  (3) Factor Comparison Method
+  (4) Point System
+  Answer: Option (4)
+
+Q.45 Match List I with List 11
+LISTI (Methods)	LIST 11 (Explanation / Relation)
+A. Stock taking method	l. Per capita method
+B. Budgeting	11. Shelf register or shelf list special columns
+C. Charging method	Ill. PPBS
+D. Method of assessment of financial needs	IV. Browne system
+Choose the correct answer from the options given below:
+  (1) A-I, B- IV, C- 11, D-lll
+  (2) A- 11, B-lll, C- IV, D-l
+  (3) A- Ill, B- IV, C- l, D- 11
+  (4) A- IV, B- l, c-ll, D-lll
+  Answer: Option (2)
+
+Q.46 The first President of the Indian Library Association was?
+  (1) K M Asadullah
+  (2) M O Thomas
+  (3) Chaudhry Mohammad Walia
+  (4) SR Ranganathan
+  Answer: Option (2)
+
+Q.47 Which one of the following is a consortia in Agriculture Sciences?
+  (1) FORSA
+  (2) CARLI
+  (3) CeRA
+  (4) NISH THA
+  Answer: Option (3)
+  Explanation: Consortium for e-Resources in Agriculture (popularly known as CeRA) is an e- Consortium of Agricultural Libraries under the Indian Council of Agricultural Research for National Agricultural Research and Education System (NARES) Libraries. Established in November 2007.
+
+Q.48 The most frequently occurring observation in the data set is-
+  (1) Median
+  (2) Mean
+  (3) Mode
+  (4) Range
+  Answer: Option (3)
+
+Q.49 Who has Conceptualised the term Change Management Iceberg?
+  (1) Kurt Lewin
+  (2) Prosci
+  (3) Wilfried Kruger
+  (4) Beckhard and Harris
+  Answer: Option (3)
+
+Q.50 A hypothesis should be -
+A. Capable of verification of facts
+B. Related to the existing body of knowledge
+C. Changed at any time
+D. Operationalisable
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and D only
+  (3) B, C and D only
+  (4) A, B and C only
+  Answer: Option (2)
+
+Q.51 Given below are two statements: one is labelled as Assertion (A) and other is labelled as Reason
+(R)
+Assertion A: Al technology usage in the library can allow library resources to be virtually
+reimagined.
+Reason R: Reimagination can't help the library to explore new ways to meet customer needs and
+support academic activities of anyone from anywhere
+In the light of the above statements. Choose the correct answer from the options given below:
+  (1) Both (A) and (R) are true and (R) is the correct explanation of (A)
+  (2) Both (A) and Rare true but (R) is not the correct explanation of (A)
+  (3) (A) is true but (R) is false
+  (4) (A) is false but (R) is true
+  Answer: Option (3)
+
+Q.52 Which of the following web portals is not outcome of the recommendation of National
+Knowledge Commission?
+  (1) ntm.org.in
+  (2) nisepr.res.in
+  (3) nkn.gov.in
+  (4) nhp.gov.in
+  Answer: Option (2)
+
+Q.53 KWIC index entries consist of-
+A. Key word
+B. Context
+C. Contest
+D. Concept
+E. Identification / location code
+Choose the correct answer from the options given below:
+  (1) A, C and D only
+  (2) A, B and E only
+  (3) B, D and E only
+  (4) C, D and E only
+  Answer: Option (2)
+
+Q.54 Which of the following are related to Semantic web Technology?
+A. RDF
+B. Ontologies
+C. URL
+D. Cloud seedling
+E. RFID
+Choose the correct answer from the options given below:
+  (1) A, B and D only
+  (2) B, C and D only
+  (3) A, B and C only
+  (4) C, D and E only
+  Answer: Option (3)
+
+Q.55 Which device was developed by AG	Bell to demonstrate the use of electronic wireless
+communication through visible light media?
+  (1) Photo diode
+  (2) Photo phone
+  (3) Photo recorder
+  (4) Smart phone
+  Answer: Option (2)
+
+Q.56 Prenatal cataloguing is process in which-
+  (1) the catalogue cards are printed on the verso of the tile page
+  (2) the catalogue entries can be prepared when the book is published
+  (3) the catalogue cards are printed before the book is published
+  (4) the catalogue cards can be printed after the book is released
+  Answer: Option (3)
+
+Q.57 In	which	of the	following	categories,	the	document	entitled	'Prolegomena	to	Library
+Classification' written by S R Ranganathan belong to-
+  (1) Reference book
+  (2) Journal article
+  (3) Monograph
+  (4) Manual
+  Answer: Option (3)
+
+Q.58 In case of Li-Fi, which of the following are true-
+A. Distance of communication is greater than wi-fi
+B. The term Li-Fi was coined by Harold Haas
+C. Latest version of Li-Fi was released by Hedy Lamarr
+D. Li-Fi cannot work in high data density environment
+Choose the correct answer from the options given below:
+  (1) A and B only
+  (2) B and C only
+  (3) C and D only
+  (4) A and D only
+  Answer: Option (1)
+
+Q.59 The sector device is a device for-
+  (1) Decreasing the capacity of an array with the aid of a digit
+  (2) Increasing the capacity of a chain with the aid of an empty digit
+  (3) Decreasing the capacity of a chain
+  (4) Increasing the capacity of an array with the aid of an empty digit
+  Answer: Option (4)
+
+Q.60 Who among the following are the user community according to S R Ranganathan?
+A. Potential users
+B. Freshman
+C. Expected users
+D. Ordinary enquirer
+E. Specialist enquirer
+Choose the correct answer from the options given below:
+  (1) A, B, c only
+  (2) B, C, D only
+  (3) C, D, E only
+  (4) B, D, E only
+  Answer: Option (4)
+
+Q.61 Given below are two statements:
+Statements l: One of the important functions of R & D library is having a provision of reference
+service
+Statements 11: the users have no time to use library as they are totally involved in research
+In light of the above statements, choose the correct answer from the options given below:
+  (1) Both Statement I and Statement 11 are correct
+  (2) Both Statement I and Statement 11 are incorrect
+  (3) Statement I is correct, but Statement 11 is incorrect
+  (4) Statement I is incorrect, but Statement 11 is correct
+  Answer: Option (3)
+
+Q.62 The term Knowledge-based Economy was coined by-
+  (1) World Summit on Information Society
+  (2) National Knowledge Commission
+  (3) Organization for Economic Cooperation and Development
+  (4) The World Network Society
+  Answer: Option (3)
+
+Q.63 Match List I with List 11
+LISTI (Subject)	LIST 11 (Modes of Formation)
+A. Astrophysics	I Fission
+B. History and Economics	11. Agglomeration
+C. The influence of Physics on Biology	Ill. Fusion
+D. Metaphysics	IV. Loose Assemblage
+Choose the correct answer from the options given below:
+  (1) A-ll, B-IV,C-III, D-l
+  (2) A- l, B- Ill, c-ll, D- IV
+  (3) Ill, B- 11, C- D-l
+  (4) A- IV, B- l, c-ll, D Ill
+  Answer: Option (3)
+
+Q.64 Which of the following is not a designated National Library?
+  (1) National Library of India
+  (2) Library of Congress
+  (3) British Library
+  (4) Kungliga Biblioteket
+  Answer: Option (2)
+
+Q.65 WIPO stand for-
+  (1) World Intellectuals Private Organisation
+  (2) World Index Property Organ
+  (3) World Intellectual Property Organisation
+  (4) World Internal Programme Organisation
+  Answer: Option (3)
+
+Q.66 Non-Sampling errors arise at state of-
+  (1) Collection of data only
+  (2) Writing research report
+  (3) Distributing Questionnaires
+  (4) Collection and preparation of data
+  Answer: Option (4)
+

@@ -1,0 +1,169 @@
+{
+  "paper_id": "p2_volume_1_ugc_net_december_2021_june_2022",
+  "title": "UGC NET December 2021 & June 2022",
+  "cycle": "UGC NET Official",
+  "exam_date": "2021-01-01",
+  "total_questions": 10,
+  "questions": [
+    {
+      "q_number": 1,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u1",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Communication Model\tList 11 Year of origin",
+      "options": [
+        "Charles E. Osgood's model (i) 1956",
+        "Harold D. Lasswell's model (ii) 1954",
+        "Shannon and Weaver's model (iii) 1948",
+        "George Gerbner's model (iv) 1949 Choose the correct answer from the option given below:"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 2,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Types of Library\tList 11 Characteristics",
+      "options": [
+        "Special Library (i) Duty of collecting the literary products of country",
+        "Public Library (ii) Serve to need of personnel of parent body",
+        "National Library (iii) Aims is to help in research, teaching and extension",
+        "Academic Library (iv) Established under clear mandate of law Choose the correct answer from the option given below: b. (A)-(iv), (B)-(iii), (C)-(ii), (D)-(i)"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 3,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u3",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Authors\tList 11 Books",
+      "options": [
+        "Katz, A (i) Science and Technology: A introduction to literature",
+        "Rowley, JE (ii) Reference Service",
+        "Dennis Grogan (iii) Introduction to Reference work",
+        "Ranganathan (iv) Abstracting and Indexing Choose the correct answer from the option given below: c. (A)-(iii),(B)-(i), (C)-(ii), (D)-(iv) d. (A)-(ii), (B)-(iv), (C)-(iii), (D)-(i)"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 4,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I File Extensions\tList 11 File Format",
+      "options": [
+        ".wav (i) structured",
+        ".pdf (ii) image",
+        ".pcd (iii) video",
+        ".snd (iv) audio Choose the correct answer from the option given below: a. (A)-(iv), (B)-(i), (C)-(ii), b. (A)-(iii), (B)-(ii), (C)-(i), d. (A)-(ii), (B)-(i), (C)-(iv),"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 5,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Information centres\tList 11 Location",
+      "options": [
+        "NICLAI (i) Bangalore",
+        "NICFOS (ii) Lucknow",
+        "NICMAP (iii) Chennai",
+        "Drugs and Pharmaceuticals (iv) Mysore Choose the correct answer from the option given below:"
+      ],
+      "correct_option": 3,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 6,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Propounders\tList 11 Theories",
+      "options": [
+        "Hertzberg (i) Expected theory",
+        "Vroom (ii) Goal setting theory",
+        "McClelland (iii) Hygiene theory",
+        "Edwin Locke (iv) Achievement, Affiliation and Power need theory Choose the correct answer from the option given below: b. (A)-(iv), (B)-(i), (C)-(ii), (D)-(iii) d. (A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+      ],
+      "correct_option": 4,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 7,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u5",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Classification Scheme\tList 11 Year",
+      "options": [
+        "DDC (i) 1904",
+        "UDC (ii) 1933",
+        "cc (iii) 1876",
+        "LC (iv) 1905 Choose the correct answer from the option given below:"
+      ],
+      "correct_option": 1,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 8,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u8",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I OSI layer\tList 11 Functions of Layer",
+      "options": [
+        "Physical layer (i) Concerned with orderly exchange of data bet computers connected on law",
+        "Network layer (ii) Ensures data is received reliably by the receiver",
+        "Transport layer (iii) Supports mail transfer, file transfer, remote login et",
+        "Application layer (iv) Primarily concerned with data transmission speed Choose the correct answer from the option given below: a. (A)-(iv), (B)-(ii), (C)-(i), (D)-(iii) b. (A)-(iv), (B)-(i), (C)-(ii), (D)-(iii)"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 9,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u10",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Institute\tList 11 Type of library",
+      "options": [
+        "Tata Institute of Social Science library (i) Corporate library",
+        "Khuda Baksh oriental library (ii) Academic library",
+        "BARC library (iii) Public library",
+        "TCS library (iv) R& D library Choose the correct answer from the option given below: b. (A)-(ii), (B)-(iii), (C)-(iv), (D)-(i)"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    },
+    {
+      "q_number": 10,
+      "question_pattern": "MATCH_LIST",
+      "topic_id": "p2_u9",
+      "passage_text": null,
+      "question_stem": "Match List I with List 11:\nList I Methods\tList 11 Primary techniques",
+      "options": [
+        "Analysis of historical records (i) Observational behavioural scales, use of s cards",
+        "Analysis of documents (ii) Interactional recording possible use of recorders",
+        "Non-participant direct observation (iii) Statistical compilation, manipulation con analysis",
+        "Participant observation (iv) recording of notes, content analysis Choose the correct answer from the option given below: d. (A)-(iii), (B)-(i), (C)-(iv), (D)-(ii)"
+      ],
+      "correct_option": 2,
+      "explanation": null,
+      "source_url": null
+    }
+  ]
+}
