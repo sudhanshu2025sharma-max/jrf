@@ -75,7 +75,10 @@ export const KeyImporterView: React.FC<Props> = ({
   }, [topics, paperType]);
 
   const customTopics = useMemo(() => topics.filter((t) => t.id.includes('_custom_')), [topics]);
-  const uploadedPapers = useMemo(() => papers.filter((p) => p.id.includes('_imp_')), [papers]);
+  const uploadedPapers = useMemo(
+    () => papers.filter((p) => p.id.includes('_imp_') || p.id.includes('_avneesh_')),
+    [papers],
+  );
   const [deletingPaperId, setDeletingPaperId] = useState<string | null>(null);
 
   // --- Key Stepper State ---

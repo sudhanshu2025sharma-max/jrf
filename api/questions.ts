@@ -11,7 +11,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
     const pattern = typeof req.query.pattern === 'string' ? req.query.pattern : null;
     const search = typeof req.query.q === 'string' ? req.query.q.trim() : null;
     const keyedOnly = req.query.keyed_only === '1' || req.query.keyed_only === 'true';
-    const limit = Math.min(Math.max(Number(req.query.limit || 50), 1), 200);
+    const limit = Math.min(Math.max(Number(req.query.limit || 50), 1), 1200);
     const offset = Math.max(Number(req.query.offset || 0), 0);
 
     // Intelligent Mock Builders

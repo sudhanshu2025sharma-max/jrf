@@ -442,7 +442,7 @@ export const PapersView: React.FC<Props> = ({
                   <Download className="h-3.5 w-3.5" />
                   JSON
                 </button>
-                {onDeletePaper && paper.id.includes('_imp_') && (
+                {onDeletePaper && (paper.id.includes('_imp_') || paper.id.includes('_avneesh_')) && (
                   <button
                     type="button"
                     disabled={isBusy}

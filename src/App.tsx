@@ -168,7 +168,7 @@ export function App() {
 
   const startPaperMock = async (paper: PaperSet, studyMode: boolean) => {
     try {
-      const res = await api.questions({ paper_id: paper.id, limit: 200 });
+      const res = await api.questions({ paper_id: paper.id, limit: 1200 });
       setActiveSession({
         id: `att_${Date.now()}`,
         title: paper.title,
@@ -457,7 +457,7 @@ export function App() {
                 onDeletePaper={handleDeletePaper}
                 onStartImportedPaper={async (paperId, title, paperType) => {
                   try {
-                    const res = await api.questions({ paper_id: paperId, limit: 200 });
+                    const res = await api.questions({ paper_id: paperId, limit: 1200 });
                     setActiveSession({
                       id: `att_${Date.now()}`,
                       title,

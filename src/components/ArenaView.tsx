@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, Flag, Grid3X3, Pause, Play, Send, Sparkles, Trophy, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, Clock, Flag, Grid3X3, Pause, Play, Send, Sparkles, Trophy, X } from 'lucide-react';
 import SpotlightCard from '@/components/reactbits/SpotlightCard/SpotlightCard';
 import CountUp from '@/components/reactbits/CountUp/CountUp';
 import { QuestionRenderer } from './QuestionRenderer';
@@ -53,6 +53,8 @@ export const ArenaView: React.FC<Props> = ({
   const [visited, setVisited] = useState<Record<string, boolean>>({ [session.questions[0]?.id || '']: true });
   const [timeSpent, setTimeSpent] = useState<Record<string, number>>({});
   const [secondsLeft, setSecondsLeft] = useState(session.durationMinutes * 60);
+  const [showAllSolutions, setShowAllSolutions] = useState(false);
+  const [reviewFilter, setReviewFilter] = useState<'ALL' | 'INCORRECT' | 'EXPLAINED'>('ALL');
   const [paused, setPaused] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -416,7 +418,84 @@ export const ArenaView: React.FC<Props> = ({
               })}
             </div>
           </div>
+
+          <div className="mt-4 pt-3 border-t border-slate-200/70 dark:border-zinc-800 flex flex-wrap items-center justify-between gap-2">
+            <span className={`text-xs ${isLight ? 'text-slate-600' : 'text-zinc-400'}`}>
+              Answers and explanations are now unlocked below each question and in the full solution sheet.
+            </span>
+            <button
+              type="button"
+              onClick={() => setShowAllSolutions((s) => !s)}
+              className="inline-flex items-center gap-1.5 rounded-xl bg-indigo-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-indigo-500"
+            >
+              <BookOpenCheck className="h-3.5 w-3.5" />
+              {showAllSolutions ? 'Hide Full Explanations Sheet' : `Review All Solutions & Explanations (${session.questions.length})`}
+            </button>
+          </div>
         </SpotlightCard>
+      )}
+
+      {/* Full Post-Submission Solution & Explanation Sheet */}
+      {submitted && showAllSolutions && (
+        <div
+          className={`rounded-2xl border p-4 sm:p-5 space-y-4 ${
+            isLight ? 'border-indigo-200 bg-white shadow-xs' : 'border-zinc-800 bg-zinc-950'
+          }`}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className={`text-sm sm:text-base font-bold ${isLight ? 'text-slate-900' : 'text-white'}`}>
+              Submitted Solutions &amp; Notes
+            </h3>
+            <div className="flex items-center gap-1.5">
+              {(['ALL', 'INCORRECT', 'EXPLAINED'] as const).map((f) => (
+                <button
+                  key={f}
+                  type="button"
+                  onClick={() => setReviewFilter(f)}
+                  className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                    reviewFilter === f
+                      ? 'bg-indigo-600 text-white'
+                      : isLight
+                      ? 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                      : 'bg-zinc-800 text-zinc-300'
+                  }`}
+                >
+                  {f === 'ALL' ? 'All' : f === 'INCORRECT' ? 'Incorrect' : 'With Notes'}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="space-y-4 max-h-[650px] overflow-y-auto pr-1">
+            {session.questions
+              .filter((q) => {
+                if (reviewFilter === 'INCORRECT') {
+                  const sel = answers[q.id];
+                  return sel != null && q.correct_option != null && sel !== q.correct_option;
+                }
+                if (reviewFilter === 'EXPLAINED') {
+                  return Boolean(q.explanation);
+                }
+                return true;
+              })
+              .map((q) => (
+                <div
+                  key={q.id}
+                  className={`rounded-xl border p-3.5 ${
+                    isLight ? 'border-slate-200 bg-slate-50/60' : 'border-zinc-800 bg-zinc-900/50'
+                  }`}
+                >
+                  <QuestionRenderer
+                    theme={theme}
+                    question={q}
+                    selectedOption={answers[q.id] ?? null}
+                    showAnswer={true}
+                    compact={true}
+                  />
+                </div>
+              ))}
+          </div>
+        </div>
       )}
 
       {/* Main Split: Question Area + Desktop Palette */}
