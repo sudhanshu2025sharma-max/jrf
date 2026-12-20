@@ -72,8 +72,14 @@ def main():
     for it in sorted(items, key=lambda x: int(x.get("q_number") or 0)):
         qn = int(it.get("q_number") or 0)
         stem = str(it.get("question_stem") or "").strip()
-        opts = [re.sub(r"^(?:\([a-dA-D1-4]\)|[a-dA-D1-4][.)])\s*", "", str(o).strip()) for o in (it.get("options") or [])]
-        opts = [o for o in opts if o]
+        opts = []
+        raw_opts = [str(o).strip() for o in (it.get("options") or [])]
+        # Strip (a)/(b)/(c)/(d) prefix only when safe — never strip "(A)" from "(A) and (D) are correct" or "(A)-(iii)"
+        for o in raw_opts:
+            if not re.match(r"^\([A-D]\)\s*(?:and\b|only\b|is\b|are\b|,|-|\()", o):
+                o = re.sub(r"^(?:\([a-d1-4]\)|[a-d1-4][.)])\s+", "", o)
+            if o:
+                opts.append(o)
         if qn < 1 or not stem or len(opts) < 4:
             skipped.append(qn)
             continue
