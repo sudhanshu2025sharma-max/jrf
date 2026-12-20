@@ -228,6 +228,13 @@ export function App() {
     notify(`Downloaded ${paper.title} JSON pack.`);
   };
 
+  const handleDeletePaper = async (paper: PaperSet) => {
+    await api.deletePaper(paper.id);
+    await deleteOfflinePack(paper.id).catch(() => {});
+    notify(`Removed "${paper.title}" from database.`);
+    await refreshAll();
+  };
+
   const handleImportOfflineFile = async (pack: OfflinePack) => {
     const firstPaper = pack.papers[0];
     const id = firstPaper?.id || `pack_${Date.now()}`;
@@ -415,6 +422,7 @@ export function App() {
                   setOfflinePacks(await listOfflinePacks());
                 }}
                 onImportOfflineFile={handleImportOfflineFile}
+                onDeletePaper={handleDeletePaper}
               />
             )}
             {tab === 'speed' && <SpeedMathView theme={theme} />}
@@ -446,6 +454,7 @@ export function App() {
                 papers={papers}
                 topics={topics}
                 onKeysUpdated={refreshAll}
+                onDeletePaper={handleDeletePaper}
                 onStartImportedPaper={async (paperId, title, paperType) => {
                   try {
                     const res = await api.questions({ paper_id: paperId, limit: 200 });

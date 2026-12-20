@@ -11,6 +11,40 @@ const execFileAsync = promisify(execFile);
 
 export default async function handler(req: VercelRequest, res: VercelResponse) {
   try {
+    if (req.method === 'DELETE') {
+      const id = typeof req.query.id === 'string' ? req.query.id.trim() : '';
+      if (!id) {
+        return res.status(400).json({ error: 'Paper id is required.' });
+      }
+      const existing = await queryOne<{ id: string; title: string }>(
+        `SELECT id, title FROM papers WHERE id = ?`,
+        [id]
+      );
+      if (!existing) {
+        return res.status(404).json({ error: 'Paper not found.' });
+      }
+
+      await batchExecute([
+        { sql: `DELETE FROM bookmarks WHERE question_id IN (SELECT id FROM questions WHERE paper_id = ?)`, args: [id] },
+        { sql: `DELETE FROM attempt_answers WHERE question_id IN (SELECT id FROM questions WHERE paper_id = ?)`, args: [id] },
+        { sql: `DELETE FROM questions WHERE paper_id = ?`, args: [id] },
+        { sql: `DELETE FROM passages WHERE paper_id = ?`, args: [id] },
+        { sql: `DELETE FROM papers WHERE id = ?`, args: [id] },
+      ]);
+
+      if (!process.env.VERCEL && (await dbMode()) === 'turso') {
+        const { DatabaseSync } = await import('node:sqlite');
+        const local = new DatabaseSync(path.resolve(process.cwd(), 'db', 'ugc_net.db'));
+        local.prepare(`DELETE FROM bookmarks WHERE question_id IN (SELECT id FROM questions WHERE paper_id = ?)`).run(id);
+        local.prepare(`DELETE FROM attempt_answers WHERE question_id IN (SELECT id FROM questions WHERE paper_id = ?)`).run(id);
+        local.prepare(`DELETE FROM questions WHERE paper_id = ?`).run(id);
+        local.prepare(`DELETE FROM passages WHERE paper_id = ?`).run(id);
+        local.prepare(`DELETE FROM papers WHERE id = ?`).run(id);
+      }
+
+      return res.status(200).json({ ok: true, deleted_paper_id: id, title: existing.title });
+    }
+
     if (req.method === 'POST') {
       const body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body || {};
 

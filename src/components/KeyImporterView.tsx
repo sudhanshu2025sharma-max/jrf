@@ -24,6 +24,7 @@ interface Props {
   topics?: TopicUnit[];
   onKeysUpdated: () => void;
   onStartImportedPaper?: (paperId: string, title: string, paperType: 'PAPER_1' | 'PAPER_2') => void;
+  onDeletePaper?: (paper: PaperSet) => Promise<void>;
 }
 
 type ImportReport = Awaited<ReturnType<typeof api.importPaperPdf>>;
@@ -47,6 +48,7 @@ export const KeyImporterView: React.FC<Props> = ({
   topics = [],
   onKeysUpdated,
   onStartImportedPaper,
+  onDeletePaper,
 }) => {
   const isLight = theme === 'light';
   const [mode, setMode] = useState<'pdf' | 'keys'>('pdf');
@@ -73,6 +75,8 @@ export const KeyImporterView: React.FC<Props> = ({
   }, [topics, paperType]);
 
   const customTopics = useMemo(() => topics.filter((t) => t.id.includes('_custom_')), [topics]);
+  const uploadedPapers = useMemo(() => papers.filter((p) => p.id.includes('_imp_')), [papers]);
+  const [deletingPaperId, setDeletingPaperId] = useState<string | null>(null);
 
   // --- Key Stepper State ---
   const keyTargetPapers = useMemo(
@@ -525,22 +529,58 @@ export const KeyImporterView: React.FC<Props> = ({
                       )}
                     </div>
                   </div>
-                  {onStartImportedPaper && report.questions_imported > 0 && (
-                    <button
-                      type="button"
-                      onClick={() =>
-                        onStartImportedPaper(
-                          report.paper_id,
-                          report.title,
-                          report.paper_type === 'PAPER_2' ? 'PAPER_2' : 'PAPER_1',
-                        )
-                      }
-                      className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-500"
-                    >
-                      <Play className="h-3.5 w-3.5" />
-                      Start Mock Test
-                    </button>
-                  )}
+                  <div className="flex flex-wrap items-center gap-2">
+                    {onStartImportedPaper && report.questions_imported > 0 && (
+                      <button
+                        type="button"
+                        onClick={() =>
+                          onStartImportedPaper(
+                            report.paper_id,
+                            report.title,
+                            report.paper_type === 'PAPER_2' ? 'PAPER_2' : 'PAPER_1',
+                          )
+                        }
+                        className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2 text-xs font-semibold text-white hover:bg-emerald-500"
+                      >
+                        <Play className="h-3.5 w-3.5" />
+                        Start Mock Test
+                      </button>
+                    )}
+                    {onDeletePaper && report.paper_id && (
+                      <button
+                        type="button"
+                        disabled={deletingPaperId === report.paper_id}
+                        onClick={async () => {
+                          if (!window.confirm(`Remove "${report.title}" (${report.questions_imported} Qs) from database?`)) return;
+                          setDeletingPaperId(report.paper_id);
+                          try {
+                            await onDeletePaper({
+                              id: report.paper_id,
+                              paper_type: report.paper_type === 'PAPER_2' ? 'PAPER_2' : 'PAPER_1',
+                              subject: '',
+                              title: report.title,
+                              cycle: report.cycle,
+                              exam_date: null,
+                              shift: null,
+                              total_questions: report.questions_imported,
+                              has_answer_key: report.questions_keyed > 0 ? 1 : 0,
+                            });
+                            setReport(null);
+                          } finally {
+                            setDeletingPaperId(null);
+                          }
+                        }}
+                        className={`inline-flex items-center gap-1.5 rounded-xl border px-3 py-2 text-xs font-semibold transition ${
+                          isLight
+                            ? 'border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100'
+                            : 'border-rose-500/30 bg-rose-500/10 text-rose-300'
+                        }`}
+                      >
+                        <Trash2 className="h-3.5 w-3.5" />
+                        {deletingPaperId === report.paper_id ? 'Removing...' : 'Remove Paper'}
+                      </button>
+                    )}
+                  </div>
                 </div>
 
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
@@ -662,6 +702,79 @@ export const KeyImporterView: React.FC<Props> = ({
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* Uploaded / Custom Papers Management List */}
+          {uploadedPapers.length > 0 && (
+            <div
+              className={`rounded-2xl border p-4 sm:p-5 space-y-3 ${
+                isLight ? 'border-slate-200 bg-white shadow-xs' : 'border-zinc-800 bg-zinc-900/60'
+              }`}
+            >
+              <div className="flex items-center justify-between gap-2">
+                <div>
+                  <h3 className={`text-sm font-bold ${isLight ? 'text-slate-900' : 'text-white'}`}>
+                    Uploaded Papers ({uploadedPapers.length})
+                  </h3>
+                  <p className={`text-xs ${isLight ? 'text-slate-500' : 'text-zinc-400'}`}>
+                    Remove any uploaded PDF paper from local SQLite & Turso in one click.
+                  </p>
+                </div>
+              </div>
+              <div className="space-y-2">
+                {uploadedPapers.map((p) => (
+                  <div
+                    key={p.id}
+                    className={`rounded-xl border px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 ${
+                      isLight ? 'border-slate-200 bg-slate-50/70' : 'border-zinc-800 bg-zinc-950/70'
+                    }`}
+                  >
+                    <div className="min-w-0">
+                      <div className={`text-xs sm:text-sm font-semibold truncate ${isLight ? 'text-slate-900' : 'text-white'}`}>
+                        {p.title}
+                      </div>
+                      <div className={`text-[11px] ${isLight ? 'text-slate-500' : 'text-zinc-400'}`}>
+                        {p.paper_type} · {p.cycle} · {p.total_questions} Qs ({p.keyed_count ?? 0} keyed)
+                      </div>
+                    </div>
+                    <div className="flex items-center gap-2">
+                      {onStartImportedPaper && (
+                        <button
+                          type="button"
+                          onClick={() => onStartImportedPaper(p.id, p.title, p.paper_type)}
+                          className="inline-flex items-center gap-1 rounded-lg bg-indigo-600 px-2.5 py-1.5 text-xs font-semibold text-white hover:bg-indigo-500"
+                        >
+                          <Play className="h-3 w-3" /> Mock
+                        </button>
+                      )}
+                      {onDeletePaper && (
+                        <button
+                          type="button"
+                          disabled={deletingPaperId === p.id}
+                          onClick={async () => {
+                            if (!window.confirm(`Remove "${p.title}" (${p.total_questions} Qs) permanently?`)) return;
+                            setDeletingPaperId(p.id);
+                            try {
+                              await onDeletePaper(p);
+                            } finally {
+                              setDeletingPaperId(null);
+                            }
+                          }}
+                          className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1.5 text-xs font-semibold transition ${
+                            isLight
+                              ? 'border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100'
+                              : 'border-rose-500/30 bg-rose-500/10 text-rose-300'
+                          }`}
+                        >
+                          <Trash2 className="h-3 w-3" />
+                          {deletingPaperId === p.id ? 'Removing...' : 'Remove'}
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           )}
         </div>

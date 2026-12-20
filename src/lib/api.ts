@@ -185,4 +185,8 @@ export const api = {
     fetchJson<{ ok: boolean }>(`/api/topics?id=${encodeURIComponent(id)}`, {
       method: 'DELETE',
     }),
+  deletePaper: (id: string) =>
+    fetchJson<{ ok: boolean; deleted_paper_id: string; title: string }>(`/api/papers?id=${encodeURIComponent(id)}`, {
+      method: 'DELETE',
+    }),
 };

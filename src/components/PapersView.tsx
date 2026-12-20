@@ -28,6 +28,7 @@ interface Props {
   onDownloadJson: (paper: PaperSet) => Promise<void>;
   onDeleteOffline: (id: string) => Promise<void>;
   onImportOfflineFile: (pack: OfflinePack) => Promise<void>;
+  onDeletePaper?: (paper: PaperSet) => Promise<void>;
 }
 
 const PAGE_SIZE = 20;
@@ -43,6 +44,7 @@ export const PapersView: React.FC<Props> = ({
   onDownloadJson,
   onDeleteOffline,
   onImportOfflineFile,
+  onDeletePaper,
 }) => {
   const isLight = theme === 'light';
   const [tab, setTab] = useState<PaperTab>(initialTab);
@@ -440,6 +442,30 @@ export const PapersView: React.FC<Props> = ({
                   <Download className="h-3.5 w-3.5" />
                   JSON
                 </button>
+                {onDeletePaper && paper.id.includes('_imp_') && (
+                  <button
+                    type="button"
+                    disabled={isBusy}
+                    onClick={async () => {
+                      if (!window.confirm(`Remove uploaded paper "${paper.title}" and its ${paper.total_questions} questions from the database?`)) return;
+                      setBusyId(paper.id);
+                      try {
+                        await onDeletePaper(paper);
+                      } finally {
+                        setBusyId(null);
+                      }
+                    }}
+                    className={`inline-flex items-center justify-center gap-1 rounded-xl border px-2.5 py-2 text-xs font-medium transition ${
+                      isLight
+                        ? 'border-rose-200 bg-rose-50 text-rose-700 hover:bg-rose-100'
+                        : 'border-rose-500/30 bg-rose-500/10 text-rose-300 hover:bg-rose-500/20'
+                    }`}
+                    title="Remove uploaded paper from database"
+                  >
+                    <Trash2 className="h-3.5 w-3.5" />
+                    Remove
+                  </button>
+                )}
               </div>
             </div>
           );
